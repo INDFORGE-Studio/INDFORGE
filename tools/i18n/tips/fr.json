@@ -191,7 +191,7 @@
   "tips.cp-cfg.h": "Régler Conflict PvE",
   "tips.cp-cfg.s": [
     "Nos systèmes se règlent dans les fichiers <code>$profile:INDFORGE_*/config.json</code> du profil du serveur.",
-    "Un fichier absent est créé avec ses valeurs par défaut au démarrage. Un fichier existant n'est jamais écrasé.",
+    "Un fichier absent est créé avec ses valeurs par défaut au démarrage. Un fichier existant se met à jour seul à chaque nouvelle version, en gardant vos propres valeurs.",
     "Les systèmes tiers gardent leurs fichiers : <code>$profile:CET/CETConfig.json</code> (chasseurs), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (hélicoptères), <code>$profile:EnhancedCompositions/Garrison.json</code> (garnisons).",
     "Le serveur tourne sur la version publiée sur le Workshop : une mise à jour n'arrive qu'après sa republication."
   ],

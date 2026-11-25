@@ -1676,6 +1676,106 @@
     "key": "EmitterRaidsMax",
     "value": "2",
     "help": "Sapper and FPV raids at most at a time, on all emitters"
+   },
+   {
+    "key": "Learning",
+    "value": "true",
+    "help": "true: the HQ learns which attack plans and road ambushes work against the players of this server, and draws them more or less often (only among those its rules allow); kept in learning.json next to this file; false: every choice keeps its usual chance"
+   },
+   {
+    "key": "LearningPlans",
+    "value": "true",
+    "help": "true: the attack plans learn"
+   },
+   {
+    "key": "LearningAmbushes",
+    "value": "true",
+    "help": "true: the road ambush scenarios learn"
+   },
+   {
+    "key": "LearningRate",
+    "value": "0.15",
+    "help": "How fast a weight moves after a result (0.15: a result far better than the others raises it by about 7 %)"
+   },
+   {
+    "key": "LearningMaxStep",
+    "value": "0.15",
+    "help": "Largest change of a weight by one result (0.15: about 16 %)"
+   },
+   {
+    "key": "LearningFloor",
+    "value": "0.5",
+    "help": "Lowest weight (never below 0.05): the enemy never gives a choice up"
+   },
+   {
+    "key": "LearningCap",
+    "value": "2.0",
+    "help": "Highest weight: no choice crowds out the others"
+   },
+   {
+    "key": "LearningKeep",
+    "value": "0.9",
+    "help": "Share of what was learned kept at each start of the enemy HQ (a server start or a new session; 0.9: an old lesson fades over a few weeks of play)"
+   },
+   {
+    "key": "LearningMinTrials",
+    "value": "3.0",
+    "help": "Results a situation needs before its own weight counts; before, the weight of all situations counts, and before that none"
+   },
+   {
+    "key": "LearningMinSeconds",
+    "value": "60.0",
+    "help": "Seconds. A choice that lasted less than this and where nothing happened teaches nothing"
+   },
+   {
+    "key": "LearningGraceSeconds",
+    "value": "60.0",
+    "help": "Seconds after the end of a choice during which a player still falling (rounds in flight) counts for it"
+   },
+   {
+    "key": "LearningHitValue",
+    "value": "0.4",
+    "help": "Score added when every player of the situation went down (from a neutral 0.5)"
+   },
+   {
+    "key": "LearningLossValue",
+    "value": "0.25",
+    "help": "Score taken when every soldier sent was killed"
+   },
+   {
+    "key": "LearningWipeValue",
+    "value": "0.15",
+    "help": "Score taken when a group was wiped out"
+   },
+   {
+    "key": "LearningLostValue",
+    "value": "0.1",
+    "help": "Score taken when the trail was lost without any player down"
+   },
+   {
+    "key": "LearningTimeValue",
+    "value": "0.1",
+    "help": "Score taken for the time spent without any player down, in full after LearningTimeScale"
+   },
+   {
+    "key": "LearningTimeScale",
+    "value": "1800.0",
+    "help": "Seconds (see LearningTimeValue)"
+   },
+   {
+    "key": "LearningBadFog",
+    "value": "0.4",
+    "help": "Fog level (0 to 1) from which a situation counts as bad weather"
+   },
+   {
+    "key": "LearningBadRain",
+    "value": "0.5",
+    "help": "Rain (0 to 1) from which a situation counts as bad weather"
+   },
+   {
+    "key": "LearningSelfTest",
+    "value": "false",
+    "help": "true: at start the server checks the learning rules and its file in a test file of its own (bench only), and writes PASS or FAIL in its log"
    }
   ]
  },

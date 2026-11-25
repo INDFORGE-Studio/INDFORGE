@@ -110,12 +110,11 @@
   "log.see_cfg": "File di impostazioni <code>$profile</code> nuovi e sostituiti: vedi le note per gli amministratori del server di {m}, build {b}",
   "cfgtip.h": "Amministratori del server: i file di impostazioni dopo un aggiornamento",
   "cfgtip.s": [
-    "<b>Perché:</b> ogni file <code>$profile:INDFORGE_*/config.json</code> viene creato solo se manca, e non viene mai aggiornato dopo. Dopo un aggiornamento della mod, un server mantiene le vecchie impostazioni.",
-    "<b>Con Conflict PvE 2.1.0:</b> dopo l'aggiornamento, ferma il server, elimina il <code>config.json</code> dei sistemi cambiati (<code>INDFORGE_Weather</code>, <code>INDFORGE_EnemyHQ</code>, <code>INDFORGE_FireSupport</code>, <code>INDFORGE_AIDoctrine</code>), poi riavvia: il server li ricrea con le nuove impostazioni.",
-    "<b>Le nuove cartelle</b> (<code>INDFORGE_AIBudget</code>, <code>INDFORGE_Movement</code>, <code>INDFORGE_RadioAlerts</code>, <code>INDFORGE_DroneTeam</code>, <code>INDFORGE_NightGear</code>, <code>INDFORGE_MavicLight</code>, <code>INDFORGE_RadarTruck</code>) si creano da sole al primo avvio.",
-    "<b>Attenzione:</b> eliminare un file cancella anche le impostazioni che vi avevi cambiato. Annotale prima."
+    "<b>Aggiornamento automatico (dalla versione successiva alla 2.1.0):</b> all'avvio del server, ogni file <code>$profile:INDFORGE_*/config.json</code> si aggiorna da solo alla versione della mod: nuove impostazioni aggiunte, impostazioni ritirate dalla mod rimosse, valori che non hai mai cambiato portati ai nuovi predefiniti, i tuoi valori mantenuti. I testi di aiuto (chiavi <code>_</code>) seguono la mod.",
+    "<b>Niente da eliminare né da copiare:</b> aggiorna la mod, poi riavvia il server. Nessuna copia di riferimento da caricare presso il tuo hosting. Anche i file scritti dalle versioni precedenti vengono aggiornati, e le nuove cartelle si creano da sole.",
+    "<b>Due file accanto a ogni <code>config.json</code>:</b> <code>config.before_update.json</code>, una copia del vecchio file fatta prima di ogni aggiornamento; <code>config.defaults.json</code>, i predefiniti della versione che ha scritto il file. Non eliminare quest'ultimo: è grazie a esso che la mod riconosce i tuoi valori.",
+    "<b>Da sapere:</b> un valore uguale al vecchio predefinito è considerato mai cambiato e passa al nuovo predefinito; in un file scritto da una versione più vecchia, lo stesso vale per ogni valore uguale a un predefinito passato della mod. Un file illeggibile (JSON non valido) non viene aggiornato. Il registro del server indica, per ogni file, quante impostazioni sono cambiate."
   ],
-  "cfgtip.next": "<b>In preparazione, non ancora disponibile:</b> aggiornamento automatico delle impostazioni all'avvio del server (nuove chiavi aggiunte, valori mai cambiati portati ai nuovi predefiniti, i tuoi valori mantenuti, copia di sicurezza del vecchio file).",
   "cfg.aibudget": "Nuovo in Conflict PvE 2.1.0. Letto a ogni inizio di sessione. Comando admin: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nuovo in Conflict PvE 2.1.0: impostazioni del camion Radar/Disturbatore Bigfoot.",
   "home.title": "QG",
@@ -177,7 +176,7 @@
     "Scrivi un file di configurazione, per esempio <code>server.json</code> (struttura qui sotto).",
     "Avvia il server con <code>-config</code> che punta a quel file e <code>-profile</code> che punta a una cartella in cui può scrivere. Quella cartella è ciò che le nostre mod chiamano <code>$profile:</code>.",
     "Aggiungi le nostre mod a <code>game.mods</code>: ogni pagina mod fornisce il blocco completo pronto da incollare e l'ID dello scenario da inserire in <code>game.scenarioId</code>.",
-    "Avvia una volta, ferma, poi copia i nostri file <code>config.json</code> nella cartella del profilo (sezione 4) e riavvia."
+    "Avvia una volta: ogni sistema scrive da sé il proprio file <code>config.json</code> nella cartella del profilo (sezione 4). Per cambiare un'impostazione, ferma il server, modifica il file, poi riavvia."
   ],
   "admins.json": "2. server.json generico",
   "admins.json_p": "La struttura abituale di una configurazione di server dedicato Reforger. Inserisci i tuoi valori; le porte mostrate sono quelle predefinite documentate. Non includere <code>passwordAdmin</code> in nessun file che condividi.",
@@ -187,10 +186,10 @@
   "admins.profile": "4. File del profilo",
   "admins.profile_s": [
     "<code>$profile:</code> è la cartella passata al server con <code>-profile</code>. Un file chiamato <code>$profile:INDFORGE_Weather/config.json</code> si trova in <code>&lt;profile&gt;/INDFORGE_Weather/config.json</code>.",
-    "Un file mancante viene creato con i valori predefiniti all'avvio. Un file esistente non viene mai sovrascritto: per adottare un nuovo valore predefinito, rimetti la copia di riferimento.",
-    "Ogni chiave <code>Name</code> ha una chiave di aiuto <code>_Name</code> subito sopra. La mod non legge mai le chiavi di aiuto: sono per te e si possono eliminare.",
+    "Un file mancante viene creato con i valori predefiniti all'avvio. Un file esistente viene aggiornato all'avvio alla versione della mod, e i tuoi valori vengono mantenuti (dettagli nella sezione 6).",
+    "Ogni chiave <code>Nome</code> ha sopra di sé una chiave di aiuto <code>_Nome</code>. La mod non legge mai le chiavi di aiuto: sono lì per te, e le rinnova a ogni avvio.",
     "La maggior parte dei file è letta una sola volta all'avvio: riavvia il server dopo ogni modifica. Non modificare mai un file mentre il server ci sta scrivendo.",
-    "Non eliminare una chiave per \"tornare al predefinito\": il valore di ripiego nel codice non è sempre quello fornito. Rimetti invece il valore originale."
+    "Per tornare a un predefinito, rimetti il valore originale (la sezione 6 lo indica) oppure elimina l'intero file: viene riscritto con tutti i predefiniti all'avvio successivo. Una chiave che togli dal file resta tolta finché <code>config.defaults.json</code> è presente (la sua chiave di aiuto, invece, ritorna)."
   ],
   "admins.cmds": "5. Comandi in gioco",
   "admins.cmds_p": "Digitati nella chat di gioco da un giocatore con il ruolo di amministratore del server o di sessione, oppure inviati via RCON con permesso admin. Le risposte arrivano in chat.",
@@ -204,10 +203,11 @@
   "admins.logs": "7. Log del server",
   "admins.logs_p": "I nostri sistemi scrivono righe con tag nel log del server. Cerca questi tag per seguire ciò che fanno:",
   "admins.logs_s": [
-    "<code>INDFORGE enemy HQ:</code> tracce, gruppi inviati, piani, imboscate, attacchi e un riepilogo ogni 5 minuti.",
+    "<code>INDFORGE enemy HQ:</code> tracce, gruppi inviati, piani, imboscate, attacchi, apprendimento (<code>INDFORGE enemy HQ: learning</code>) e un bilancio ogni 5 minuti.",
     "<code>INDFORGE AI doctrine:</code> all'avvio, ai cambi di meteo e ogni 5 minuti.",
     "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> e <code>INDFORGE fuel truck:</code> cattura della base.",
-    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code> — e, nel prossimo aggiornamento, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code>, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "Aggiornamento delle impostazioni: all'avvio, ogni sistema scrive con il suo tag <code>updated to this version</code> e il numero di impostazioni aggiunte, predefiniti aggiornati, valori mantenuti, impostazioni rimosse e testi di aiuto aggiornati; <code>is up to date</code> quando nulla cambia ma i tuoi valori vengono mantenuti; <code>defaults written there</code> per un file creato; <code>is not valid JSON</code> per un file illeggibile, lasciato com'è.",
     "AI Framework (in sviluppo, non ancora pubblicato): righe che iniziano con <code>[INDF_CombatHeliConfig]</code>, <code>[INDF_POIManager]</code>, <code>[INDF_MilitaryGarrisonManager]</code>, <code>[INDF_CounterAttackDirector]</code> e <code>[INDF_CombatHeliSpawner]</code>."
   ],
   "cmd.setrank": "Imposta il grado di un giocatore. Nome esatto in gioco, poi il nome del grado (PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR…) o il suo numero. Il grado viene salvato tra i riavvii.",
@@ -215,7 +215,7 @@
   "cmd.aidoctrine_mod": "Moltiplica ogni raggio di ingaggio per un fattore, per alcuni secondi o fino allo spegnimento, per reagire a un evento senza riavviare.",
   "cmd.aibudget": "Budget IA attorno ai giocatori: mostra lo stato, accendi o spegni.",
   "cmd.enemyhq": "Mostra il quartier generale nemico: tracce, gruppi, piani.",
-  "cmd.enemyhq_here": "Segnala la tua posizione al QG nemico, per i test: vista da una pattuglia, o da un drone con drone; vehicle ti segnala su un veicolo. Arriva un gruppo se ne resta uno libero.",
+  "cmd.enemyhq_here": "Segnala la tua posizione al QG nemico, per i test: vista da una pattuglia, o da un drone con drone; vehicle ti segnala su un veicolo. Arriva un gruppo se ne resta uno libero. Questi test non insegnano nulla al QG.",
   "cmd.enemyhq_rb": "Elenca i posti di blocco persistenti. reset li rimuove tutti, poi ne piazza subito un nuovo gruppo (fino a RoadblockStartCount); la memoria delle strade resta.",
   "cmd.enemyhq_strike": "Lancia un attacco per i test. glide e missile colpiscono circa 100 m davanti all'admin; geran2 e geran4 inviano una salva di Geran su un punto circa 150 m davanti a lui; flyby passa sopra di lui. chase: un Su-57 passa sopra l'admin, poi torna in senso inverso, inseguito da F-22. Un flyby entro AirChaseRadarRange (1500 m di default) da un radar dei giocatori acceso diventa anch'esso un inseguimento (se AirChaseRadar è attivo).",
   "cmd.firesupport": "Mortai nemici: stato (batterie, colpi, serventi, missioni), on, off (termina le missioni in corso), ricarica delle impostazioni, oppure here: una missione osservata completa (colpo di aggiustamento, poi tiro di efficacia) sulla posizione dell'admin, per test. Una batteria già piazzata e libera può sparare da metà di BatteryMinDistance fino a BatteryMaxDistance; una nuova batteria richiede una base nemica tra BatteryMinDistance e BatteryMaxDistance (900 e 3500 m di default), senza giocatori entro BatteryPlayerDistance (600 m di default) da essa.",
@@ -237,7 +237,8 @@
     "<b>Previsione.</b> Due rapporti danno la tua direzione e velocità. Il gruppo si dirige dove dovresti essere ormai, non dove sei stato visto.",
     "<b>Ricerca.</b> Una traccia fredda viene battuta attorno alla posizione stimata, su un raggio che cresce col tempo, poi il gruppo rientra.",
     "<b>Formazioni.</b> Colonna in marcia, cuneo in avvicinamento, linea all'assalto e al contatto.",
-    "<b>Dimensione.</b> I gruppi di cacciatori e i paracadutisti da elicottero crescono con il numero di giocatori vicini."
+    "<b>Dimensione.</b> I gruppi di cacciatori e i paracadutisti da elicottero crescono con il numero di giocatori vicini.",
+    "<b>Apprendimento.</b> Il QG ricorda quali piani d'attacco e quali imboscate hanno funzionato contro i giocatori di questo server, secondo la situazione: a piedi o su un veicolo, di giorno o di notte, con tempo sereno o brutto, da soli o in gruppo. Sceglie un po' più spesso quelli che hanno funzionato meglio degli altri nella stessa situazione, e un po' meno quelli che hanno funzionato peggio, senza mai abbandonarne uno, e solo tra quelli consentiti dalle sue regole. Dimentica lentamente, un po' a ogni nuova partita. Tutto avviene nella mod: nessun servizio esterno, nessun identificativo di giocatore."
   ],
   "intel.doctrine": "Dottrina di combattimento",
   "intel.doctrine_p": "Ogni soldato nemico segue un livello di dottrina che stabilisce quando apre il fuoco sulla fanteria, da che distanza e come si ritira.",
@@ -831,5 +832,7 @@
   "sparks.kw.server": "server ospitare hosting dedicato installare configurazione impostazione impostazioni json admin porta profilo log rcon scenario",
   "sparks.kw.play": "come usare tasto giocare giocatore grado base costruire scheda schede aiuto mortaio drone disturbatore",
   "sparks.kw.news": "news novita aggiornamento roadmap changelog versione arriva",
-  "sparks.kw.team": "squadra chi indforge studio contatto comunita"
+  "sparks.kw.team": "squadra chi indforge studio contatto comunita",
+  "cmd.enemyhq_learn": "Apprendimento del QG nemico. Da solo, il comando dice se è attivo, quanti pesi conosce e le scelte più lontane dalla norma; plan o ambush mostra solo i piani d'attacco o le imboscate, seguito da una situazione (per esempio F-D-C-1: a piedi, di giorno, tempo sereno, un giocatore) per vedere solo quella. reset cancella ciò che è stato imparato (tutto, o solo plan o ambush) e riscrive learning.json. on e off attivano o disattivano l'apprendimento fino al prossimo avvio, senza cancellare nulla. test insegna un risultato a mano (famiglia, scelta, situazione e un punteggio da 0 a 1), per i test.",
+  "cfg.enemyhq": "Le chiavi <code>Learning*</code> regolano l'apprendimento del QG. La sua memoria è in <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, accanto a questo file: mai nel salvataggio della partita, nessun identificativo di giocatore, scritta ogni 5 minuti quando è cambiata, a fine partita e dopo un reset. Non è un file di impostazioni. Comando admin: <code>#enemyhq learning</code>."
 }

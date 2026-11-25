@@ -100,6 +100,7 @@ COMMANDS = [
     ("#enemyhq here [drone] [vehicle]", "cmd.enemyhq_here", "in"),
     ("#enemyhq roadblocks [reset]", "cmd.enemyhq_rb", "in"),
     ("#enemyhq strike glide | missile | flyby | chase | geran2 | geran4", "cmd.enemyhq_strike", "in"),
+    ("#enemyhq learning [plan | ambush] [key] | reset [plan | ambush | all] | on | off\n#enemyhq learning test <plan | ambush> <arm> <key> <score>", "cmd.enemyhq_learn", "in"),
     ("#firesupport status | on | off | reload | here", "cmd.firesupport", "in"),
     ("#weather status | next [episode] | hold fog= height= rain= wind= dir= sky= | resume | cycle [stop] | ambiance [episode | stop] | off | on", "cmd.weather", "in"),
     ("#weather thundersync [on|off] | soundspeed [on|off] | rainthunder [on|off|test]", "cmd.weather_thunder", "in"),
@@ -112,7 +113,7 @@ COMMANDS = [
 CFG_INCOMING = set()
 
 # Site notes shown above a settings table (i18n key), by profile folder.
-CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_RadarTruck": "cfg.radartruck"}
+CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_EnemyHQ": "cfg.enemyhq", "INDFORGE_RadarTruck": "cfg.radartruck"}
 
 # News sections about features merged after the current Conflict PvE Workshop release (shown as Incoming).
 # Emptied when Conflict PvE 2.1.0 shipped them all (light, plans, ambush, air, weather, night, radio).
@@ -839,12 +840,11 @@ def build_sec(m, bid, after, pub, code):
 
 
 def cfg_tip():
-    """What a server admin does with the $profile settings files after an update (never rewritten by the server)."""
+    """What a server admin does with the $profile settings files after an update (updated by the server itself)."""
     return """<div class="cfg-tip">
 <h3>%s</h3>
 <ul class="feat">%s</ul>
-%s
-</div>""" % (t("cfgtip.h"), tl("cfgtip.s"), t("cfgtip.next", "p", "note"))
+</div>""" % (t("cfgtip.h"), tl("cfgtip.s"))
 
 
 def credits_body(m):

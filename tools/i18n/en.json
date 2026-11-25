@@ -110,12 +110,11 @@
   "log.see_cfg": "New and replaced <code>$profile</code> settings files: see the notes for server admins of {m}, build {b}",
   "cfgtip.h": "Server admins: settings files after an update",
   "cfgtip.s": [
-    "<b>Why:</b> each <code>$profile:INDFORGE_*/config.json</code> file is created only when it is missing, and never updated afterwards. After a mod update, a server keeps its old settings.",
-    "<b>With Conflict PvE 2.1.0:</b> after the update, stop the server, delete the <code>config.json</code> of the systems that changed (<code>INDFORGE_Weather</code>, <code>INDFORGE_EnemyHQ</code>, <code>INDFORGE_FireSupport</code>, <code>INDFORGE_AIDoctrine</code>), then restart: the server writes them again with the new settings.",
-    "<b>New folders</b> (<code>INDFORGE_AIBudget</code>, <code>INDFORGE_Movement</code>, <code>INDFORGE_RadioAlerts</code>, <code>INDFORGE_DroneTeam</code>, <code>INDFORGE_NightGear</code>, <code>INDFORGE_MavicLight</code>, <code>INDFORGE_RadarTruck</code>) are created on their own at the first start.",
-    "<b>Careful:</b> deleting a file also erases the settings you changed in it. Write them down first."
+    "<b>Automatic update (from the version after 2.1.0):</b> at server start, each <code>$profile:INDFORGE_*/config.json</code> file updates itself to the version of the mod: new settings added, settings dropped by the mod removed, values you never changed moved to the new defaults, your own values kept. Help texts (<code>_</code> keys) follow the mod.",
+    "<b>Nothing to delete or copy:</b> update the mod, then restart the server. No reference copy to upload to your host. Files written by earlier versions are updated too, and new folders are created on their own.",
+    "<b>Two files next to each <code>config.json</code>:</b> <code>config.before_update.json</code>, a copy of the old file made before each update; <code>config.defaults.json</code>, the defaults of the version that wrote the file. Do not delete the latter: it is how the mod tells your own values apart.",
+    "<b>Good to know:</b> a value equal to the old default counts as never changed, and moves to the new default; in a file written by an older version, so does any value equal to a past default of the mod. An unreadable file (invalid JSON) is not updated. The server log says, for each file, how many settings changed."
   ],
-  "cfgtip.next": "<b>In preparation, not available yet:</b> automatic update of the settings at server start (new keys added, values never changed moved to the new defaults, your own values kept, a backup copy of the old file).",
   "cfg.aibudget": "New in Conflict PvE 2.1.0. Read at each session start. Admin command: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "New in Conflict PvE 2.1.0: settings of the Radar/Jammer Bigfoot truck.",
   "home.title": "HQ",
@@ -177,7 +176,7 @@
     "Write a configuration file, for example <code>server.json</code> (structure below).",
     "Start the server with <code>-config</code> pointing to that file and <code>-profile</code> pointing to a folder it can write to. That folder is what our mods call <code>$profile:</code>.",
     "Add our mods to <code>game.mods</code>: each mod page gives the full block ready to paste, and the scenario ID to put in <code>game.scenarioId</code>.",
-    "Start once, stop, then drop our <code>config.json</code> files into the profile folder (section 4) and start again."
+    "Start once: each system writes its own <code>config.json</code> file in the profile folder (section 4). To change a setting, stop the server, edit the file, then start again."
   ],
   "admins.json": "2. Generic server.json",
   "admins.json_p": "The usual structure of a Reforger dedicated-server configuration. Fill in your own values; ports shown are the documented defaults. Keep <code>passwordAdmin</code> out of any file you share.",
@@ -187,10 +186,10 @@
   "admins.profile": "4. Profile files",
   "admins.profile_s": [
     "<code>$profile:</code> is the folder given to the server with <code>-profile</code>. A file named <code>$profile:INDFORGE_Weather/config.json</code> lives in <code>&lt;profile&gt;/INDFORGE_Weather/config.json</code>.",
-    "A missing file is created with its defaults at startup. An existing file is never overwritten: to take a new default, put the reference copy back.",
-    "Every key <code>Name</code> comes with a help key <code>_Name</code> right above it. The mod never reads help keys: they are there for you, and can be deleted.",
+    "A missing file is created with its defaults at startup. An existing file is updated at startup to the version of the mod, and your own values are kept (details in section 6).",
+    "Every key <code>Name</code> comes with a help key <code>_Name</code> right above it. The mod never reads help keys: they are there for you, and it refreshes them at each start.",
     "Most files are read once at startup: restart the server after a change. Never edit a file while the server writes to it.",
-    "Do not delete a key to \"go back to default\": the code fallback is not always the shipped value. Copy the original value back instead."
+    "To go back to a default, put the original value back (section 6 gives it), or delete the whole file: it is written again with every default at the next start. A key you remove from the file stays removed as long as <code>config.defaults.json</code> is there (its help key comes back, though)."
   ],
   "admins.cmds": "5. In-game commands",
   "admins.cmds_p": "Typed in the in-game chat by a player with the server administrator or session administrator role, or sent through RCON with admin permission. Answers come back in the chat.",
@@ -204,10 +203,11 @@
   "admins.logs": "7. Server log",
   "admins.logs_p": "Our systems write tagged lines in the server log. Search for these tags to follow what they do:",
   "admins.logs_s": [
-    "<code>INDFORGE enemy HQ:</code> tracks, groups sent, plans, ambushes, strikes, and a summary every 5 minutes.",
+    "<code>INDFORGE enemy HQ:</code> tracks, groups sent, plans, ambushes, strikes, learning (<code>INDFORGE enemy HQ: learning</code>), and a summary every 5 minutes.",
     "<code>INDFORGE AI doctrine:</code> at startup, on weather changes and every 5 minutes.",
     "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> and <code>INDFORGE fuel truck:</code> base capture.",
-    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code> — and, in the next update, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code>, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "Settings update: at startup, each system writes with its tag <code>updated to this version</code> and the number of settings added, defaults updated, values kept, settings removed and help texts updated; <code>is up to date</code> when nothing changes but your values are kept; <code>defaults written there</code> for a new file; <code>is not valid JSON</code> for an unreadable file, left as is.",
     "AI Framework (in development, not released yet): lines starting with <code>[INDF_CombatHeliConfig]</code>, <code>[INDF_POIManager]</code>, <code>[INDF_MilitaryGarrisonManager]</code>, <code>[INDF_CounterAttackDirector]</code> and <code>[INDF_CombatHeliSpawner]</code>."
   ],
   "cmd.setrank": "Sets a player's rank. Exact in-game name, then the rank name (PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR…) or its number. The rank is saved across restarts.",
@@ -215,7 +215,7 @@
   "cmd.aidoctrine_mod": "Multiplies every engagement range by a factor, for some seconds or until switched off, to react to an event without a restart.",
   "cmd.aibudget": "AI budget around the players: show its status, switch it on or off.",
   "cmd.enemyhq": "Shows the enemy headquarters: tracks, groups, plans.",
-  "cmd.enemyhq_here": "Reports your position to the enemy HQ, for tests: as seen by a patrol, or by a drone with drone; vehicle reports you in a vehicle. A group comes if one is free.",
+  "cmd.enemyhq_here": "Reports your position to the enemy HQ, for tests: as seen by a patrol, or by a drone with drone; vehicle reports you in a vehicle. A group comes if one is free. These tests teach the HQ nothing.",
   "cmd.enemyhq_rb": "Lists the persistent roadblocks. reset removes them all, then lays a new set at once (up to RoadblockStartCount); the road memory is kept.",
   "cmd.enemyhq_strike": "Calls a strike, for tests. glide and missile hit about 100 m in front of the admin; geran2 and geran4 send a Geran salvo on a mark about 150 m in front of him; flyby passes over him. chase: a Su-57 passes over the admin, then comes back the other way, chased by F-22. A flyby within AirChaseRadarRange (1500 m by default) of a players' radar that is on becomes a chase too (if AirChaseRadar is enabled).",
   "cmd.firesupport": "Enemy mortars: status (batteries, rounds, crews, missions), on, off (ends the missions under way), reload the settings, or here: a full observed mission (adjusting round, then fire for effect) on the admin's own position, for tests. A battery already set up and free can fire from half of BatteryMinDistance up to BatteryMaxDistance; a new battery needs an enemy base between BatteryMinDistance and BatteryMaxDistance (900 and 3500 m by default), with no player within BatteryPlayerDistance (600 m by default) of it.",
@@ -237,7 +237,8 @@
     "<b>Prediction.</b> Two reports give your direction and speed. The group heads where you should be by now, not where you were seen.",
     "<b>Search.</b> A cold track is searched around its estimated position, on a radius that grows with time, then the group returns.",
     "<b>Formations.</b> Column on the march, wedge on approach, line on assault and on contact.",
-    "<b>Size.</b> Hunter groups and helicopter paratroopers grow with the number of players nearby."
+    "<b>Size.</b> Hunter groups and helicopter paratroopers grow with the number of players nearby.",
+    "<b>Learning.</b> The HQ remembers which attack plans and ambushes worked against the players of this server, by situation: on foot or in a vehicle, by day or by night, in clear or bad weather, alone or in a group. It draws a little more often the ones that did better than the others in the same situation, and a little less the ones that did worse, never giving one up, and only among those its rules allow. It slowly forgets, a little at each new game. It all happens in the mod: no outside service, no player identifier."
   ],
   "intel.doctrine": "Combat doctrine",
   "intel.doctrine_p": "Every enemy soldier follows a doctrine level that sets when he opens fire on infantry, from how far, and how he withdraws.",
@@ -831,5 +832,7 @@
   "sparks.kw.server": "server host hosting dedicated install config setting settings json admin port profile log logs rcon scenario",
   "sparks.kw.play": "how use key play player rank base build tip tips help mortar drone jam",
   "sparks.kw.news": "news new update next roadmap changelog version coming release",
-  "sparks.kw.team": "team who about indforge studio contact community"
+  "sparks.kw.team": "team who about indforge studio contact community",
+  "cmd.enemyhq_learn": "Enemy HQ learning. On its own, the command says whether it is on, how many weights it knows, and the choices farthest from normal; plan or ambush shows only the attack plans or the ambushes, followed by a situation (for example F-D-C-1: on foot, by day, clear weather, one player) to see only that one. reset erases what was learned (all of it, or only plan or ambush) and writes learning.json again. on and off turn learning on or off until the next start, without erasing anything. test teaches a result by hand (family, choice, situation and a score from 0 to 1), for tests.",
+  "cfg.enemyhq": "The <code>Learning*</code> keys set how the HQ learns. Its memory is in <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, next to this file: never in the game save, no player identifier, written every 5 minutes when it changed, at game end and after a reset. It is not a settings file. Admin command: <code>#enemyhq learning</code>."
 }

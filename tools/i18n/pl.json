@@ -110,12 +110,11 @@
   "log.see_cfg": "Nowe i zastąpione pliki ustawień <code>$profile</code>: zobacz uwagi dla administratorów serwera w {m}, build {b}",
   "cfgtip.h": "Administratorzy serwera: pliki ustawień po aktualizacji",
   "cfgtip.s": [
-    "<b>Dlaczego:</b> każdy plik <code>$profile:INDFORGE_*/config.json</code> powstaje tylko wtedy, gdy go brakuje, i nigdy potem nie jest aktualizowany. Po aktualizacji moda serwer zachowuje stare ustawienia.",
-    "<b>Z Conflict PvE 2.1.0:</b> po aktualizacji zatrzymaj serwer, usuń <code>config.json</code> systemów, które się zmieniły (<code>INDFORGE_Weather</code>, <code>INDFORGE_EnemyHQ</code>, <code>INDFORGE_FireSupport</code>, <code>INDFORGE_AIDoctrine</code>), i uruchom go ponownie: serwer utworzy je od nowa z nowymi ustawieniami.",
-    "<b>Nowe foldery</b> (<code>INDFORGE_AIBudget</code>, <code>INDFORGE_Movement</code>, <code>INDFORGE_RadioAlerts</code>, <code>INDFORGE_DroneTeam</code>, <code>INDFORGE_NightGear</code>, <code>INDFORGE_MavicLight</code>, <code>INDFORGE_RadarTruck</code>) tworzą się same przy pierwszym uruchomieniu.",
-    "<b>Uwaga:</b> usunięcie pliku kasuje też ustawienia, które w nim zmieniłeś. Zapisz je wcześniej."
+    "<b>Automatyczna aktualizacja (od wersji następującej po 2.1.0):</b> przy starcie serwera każdy plik <code>$profile:INDFORGE_*/config.json</code> sam aktualizuje się do wersji moda: nowe ustawienia zostają dodane, ustawienia wycofane z moda usunięte, wartości, których nigdy nie zmieniałeś, przechodzą na nowe domyślne, a twoje własne wartości zostają zachowane. Teksty pomocy (klucze <code>_</code>) podążają za modem.",
+    "<b>Nic do usuwania ani kopiowania:</b> zaktualizuj moda, potem uruchom serwer ponownie. Żadnej kopii referencyjnej do wgrywania u hostingodawcy. Pliki zapisane przez wcześniejsze wersje też są aktualizowane, a nowe foldery tworzą się same.",
+    "<b>Dwa pliki obok każdego <code>config.json</code>:</b> <code>config.before_update.json</code>, kopia starego pliku robiona przed każdą aktualizacją; <code>config.defaults.json</code>, wartości domyślne wersji, która zapisała plik. Nie usuwaj tego drugiego: dzięki niemu mod rozpoznaje twoje własne wartości.",
+    "<b>Warto wiedzieć:</b> wartość równa staremu domyślnemu uznawana jest za nigdy niezmienioną i przechodzi na nową domyślną; w pliku zapisanym przez starszą wersję dotyczy to każdej wartości równej którejś z dawnych domyślnych moda. Nieczytelny plik (błędny JSON) nie jest aktualizowany. Dziennik serwera podaje dla każdego pliku, ile ustawień się zmieniło."
   ],
-  "cfgtip.next": "<b>W przygotowaniu, jeszcze niedostępne:</b> automatyczna aktualizacja ustawień przy starcie serwera (nowe klucze dodane, nigdy niezmieniane wartości ustawione na nowe domyślne, twoje wartości zachowane, kopia zapasowa starego pliku).",
   "cfg.aibudget": "Nowość w Conflict PvE 2.1.0. Odczytywany na początku każdej sesji. Polecenie admina: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nowość w Conflict PvE 2.1.0: ustawienia ciężarówki Radar/Zagłuszarka Bigfoot.",
   "home.title": "Sztab",
@@ -177,7 +176,7 @@
     "Utwórz plik konfiguracji, na przykład <code>server.json</code> (struktura poniżej).",
     "Uruchom serwer z <code>-config</code> wskazującym ten plik i <code>-profile</code> wskazującym folder, do którego może zapisywać. Ten folder nasze mody nazywają <code>$profile:</code>.",
     "Dodaj nasze mody do <code>game.mods</code>: strona każdego moda podaje pełny blok gotowy do wklejenia oraz ID scenariusza do wpisania w <code>game.scenarioId</code>.",
-    "Uruchom raz, zatrzymaj, następnie wrzuć nasze pliki <code>config.json</code> do folderu profilu (sekcja 4) i uruchom ponownie."
+    "Uruchom raz: każdy system sam zapisuje swój plik <code>config.json</code> w folderze profilu (sekcja 4). Aby zmienić ustawienie, zatrzymaj serwer, zmień plik i uruchom ponownie."
   ],
   "admins.json": "2. Ogólny server.json",
   "admins.json_p": "Typowa struktura konfiguracji serwera dedykowanego Reforger. Uzupełnij własnymi wartościami; pokazane porty to udokumentowane domyślne. Nie umieszczaj <code>passwordAdmin</code> w żadnym udostępnianym pliku.",
@@ -187,10 +186,10 @@
   "admins.profile": "4. Pliki profilu",
   "admins.profile_s": [
     "<code>$profile:</code> to folder przekazany serwerowi przez <code>-profile</code>. Plik o nazwie <code>$profile:INDFORGE_Weather/config.json</code> znajduje się w <code>&lt;profile&gt;/INDFORGE_Weather/config.json</code>.",
-    "Brakujący plik jest tworzony z wartościami domyślnymi przy starcie. Istniejący plik nigdy nie jest nadpisywany: aby przyjąć nową wartość domyślną, przywróć kopię referencyjną.",
-    "Każdy klucz <code>Name</code> ma klucz pomocy <code>_Name</code> tuż nad nim. Mod nigdy nie czyta kluczy pomocy: są dla ciebie i można je usunąć.",
+    "Brakujący plik jest tworzony z wartościami domyślnymi przy starcie. Istniejący plik jest przy starcie aktualizowany do wersji moda, a twoje własne wartości zostają zachowane (szczegóły w sekcji 6).",
+    "Każdy klucz <code>Nazwa</code> ma tuż nad sobą klucz pomocy <code>_Nazwa</code>. Mod nigdy nie czyta kluczy pomocy: są dla ciebie, a mod odświeża je przy każdym starcie.",
     "Większość plików jest czytana raz przy starcie: po zmianie zrestartuj serwer. Nigdy nie edytuj pliku, gdy serwer do niego zapisuje.",
-    "Nie usuwaj klucza, by „wrócić do domyślnej\": wartość zapasowa w kodzie nie zawsze jest wartością dostarczoną. Skopiuj zamiast tego oryginalną wartość."
+    "Aby wrócić do wartości domyślnej, wpisz z powrotem oryginalną wartość (podaje ją sekcja 6) albo usuń cały plik: przy następnym starcie zostanie zapisany od nowa ze wszystkimi wartościami domyślnymi. Klucz, który usuniesz z pliku, pozostaje usunięty, dopóki jest <code>config.defaults.json</code> (jego klucz pomocy jednak wraca)."
   ],
   "admins.cmds": "5. Komendy w grze",
   "admins.cmds_p": "Wpisywane na czacie w grze przez gracza z rolą administratora serwera lub administratora sesji albo wysyłane przez RCON z uprawnieniami admina. Odpowiedzi wracają na czat.",
@@ -204,10 +203,11 @@
   "admins.logs": "7. Log serwera",
   "admins.logs_p": "Nasze systemy zapisują w logu serwera oznaczone linie. Szukaj tych tagów, by śledzić, co robią:",
   "admins.logs_s": [
-    "<code>INDFORGE enemy HQ:</code> ślady, wysłane grupy, plany, zasadzki, uderzenia oraz podsumowanie co 5 minut.",
+    "<code>INDFORGE enemy HQ:</code> ślady, wysłane grupy, plany, zasadzki, uderzenia, uczenie (<code>INDFORGE enemy HQ: learning</code>) i podsumowanie co 5 minut.",
     "<code>INDFORGE AI doctrine:</code> przy starcie, przy zmianach pogody i co 5 minut.",
     "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> i <code>INDFORGE fuel truck:</code> przejęcie bazy.",
-    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code> — a w następnej aktualizacji <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code>, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>.",
+    "Aktualizacja ustawień: przy starcie każdy system zapisuje ze swoim tagiem <code>updated to this version</code> i liczbę dodanych ustawień, zaktualizowanych wartości domyślnych, zachowanych wartości, usuniętych ustawień i zaktualizowanych tekstów pomocy; <code>is up to date</code>, gdy nic się nie zmienia, ale twoje wartości są zachowane; <code>defaults written there</code> dla nowo utworzonego pliku; <code>is not valid JSON</code> dla nieczytelnego pliku, pozostawionego bez zmian.",
     "AI Framework (w trakcie tworzenia, jeszcze nie opublikowany): linie zaczynające się od <code>[INDF_CombatHeliConfig]</code>, <code>[INDF_POIManager]</code>, <code>[INDF_MilitaryGarrisonManager]</code>, <code>[INDF_CounterAttackDirector]</code> i <code>[INDF_CombatHeliSpawner]</code>."
   ],
   "cmd.setrank": "Ustawia rangę gracza. Dokładna nazwa w grze, potem nazwa rangi (PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR…) lub jej numer. Ranga jest zapisywana między restartami.",
@@ -215,7 +215,7 @@
   "cmd.aidoctrine_mod": "Mnoży wszystkie zasięgi walki przez współczynnik, na kilka sekund lub do wyłączenia, aby zareagować na zdarzenie bez restartu.",
   "cmd.aibudget": "Budżet AI wokół graczy: pokazanie stanu, włączenie lub wyłączenie.",
   "cmd.enemyhq": "Pokazuje dowództwo wroga: ślady, grupy, plany.",
-  "cmd.enemyhq_here": "Zgłasza twoją pozycję dowództwu wroga, do testów: jakby widział cię patrol, albo dron z drone; vehicle zgłasza cię w pojeździe. Grupa przychodzi, jeśli jakaś jest wolna.",
+  "cmd.enemyhq_here": "Zgłasza twoją pozycję dowództwu wroga, do testów: jakby widział cię patrol, albo dron z drone; vehicle zgłasza cię w pojeździe. Grupa przychodzi, jeśli jakaś jest wolna. Te testy niczego nie uczą dowództwa.",
   "cmd.enemyhq_rb": "Wyświetla trwałe blokady drogowe. reset usuwa je wszystkie, po czym od razu stawia nowy zestaw (do RoadblockStartCount); pamięć dróg zostaje zachowana.",
   "cmd.enemyhq_strike": "Wywołuje uderzenie do testów. glide i missile trafiają około 100 m przed adminem; geran2 i geran4 wysyłają salwę Geranów na punkt około 150 m przed nim; flyby przelatuje nad nim. chase: Su-57 przelatuje nad adminem, a potem wraca w przeciwnym kierunku, ścigany przez F-22. Flyby bliżej niż AirChaseRadarRange (domyślnie 1500 m) od włączonego radaru graczy też staje się pościgiem (jeśli AirChaseRadar jest włączone).",
   "cmd.firesupport": "Wrogie moździerze: status (baterie, pociski, obsługi, misje), on, off (kończy trwające misje), ponowne wczytanie ustawień lub here: pełna obserwowana misja (strzał korygujący, potem ogień skuteczny) na pozycję admina, do testów. Bateria już ustawiona i wolna może strzelać od połowy BatteryMinDistance do BatteryMaxDistance; nowa bateria wymaga wrogiej bazy między BatteryMinDistance a BatteryMaxDistance (domyślnie 900 i 3500 m), bez graczy bliżej niż BatteryPlayerDistance (domyślnie 600 m) od niej.",
@@ -237,7 +237,8 @@
     "<b>Przewidywanie.</b> Dwa meldunki dają twój kierunek i prędkość. Grupa zmierza tam, gdzie powinieneś już być, a nie tam, gdzie cię widziano.",
     "<b>Przeszukiwanie.</b> Zimny ślad jest przeszukiwany wokół szacowanej pozycji, na promieniu rosnącym z czasem, po czym grupa wraca.",
     "<b>Szyki.</b> Kolumna w marszu, klin przy podejściu, linia przy ataku i w kontakcie.",
-    "<b>Wielkość.</b> Grupy łowców i śmigłowcowi spadochroniarze rosną wraz z liczbą pobliskich graczy."
+    "<b>Wielkość.</b> Grupy łowców i śmigłowcowi spadochroniarze rosną wraz z liczbą pobliskich graczy.",
+    "<b>Uczenie się.</b> Dowództwo zapamiętuje, które plany ataku i zasadzki zadziałały przeciw graczom tego serwera, zależnie od sytuacji: pieszo czy w pojeździe, w dzień czy w nocy, przy dobrej czy złej pogodzie, w pojedynkę czy w grupie. Trochę częściej wybiera te, które w tej samej sytuacji wypadły lepiej od innych, a trochę rzadziej te, które wypadły gorzej, nigdy żadnego nie porzucając, i tylko spośród tych, na które pozwalają jego zasady. Powoli zapomina, trochę przy każdej nowej grze. Wszystko dzieje się w modzie: żadnej usługi zewnętrznej, żadnych identyfikatorów graczy."
   ],
   "intel.doctrine": "Doktryna bojowa",
   "intel.doctrine_p": "Każdy żołnierz wroga stosuje poziom doktryny, który określa, kiedy otwiera ogień do piechoty, z jakiej odległości i jak się wycofuje.",
@@ -831,5 +832,7 @@
   "sparks.kw.server": "serwer hostowac hosting dedykowany instalacja konfiguracja ustawienie ustawienia json admin port profil dziennik log logi rcon scenariusz",
   "sparks.kw.play": "jak uzywac klawisz grac gracz stopien baza budowac karta karty pomoc mozdzierz dron zagluszarka",
   "sparks.kw.news": "news nowosci aktualizacja roadmap changelog wersja nadchodzi",
-  "sparks.kw.team": "zespol kto indforge studio kontakt spolecznosc"
+  "sparks.kw.team": "zespol kto indforge studio kontakt spolecznosc",
+  "cmd.enemyhq_learn": "Uczenie się dowództwa wroga. Samo polecenie mówi, czy jest włączone, ile wag zna, i podaje wybory najbardziej odbiegające od normy; plan lub ambush pokazuje tylko plany ataku albo zasadzki, a dodana sytuacja (np. F-D-C-1: pieszo, w dzień, dobra pogoda, jeden gracz) zawęża widok do niej. reset kasuje to, czego się nauczyło (wszystko albo tylko plan lub ambush), i zapisuje learning.json od nowa. on i off włączają lub wyłączają uczenie do następnego startu, niczego nie kasując. test uczy wyniku ręcznie (rodzina, wybór, sytuacja i wynik od 0 do 1), do testów.",
+  "cfg.enemyhq": "Klucze <code>Learning*</code> ustawiają uczenie się dowództwa. Jego pamięć jest w <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, obok tego pliku: nigdy w zapisie gry, bez identyfikatorów graczy, zapisywana co 5 minut, gdy się zmieniła, na koniec gry i po reset. To nie jest plik ustawień. Polecenie admina: <code>#enemyhq learning</code>."
 }
