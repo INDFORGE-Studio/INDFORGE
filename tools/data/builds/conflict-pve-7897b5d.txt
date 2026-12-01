@@ -1,7 +1,7 @@
 INDFORGE - Conflict PvE - Update
 
 ALLIED HQ
-- New allied HQ tablet for the commander: 155 mm artillery, 81 mm mortar and air strike calls on a target within 2 km of the caller, one cooldown per player.
+- New allied HQ tablet for squad leaders: 155 mm artillery, 81 mm mortar and air strike calls on a target within 2 km of the caller, one cooldown per player.
 - Calls are relayed by a deployed radar truck or a mobile HQ (5 km).
 
 WEATHER
