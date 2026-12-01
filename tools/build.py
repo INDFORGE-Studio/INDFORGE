@@ -106,6 +106,7 @@ COMMANDS = [
     ("#weather thundersync [on|off] | soundspeed [on|off] | rainthunder [on|off|test]", "cmd.weather_thunder", "in"),
     ("#weather lightning [metres] [Cloud|Spider|Bolt|Multi|Flicker] [Clap|Roll|Far|Long|Rain] [sync|nosync]", "cmd.weather_lightning", "in"),
     ("#nightgear status", "cmd.nightgear", "in"),
+    ("#vehicleunstuck status | list | on | off | rekick | teleport | reset", "cmd.vehicleunstuck", "in"),
 ]
 
 # Profile folders of features merged after the current Conflict PvE Workshop release (shown as Incoming).
@@ -113,7 +114,9 @@ COMMANDS = [
 CFG_INCOMING = set()
 
 # Site notes shown above a settings table (i18n key), by profile folder.
-CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_EnemyHQ": "cfg.enemyhq", "INDFORGE_RadarTruck": "cfg.radartruck"}
+CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_EnemyHQ": "cfg.enemyhq", "INDFORGE_RadarTruck": "cfg.radartruck",
+             "INDFORGE_AlliedHQ": "cfg.alliedhq", "INDFORGE_AmbientVehicles": "cfg.ambientvehicles",
+             "INDFORGE_VehicleUnstuck": "cfg.vehicleunstuck"}
 
 # News sections about features merged after the current Conflict PvE Workshop release (shown as Incoming).
 # Emptied when Conflict PvE 2.1.0 shipped them all (light, plans, ambush, air, weather, night, radio).
@@ -196,6 +199,60 @@ TIPS_FR_ONLY = not os.path.exists(os.path.join(_TIPS_DIR, "en.json"))
 for _l in SRC:
     _p = os.path.join(_TIPS_DIR, _l + ".json")
     SRC[_l].update(load(_p if os.path.exists(_p) else os.path.join(_TIPS_DIR, "fr.json")))
+# Changelogs (Workshop texts and complete build logs) are written in English; the site shows them
+# translated. tools/i18n/logs/en.json is regenerated from mods.json and tools/data/builds/; the other
+# languages map the same ids (same rule as the settings help texts). Build-log headings and title lines
+# stay as written. Unlisted mods are skipped: their changelog never reaches the language packs.
+_LOG_HEAD = re.compile(r"^[A-Z][A-Z /&-]*[A-Z](\s*\([^)]*\))?$")
+
+
+def log_id(s):
+    return "q." + hashlib.sha1(s.encode("utf-8")).hexdigest()[:10]
+
+
+def log_units(log):
+    """Build log -> [(kind, text)], kind: title (first line, when not an item), h3, li or p."""
+    out, lines = [], log.strip().split("\n")
+    if not lines[0].startswith("- "):
+        out.append(("title", lines[0]))
+        lines = lines[1:]
+    for line in lines:
+        line = line.strip()
+        if line.startswith("- "):
+            out.append(("li", line[2:]))
+        elif line:
+            out.append(("h3" if _LOG_HEAD.match(line) else "p", line))
+    return out
+
+
+_MODS_RAW = load(os.path.join(TOOLS, "data", "mods.json"))["mods"]
+_LISTED = {_m["slug"] for _m in _MODS_RAW if not _m["unlisted"]}
+LOG_EN = {}
+for _m in _MODS_RAW:
+    if _m["slug"] in _LISTED and _m.get("changelog"):
+        LOG_EN[log_id(_m["changelog"].strip())] = _m["changelog"].strip()
+_BDIR = os.path.join(TOOLS, "data", "builds")
+for _fn in sorted(os.listdir(_BDIR)):
+    if _fn.endswith(".txt") and _fn.rsplit("-", 1)[0] in _LISTED:
+        with open(os.path.join(_BDIR, _fn), encoding="utf-8") as _fh:
+            for _k, _x in log_units(_fh.read().partition("=== SERVER MOD LIST")[0]):
+                if _k in ("li", "p"):
+                    LOG_EN[log_id(_x)] = _x
+_LOG_DIR = os.path.join(TOOLS, "i18n", "logs")
+os.makedirs(_LOG_DIR, exist_ok=True)
+with open(os.path.join(_LOG_DIR, "en.json"), "w", encoding="utf-8", newline="\n") as _fh:
+    json.dump(LOG_EN, _fh, ensure_ascii=False, indent=1)
+    _fh.write("\n")
+for _l in SRC:
+    _p = os.path.join(_LOG_DIR, _l + ".json")
+    _d = LOG_EN if _l == "en" else (load(_p) if os.path.exists(_p) else {})
+    _miss = [k for k in LOG_EN if not _d.get(k)]
+    if _miss and "--draft" not in sys.argv:
+        sys.exit("log i18n %s: %d changelog texts missing (e.g. %s)" % (_l, len(_miss), _miss[:3]))
+    _extra = set(_d) - set(LOG_EN)
+    if _extra:
+        print("log i18n %s: %d stale entries ignored" % (_l, len(_extra)))
+    SRC[_l].update({k: H(_d.get(k) or LOG_EN[k]) for k in LOG_EN})
 FLAT = {l: flatten(SRC[l]) for l in SRC}
 E = FLAT["en"]
 for l, d in FLAT.items():
@@ -333,6 +390,9 @@ assert sorted(MODS) == sorted(ORDER), "slug list mismatch"
 OUR_IDS = {m["guid"] for m in MODS.values() if m["guid"]}
 LATEST_GAME = max((m["game"] for m in MODS.values() if m["game"]), key=lambda v: [int(x) for x in v.split(".")])
 CPVE_VER = MODS["conflict-pve"]["version"]
+# Version that shipped the Bigfoot, server performance and weather projects (wip_block), and its Workshop date.
+WIP_VER = "2.1.0"
+WIP_DATE = dict(MODS["conflict-pve"]["versions"])[WIP_VER]
 THIRD_PARTY = {d["id"] for m in MODS.values() for d in m["deps"]} - OUR_IDS - {BASE_GAME}
 CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # Development builds whose complete changelog (admin notes included) lives on the mod page under a
@@ -340,16 +400,23 @@ CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # Text: tools/data/builds/<slug>-<id>.txt, quoted as written (English). Entry: (build, version it follows,
 # version it was published as, or None). The build stays "Incoming" while the Workshop still shows the
 # version it follows; the published version is set by hand once the Workshop page shows it.
-BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0")], "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
+# Every build of a slug keeps its section and anchor on the mod page (newest first); only the latest
+# one must match the dependency list shown on the page.
+BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0")], "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
+# Mods required after a build went out, appended at the end of the page's dependency list (load order):
+# (slug, build) -> (mod ids, slug of the mod that needs them, its version).
+LATER_MODS = {("forest", "b2e7e63"): (("69A8A34027DA65C5", "69BAEE0D439966FE"), "conflict-pve", "2.2.0")}
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
-CFG_TIP_BUILDS = {("conflict-pve", "77bd6c4"), ("forest", "b2e7e63")}
+CFG_TIP_BUILDS = {("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
 RHS_EULA_MODS = ("conflict-pve", "forest")
 RHS_EULA = "https://docs.rhsmods.org/rhs-status-quo-user-documentation/arma-reforger/rhs-status-quo/eula"
 # Required sound credit, shown word for word in every language.
 SOUND_CREDIT = "Additional sounds: Joseph SARDIN - LaSonotheque.org"
+# Required credit of the skies adapted from Lighting and Weather Overhaul (Conflict PvE 2.2.0), word for word.
+SKY_CREDIT = "Sky settings adapted from Lighting and Weather Overhaul (APL)"
 
 
 def name(m):
@@ -662,8 +729,8 @@ def stat_items(m):
 def wip_block(id_, code):
     """The Bigfoot, server performance and weather projects, shipped with Conflict PvE 2.1.0 (texts from its changelog).
     Same chip as the shipped commands ("In service"), with the version they came with."""
-    v = {"v": CPVE_VER}
-    shipped = t("ui.in_service", "span", "chip chip-operational") + '<span class="mono dim">v%s</span>' % H(CPVE_VER)
+    v = {"v": WIP_VER}
+    shipped = t("ui.in_service", "span", "chip chip-operational") + '<span class="mono dim">v%s</span>' % H(WIP_VER)
     # "Written" group: code not compiled yet; hidden while empty
     written = ('<h4>%s</h4><ul class="feat feat-plan">%s</ul>\n  ' % (t("ew.written_h"), tl("ew.written"))
                if SRC["en"]["ew.written"] else "")
@@ -684,7 +751,7 @@ def wip_block(id_, code):
   <article class="proj proj-s"><h3>%s %s</h3>%s</article>
 </div>""" % (t("wip.perf"), shipped, t("wip.perf_p", "p"), t("wip.wx"), shipped, t("wip.wx_p", "p"))
     return sec(id_, "wip.h", body, code, "sec-done",
-               t("wip.d", "p", "dim", {"v": CPVE_VER, "d": MODS["conflict-pve"]["updated"]}), targs=v)
+               t("wip.d", "p", "dim", {"v": WIP_VER, "d": WIP_DATE}), targs=v)
 
 
 def badge_inc():
@@ -754,7 +821,10 @@ def deps_section(m):
     else:
         intro += t("deps.none", "p", "dim")
     if slug in BUILDS:
-        intro += t("deps.order", "p", "dim", {"b": BUILDS[slug][-1][0]})
+        bid = BUILDS[slug][-1][0]
+        later = LATER_MODS.get((slug, bid))
+        intro += (t("deps.later", "p", "dim", {"b": bid, "n": len(later[0]), "m": name(MODS[later[1]]), "v": later[2]}) if later
+                  else t("deps.order", "p", "dim", {"b": bid}))
     rows = "".join(
         "<tr><td>%d</td><td>%s</td><td><code>%s</code></td><td>%s</td></tr>" % (
             i + 1, ext(WORKSHOP + d["id"], H(d["name"])), d["id"], H(d.get("author") or "—"))
@@ -783,10 +853,7 @@ def deps_section(m):
     return sec("deps", "sec.deps", body, "05")
 
 
-_LOG_HEAD = re.compile(r"^[A-Z][A-Z /&-]*[A-Z](\s*\([^)]*\))?$")
-
-
-def build_sec(m, bid, after, pub, code):
+def build_sec(m, bid, after, pub, code, latest=True):
     """Complete changelog of one development build, under its permanent anchor #build-<id>."""
     slug = m["slug"]
     with open(os.path.join(TOOLS, "data", "builds", "%s-%s.txt" % (slug, bid)), encoding="utf-8") as f:
@@ -794,30 +861,31 @@ def build_sec(m, bid, after, pub, code):
     log, _, tail = txt.partition("=== SERVER MOD LIST")
     mods = tail[tail.index('"mods": ['):tail.index("\n]") + 2]
     # The server mod list of the build must be exactly the dependency list shown on the page.
-    listed = re.findall(r'\{"modId": "([0-9A-F]{16})", "name": "([^"]*)"\}', mods)
-    entries = dep_lists(m)[0]
-    assert listed == [(e["id"], e["name"]) for e in entries], "build %s: mod list differs from mods.json deps" % bid
+    listed = re.findall(r'\{ ?"modId": "([0-9A-F]{16})", "name": "([^"]*)" ?\}', mods)
+    assert len(listed) == mods.count('"modId"'), "build %s: unreadable mod list line" % bid
+    later = LATER_MODS.get((slug, bid))
+    if latest:
+        entries = [e for e in dep_lists(m)[0] if not later or e["id"] not in later[0]]
+        assert listed == [(e["id"], e["name"]) for e in entries], "build %s: mod list differs from mods.json deps" % bid
     assert ("Build: %s" % bid) in tail, "build %s: build line missing" % bid
     out, items = [], []
     def flush():
         if items:
-            out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % H(x) for x in items))
+            out.append("<ul>%s</ul>" % "".join(t(log_id(x), "li") for x in items))
             del items[:]
-    lines = log.strip().split("\n")
-    if not lines[0].startswith("- "):
-        out.append('<p class="mono dim">%s</p>' % H(lines[0]))  # title line, when the text has one
-        lines = lines[1:]
-    for line in lines:
-        line = line.strip()
-        if line.startswith("- "):
-            items.append(line[2:])
+    for kind, line in log_units(log):
+        if kind == "li":
+            items.append(line)
             continue
         flush()
-        if not line:
-            continue
-        out.append("<h3>%s</h3>" % H(line) if _LOG_HEAD.match(line) else "<p>%s</p>" % H(line))
+        if kind == "title":
+            out.append('<p class="mono dim" lang="en">%s</p>' % H(line))
+        elif kind == "h3":
+            out.append('<h3 lang="en">%s</h3>' % H(line))
+        else:
+            out.append(t(log_id(line), "p"))
     flush()
-    pending = m["version"] == after
+    pending = latest and m["version"] == after
     if not pending:
         # Published: the version it went out as must be in the Workshop history of the mod.
         assert pub and pub in [v for v, _ in m["versions"]], "build %s: published version %s not in the history" % (bid, pub)
@@ -826,13 +894,14 @@ def build_sec(m, bid, after, pub, code):
         s2, b2 = BUILD_SEE[(slug, bid)]
         see = '<p><a href="%s">%s</a></p>' % (url("workshop/%s/#build-%s" % (s2, b2)),
                                               t("log.see_cfg", "span", "", {"m": name(MODS[s2]), "b": b2}))
-    body = """<blockquote class="quote-log" lang="en"><div class="log-txt log-full">%s</div></blockquote>
+    body = """<blockquote class="quote-log"><div class="log-txt log-full">%s</div></blockquote>
 <details class="deps-table">
   <summary>%s</summary>
   <pre class="code" tabindex="0" lang="en"><code>%s</code></pre>
 </details>
-%s%s<p class="mono dim">Build: %s · <a href="#deps">%s</a></p>""" % (
-        "".join(out), t("log.modlist", "span", "", {"n": len(listed)}), H(mods), see,
+%s%s%s<p class="mono dim">Build: %s · <a href="#deps">%s</a></p>""" % (
+        "".join(out), t("log.modlist", "span", "", {"n": len(listed)}), H(mods),
+        t("deps.later", "p", "dim", {"b": bid, "n": len(later[0]), "m": name(MODS[later[1]]), "v": later[2]}) if later else "", see,
         cfg_tip() if (slug, bid) in CFG_TIP_BUILDS else "", H(bid), t("sec.deps"))
     note = (t("log.build_note", "p", "dim", {"b": bid, "v": after}) if pending
             else t("log.build_note_pub", "p", "dim", {"b": bid, "v": pub}))
@@ -855,9 +924,9 @@ def credits_body(m):
     if (k + "adapted") in SRC["en"]:
         body += """
 <h3>%s</h3>%s
-<ul class="feat">%s<li><b>RHS - Status Quo</b> (Red Hammer Studios) — %s</li><li class="credit-req" lang="en">%s</li></ul>
+<ul class="feat">%s<li><b>RHS - Status Quo</b> (Red Hammer Studios) — %s</li><li class="credit-req" lang="en">%s</li><li class="credit-req" lang="en">%s</li></ul>
 <h3>%s</h3>
-<ul class="feat">%s</ul>""" % (t(k + "adapted_h"), t(k + "adapted_p", "p"), tl(k + "adapted"), ext(RHS_EULA, "EULA"), H(SOUND_CREDIT),
+<ul class="feat">%s</ul>""" % (t(k + "adapted_h"), t(k + "adapted_p", "p"), tl(k + "adapted"), ext(RHS_EULA, "EULA"), H(SOUND_CREDIT), H(SKY_CREDIT),
                                t(k + "builtin_h"), tl(k + "builtin"))
     return body
 
@@ -962,10 +1031,13 @@ def mod_page(slug):
     parts.append(deps_section(m))
     if build:
         parts.append(build_sec(m, build[0], build[1], build[2], "06"))
+    older = BUILDS.get(slug, [])[-2::-1]  # earlier builds, newest first, after the Workshop changelog
     if m["changelog"]:
         parts.append(sec("changelog", "sec.changelog",
-                         '%s<blockquote class="quote-log" lang="en"><p class="mono dim">v%s // %s</p><div class="log-txt">%s</div></blockquote>' % (
-                             t("log.workshop_note", "p", "dim"), H(m["version"]), H(m["updated"]), H(m["changelog"].strip())), "06B" if build else "06"))
+                         '%s<blockquote class="quote-log"><p class="mono dim">v%s // %s</p>%s</blockquote>' % (
+                             t("log.workshop_note", "p", "dim"), H(m["version"]), H(m["updated"]), t(log_id(m["changelog"].strip()), "div", "log-txt")), "06B" if build else "06"))
+    for j, (bid, after, pub) in enumerate(older):
+        parts.append(build_sec(m, bid, after, pub, "06" + "CDEFGH"[j], latest=False))
     if m["versions"]:
         lis = "".join('<li><span class="mono">v%s</span><span class="dim mono">%s</span>%s</li>' % (
             H(v), H(d), t("ui.current", "span", "chip chip-cur") if j == 0 else "") for j, (v, d) in enumerate(m["versions"]))
@@ -973,13 +1045,14 @@ def mod_page(slug):
     if has("credits"):
         parts.append(sec("credits", "sec.credits", credits_body(m), "08"))
 
-    toc = "".join('<a href="#%s">%s</a>' % (a, t(kk)) for a, kk in [
+    toc = "".join('<a href="#%s">%s</a>' % (a, t(kk) if kk else t("log.build_toc") + " · " + H(a[6:])) for a, kk in [
         ("overview", "sec.overview"), ("features", "sec.features")]
         + ([(new_id, "sec.incoming" if pending else "sec.new")] if build else [("incoming", "sec.incoming")] if has("inc") else [])
         + ([("setup", "sec.setup")] if has("setup") else []) + ([("admin", "sec.admin")] if has("admin") else [])
         + ([("commands", "sec.commands")] if slug in ("conflict-pve", "forest") else [])
         + [("deps", "sec.deps")] + ([("build-" + build[0], "log.build_toc")] if build else [])
         + ([("changelog", "sec.changelog")] if m["changelog"] else [])
+        + [("build-" + b[0], None) for b in older]
         + ([("versions", "sec.versions")] if m["versions"] else [])
         + ([("credits", "sec.credits")] if has("adapted") else []))
     side = """<aside class="mside">
@@ -1311,8 +1384,8 @@ def changelog():
     rows = "".join('<tr><td class="mono">%s</td><td><a href="%s">%s</a></td><td class="mono">v%s</td></tr>' % (
         d, url("workshop/%s/" % s), H(name(MODS[s])), H(v)) for d, s, v in rel)
     logs = "".join("""<details class="cfg"%s><summary><span>%s</span><span class="cfg-meta mono dim">v%s · %s</span></summary>
-<blockquote class="quote-log" lang="en"><div class="log-txt">%s</div></blockquote></details>""" % (
-        " open" if j == 0 else "", H(name(MODS[s])), H(MODS[s]["version"]), H(MODS[s]["updated"]), H(MODS[s]["changelog"].strip()))
+<blockquote class="quote-log">%s</blockquote></details>""" % (
+        " open" if j == 0 else "", H(name(MODS[s])), H(MODS[s]["version"]), H(MODS[s]["updated"]), t(log_id(MODS[s]["changelog"].strip()), "div", "log-txt"))
         for j, (_, s) in enumerate(latest_updates(len(MODS))) if MODS[s]["changelog"])
     body = phead("LOG-05", "logp.kicker", "logp.h1", "logp.lead") + """<div class="wrap twocol">
   <div>%s</div>

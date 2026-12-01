@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-12-01",
  "mods": [
   {
    "slug": "conflict-pve",
@@ -7,11 +7,11 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.1.0",
-   "size": 406253478,
+   "version": "2.2.1",
+   "size": 406387042,
    "created": "2026-07-02",
-   "updated": "2026-11-24",
-   "game": "1.9.0.37",
+   "updated": "2026-11-27",
+   "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "TheUnknownTeam",
    "contributors": [
@@ -27,6 +27,14 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.2.1",
+     "2026-11-27"
+    ],
+    [
+     "2.2.0",
+     "2026-11-27"
+    ],
     [
      "2.1.0",
      "2026-11-24"
@@ -72,7 +80,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- Server freezes fixed: AI spawn within a budget around each player.\n- Enemy HQ: attack plans, road ambushes, roadblocks, mortar recon-strikes, glide bombs, cruise missiles, Geran raids, Su-57 flybys chased by F-22.\n- Radio alerts from your HQ on the AN/PRC-152.\n- Ukrainian-front weather: 21 episodes, lightning and rolling thunder, full moon, Game Master buttons.\n- Radar/Jammer truck, FP-1 drone truck, stronger M923A1 and FMTV trucks.\n- AWM - Summer Version is no longer a dependency.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- Fixed the dependency list: Cessna 172 added, Modern Compositions removed.",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -308,6 +316,10 @@
     {
      "id": "6AA93D208350694A",
      "name": "S&D Fixed Wing"
+    },
+    {
+     "id": "69BAEE0D439966FE",
+     "name": "Cessna 172"
     }
    ],
    "deps": [
@@ -810,6 +822,16 @@
      "id": "6AA93D208350694A",
      "name": "S&D Fixed Wing",
      "author": "SammyS_"
+    },
+    {
+     "id": "69A8A34027DA65C5",
+     "name": "Propeller Flight Core",
+     "author": "PandaMods"
+    },
+    {
+     "id": "69BAEE0D439966FE",
+     "name": "Cessna 172",
+     "author": "zboq0"
     }
    ],
    "unresolved": [],
@@ -1404,6 +1426,16 @@
      "id": "6AA93D208350694A",
      "name": "S&D Fixed Wing",
      "author": "SammyS_"
+    },
+    {
+     "id": "69A8A34027DA65C5",
+     "name": "Propeller Flight Core",
+     "author": "PandaMods"
+    },
+    {
+     "id": "69BAEE0D439966FE",
+     "name": "Cessna 172",
+     "author": "zboq0"
     }
    ],
    "unresolved": [],

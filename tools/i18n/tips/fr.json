@@ -39,11 +39,11 @@
   "tips.cp-fuel.h": "Garder la base ravitaillée",
   "tips.cp-fuel.s": [
     "Une base à générateur démarre sans ravitaillement : tout vient du générateur.",
-    "En marche, il donne à sa base 10 ravitaillements par litre brûlé, jamais plus que ce que le stock de la base peut contenir.",
+    "En marche, il donne à sa base des ravitaillements pour chaque litre brûlé : 15 avec des jerricans, 22,5 avec un dépôt ou une station de carburant alliés, 30 avec le camion-citerne M1091 déployé. La base en garde au plus 1500.",
     "Un dépôt de carburant allié, ou le camion-citerne M1091 déployé près du générateur, le garde plein.",
     "Réservoir vide : le ravitaillement s'arrête, mais la base reste à vous."
   ],
-  "tips.cp-fuel.x": "Le M1091 de l'arsenal US se déploie en station de carburant. Le petit réservoir de carburant fonctionne aussi.",
+  "tips.cp-fuel.x": "Le M1091 de l'arsenal US se déploie en station de carburant, arrêté et vide ; déployé, sa cabine reste verrouillée. Le petit réservoir de carburant fonctionne aussi.",
 
   "tips.cp-sabot.h": "Arrêter le saboteur",
   "tips.cp-sabot.s": [

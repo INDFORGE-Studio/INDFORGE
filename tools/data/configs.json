@@ -278,7 +278,7 @@
    },
    {
     "key": "Weather",
-    "value": "[\"Clear=1\", \"Cloudy=0.95\", \"Overcast=0.85\", \"Rainy=0.8\", \"Light Cloud=1\", \"Medium Cloud\u2026",
+    "value": "[\"Clear=1\", \"Cloudy=0.95\", \"Overcast=0.85\", \"Rainy=0.8\", \"Foggy=0.85\", \"Thunder=0.8\", \"\u2026",
     "help": null
    },
    {
@@ -300,6 +300,120 @@
     "key": "Levels",
     "value": "{\"Boot\": {\"RangeStand\": 275, \"RangeCrouch\": 165, \"RangeProne\": 90, \"RangeMin\": 40.0, \"M\u2026",
     "help": null
+   }
+  ]
+ },
+ {
+  "profile": "$profile:INDFORGE_AlliedHQ/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Enabled",
+    "value": "true",
+    "help": "true: squad leaders with the allied HQ tablet can call their HQ from the map radial menu (Allied HQ)"
+   },
+   {
+    "key": "RequireRadioSignal",
+    "value": "true",
+    "help": "true: the caller must be in radio contact with his HQ, as for Conflict's own requests"
+   },
+   {
+    "key": "EyesMaxDistance",
+    "value": "2000",
+    "help": "Farthest target from the caller, in metres, when he sees it himself (beyond: a radar truck or the mobile HQ must see it)"
+   },
+   {
+    "key": "RadarRelay",
+    "value": "true",
+    "help": "true: a target covered by a radar truck of the caller's side (deployed, radar emitting, within its radar range) can be called from anywhere"
+   },
+   {
+    "key": "MobileHQRelay",
+    "value": "true",
+    "help": "true: a caller at the deployed mobile HQ of his faction (linked to the network) can call on a marker of a spotted enemy far away"
+   },
+   {
+    "key": "MobileHQCallerDistance",
+    "value": "50",
+    "help": "The caller must be within this many metres of the mobile HQ"
+   },
+   {
+    "key": "MobileHQRange",
+    "value": "5000",
+    "help": "Farthest target from the mobile HQ, in metres"
+   },
+   {
+    "key": "MobileHQMarkerDistance",
+    "value": "100",
+    "help": "From the mobile HQ, a marker of a spotted enemy must lie within this many metres of the target"
+   },
+   {
+    "key": "MobileHQMarkerSeconds",
+    "value": "300",
+    "help": "From the mobile HQ, the marker must have been refreshed within this many seconds"
+   },
+   {
+    "key": "MobileHQExtraDelaySecondsMin",
+    "value": "60",
+    "help": "From the mobile HQ, the call takes this many seconds more at least"
+   },
+   {
+    "key": "MobileHQExtraDelaySecondsMax",
+    "value": "90",
+    "help": "From the mobile HQ, the call takes this many seconds more at most"
+   },
+   {
+    "key": "MobileHQExtraDispersion",
+    "value": "30",
+    "help": "From the mobile HQ, every round lands this many metres farther from the point at most"
+   },
+   {
+    "key": "WarningSeconds",
+    "value": "15",
+    "help": "Friendly players near the target are warned this many seconds before the first impact (calls with a DangerCloseDistance)"
+   },
+   {
+    "key": "WarningRadius",
+    "value": "400",
+    "help": "Friendly players within this many metres of the target are warned"
+   },
+   {
+    "key": "EnemyLocateChance",
+    "value": "0.3",
+    "help": "Chance (0 to 1) that the enemy's direction finding locates the radio call (the enemy HQ gets a track there)"
+   },
+   {
+    "key": "EnemyLocateDelaySeconds",
+    "value": "60",
+    "help": "Seconds after the call before the enemy HQ gets the caller's position"
+   },
+   {
+    "key": "Calls",
+    "value": "{\"AirStrike\": {\"Title\": \"Air strike\", \"Enabled\": true, \"Prefab\": \"{8E56F95CC9D35455}Pre\u2026",
+    "help": null
+   }
+  ]
+ },
+ {
+  "profile": "$profile:INDFORGE_AmbientVehicles/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "PointNames",
+    "value": "[\"StPierreHarbourVicFIA2\", \"AirfieldHeliFIA\"]",
+    "help": "Entity names, in the world, of the ambient vehicle spawn points set below (a point of the world layer that draws from fixed catalogs and that this list does not name keeps the values of its layer; a point of the code defaults keeps its defaults; Factions [] with FollowBaseOwner false gives a point back the values of its layer)"
+   },
+   {
+    "key": "Points",
+    "value": "{\"StPierreHarbourVicFIA2\": {\"Factions\": [\"CIV\"], \"FollowBaseOwner\": true, \"BaseRadius\":\u2026",
+    "help": "Per point. Factions: faction keys whose vehicle catalogs the point draws from (filtered by the labels of the point in the world layer). FollowBaseOwner: true, the point draws instead from the catalogs of the side that holds the nearest Conflict base (radio relays aside) within BaseRadius metres (OwnerCatalogs below), so a captured base changes the vehicle that comes next; a nearest base with no owner, or none that near, gives Factions (St Pierre harbour: CIV, the civilian helicopters). A vehicle already parked stays until it is gone (taken, destroyed, or despawned with the players away). Armed: none (armed vehicles never), allowed (armed and unarmed), only (armed only)"
+   },
+   {
+    "key": "OwnerCatalogs",
+    "value": "{\"US\": [\"US\"], \"USSR\": [\"USSR\"], \"FIA\": [\"USSR\"]}",
+    "help": "For a point with FollowBaseOwner: faction key of the base owner -> faction keys of the vehicle catalogs it gives (an owner not listed gives its own catalog). The FIA catalog has no helicopter"
    }
   ]
  },
@@ -2208,13 +2322,23 @@
    },
    {
     "key": "SupplyPerLiter",
-    "value": "10",
-    "help": "Supplies given to the base per liter burned, for fuel poured from jerrycans. 10: the 20 L jerrycan of the HQ pays 200 supplies. The base storage caps what a base holds"
+    "value": "15",
+    "help": "Supplies given to the base per liter burned, for fuel poured from jerrycans. 15: the 20 L jerrycan of the HQ pays 300 supplies, 600 per hour of running at 40 L/h"
    },
    {
     "key": "StationSupplyPerLiter",
-    "value": "10",
-    "help": "Supplies per liter burned for fuel coming from a fuel depot or a fuel truck (same as SupplyPerLiter by default: a liter is a liter, and the base storage caps what a base holds)"
+    "value": "22.5",
+    "help": "Supplies per liter burned while a friendly fixed fuel source (a built small fuel tank, a fuel depot or a station) within FuelSourceRadius keeps the generator full, and for fuel poured by hand from a station. 22.5: 1.5 times a jerrycan liter, 900 per hour"
+   },
+   {
+    "key": "FuelTruckSupplyPerLiter",
+    "value": "30",
+    "help": "Supplies per liter burned while our deployed fuel truck within FuelSourceRadius keeps the generator full. 30: twice a jerrycan liter, 1200 per hour. With a fixed source too, each adds what it pays above a jerrycan liter: 15 + 7.5 + 15 = 37.5, 1500 per hour"
+   },
+   {
+    "key": "MaxBaseSupplies",
+    "value": "1500",
+    "help": "Most supplies a base with a generator holds, whatever its storage; the rest of the production is lost"
    },
    {
     "key": "FuelSourceRadius",
@@ -3139,6 +3263,223 @@
   ]
  },
  {
+  "profile": "$profile:INDFORGE_VehicleUnstuck/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Enabled",
+    "value": "true",
+    "help": "false turns the whole mechanism off (no tracking, no action)"
+   },
+   {
+    "key": "CheckSeconds",
+    "value": "5",
+    "help": "Seconds between two passes over the ConflictPVERemixed vehicle patrols, 2 to 30"
+   },
+   {
+    "key": "ReportSeconds",
+    "value": "300",
+    "help": "Seconds between two INDFORGE vehicle unstuck: summaries in the server log, 0 for none, else at least 30"
+   },
+   {
+    "key": "TrackDelaySeconds",
+    "value": "60",
+    "help": "A newly seen vehicle patrol is only watched after this, so ConflictPVERemixed can seat its crew first"
+   },
+   {
+    "key": "StartGraceSeconds",
+    "value": "120",
+    "help": "No action during this long after the session start, nor while a save loads"
+   },
+   {
+    "key": "ContactSeconds",
+    "value": "30",
+    "help": "A target seen or heard this recently holds every step"
+   },
+   {
+    "key": "ContactDistance",
+    "value": "400",
+    "help": "Metres; only targets this close to the group leader count as contact"
+   },
+   {
+    "key": "EventGraceSeconds",
+    "value": "20",
+    "help": "After a failed move reported by the game (stuck, unreachable), the game gets this long (get out, retry) before we act"
+   },
+   {
+    "key": "StuckSeconds",
+    "value": "90",
+    "help": "A vehicle that moves less than StuckMoveMeters in this long, waypoint not reached and no contact, is stuck"
+   },
+   {
+    "key": "StuckMoveMeters",
+    "value": "5",
+    "help": "Metres, see StuckSeconds"
+   },
+   {
+    "key": "DismountedSeconds",
+    "value": "60",
+    "help": "Crew out of a vehicle the group no longer uses, near it and without contact, for this long = abandoned"
+   },
+   {
+    "key": "CrewNearDistance",
+    "value": "75",
+    "help": "Metres; a crew farther from its vehicle does not count as standing by it"
+   },
+   {
+    "key": "OrderlessSeconds",
+    "value": "60",
+    "help": "A vehicle patrol left without any waypoint, far from its ConflictPVERemixed waypoint, gets it back after this long"
+   },
+   {
+    "key": "UnflipGraceSeconds",
+    "value": "120",
+    "help": "A flipped vehicle gets this long for the game's own unflip"
+   },
+   {
+    "key": "GetInOutHoldSeconds",
+    "value": "120",
+    "help": "A crew getting in or out of its vehicle holds every step at most this long"
+   },
+   {
+    "key": "RecoveredMeters",
+    "value": "30",
+    "help": "Metres from the stuck spot, with a group member driving, that end an incident as recovered"
+   },
+   {
+    "key": "RekickSeconds",
+    "value": "60",
+    "help": "Wait after a re-kick (vehicle given back to the group, waypoint given again) before the next step"
+   },
+   {
+    "key": "RekickReAddSeconds",
+    "value": "2",
+    "help": "Seconds between removing and giving back the same waypoint, so the AI sees the change, 1 to 10"
+   },
+   {
+    "key": "MaxRekicks",
+    "value": "2",
+    "help": "Re-kicks per incident (1 when the vehicle is wedged or flipped)"
+   },
+   {
+    "key": "TeleportEnabled",
+    "value": "true",
+    "help": "false keeps only the re-kick and give-up steps"
+   },
+   {
+    "key": "HiddenMinDistance",
+    "value": "500",
+    "help": "Metres; never move a vehicle or seat a soldier with a player closer than this to either position"
+   },
+   {
+    "key": "SightDistance",
+    "value": "1000",
+    "help": "Metres, keep it at the server networkViewDistance; between HiddenMinDistance and this, terrain must hide both positions"
+   },
+   {
+    "key": "TerrainSampleMeters",
+    "value": "25",
+    "help": "Metres between two terrain samples of a sight line"
+   },
+   {
+    "key": "AirPlayerHeight",
+    "value": "30",
+    "help": "Metres above the ground beyond which a player counts as airborne"
+   },
+   {
+    "key": "AirPlayerDistance",
+    "value": "1500",
+    "help": "Metres; an airborne player this close forbids any move, terrain or not"
+   },
+   {
+    "key": "NoTeleportWhileGameMaster",
+    "value": "true",
+    "help": "No move while a Game Master has the editor open"
+   },
+   {
+    "key": "TeleportSearchMin",
+    "value": "25",
+    "help": "Metres, nearest road point considered"
+   },
+   {
+    "key": "TeleportSearchMax",
+    "value": "150",
+    "help": "Metres, farthest road point on the first attempt"
+   },
+   {
+    "key": "TeleportSearchMaxWide",
+    "value": "300",
+    "help": "Metres, farthest road point on the next attempts"
+   },
+   {
+    "key": "TeleportRoadSnap",
+    "value": "60",
+    "help": "Metres; with no road this close, the vehicle's own track or free ground toward its waypoint is used"
+   },
+   {
+    "key": "TeleportMaxSlope",
+    "value": "0.25",
+    "help": "Rise over run of a destination"
+   },
+   {
+    "key": "AvsOriginClearance",
+    "value": "10",
+    "help": "Metres; a vehicle is never moved closer than this to its spawn point, nor handled while still there"
+   },
+   {
+    "key": "CrumbMeters",
+    "value": "10",
+    "help": "Metres driven between two recorded track points"
+   },
+   {
+    "key": "CrumbCount",
+    "value": "12",
+    "help": "Track points kept per vehicle"
+   },
+   {
+    "key": "TeleportCooldownSeconds",
+    "value": "300",
+    "help": "Seconds between two moves of the same vehicle"
+   },
+   {
+    "key": "MaxTeleportsPerHour",
+    "value": "2",
+    "help": "Moves per vehicle per rolling hour"
+   },
+   {
+    "key": "MaxTeleports",
+    "value": "3",
+    "help": "Moves per incident before giving up"
+   },
+   {
+    "key": "TeleportGapSeconds",
+    "value": "10",
+    "help": "Seconds between two moves, server-wide"
+   },
+   {
+    "key": "RecoverSeconds",
+    "value": "120",
+    "help": "Wait after a move to see the vehicle drive off"
+   },
+   {
+    "key": "GiveUpSeconds",
+    "value": "3900",
+    "help": "An incident still open after this ends with the crew on foot, the vehicle left in place, never deleted"
+   },
+   {
+    "key": "FootRekicksPerHour",
+    "value": "3",
+    "help": "Re-kicks of a given-up crew frozen on foot"
+   },
+   {
+    "key": "ObserveOtherVehicles",
+    "value": "true",
+    "help": "Count, in the summary only, AI-driven ground vehicles of other sources that stand still (no action on them)"
+   }
+  ]
+ },
+ {
   "profile": "$profile:INDFORGE_Weather/config.json",
   "mod": "conflict-pve",
   "readme": null,
@@ -3180,8 +3521,18 @@
    },
    {
     "key": "SkyChangeSeconds",
-    "value": "0.0",
-    "help": "Real seconds over which the sky (cloud cover) changes. Keep 0: a player who joins while the sky is changing keeps a frozen sky for the rest of his game (engine). Fog, rain and wind still change smoothly; the sky switches when an episode starts if the rain grows, else when its ramp ends"
+    "value": "10.0",
+    "help": "Real seconds over which the sky (cloud cover) changes. 0: at once, but the image may then go white for a few seconds (the sky's lighting and camera settings jump with it). Keep it short: a player who joins while the sky is changing keeps a frozen sky for the rest of his game (engine), so the sky still switches at once while a client is connecting (SkyJoinGuardSeconds) or nobody is connected, and a change still running when a client connects is finished at once. Fog, rain and wind change smoothly anyway; the sky switches when an episode starts if the rain grows, else when its ramp ends"
+   },
+   {
+    "key": "SkyJoinGuardSeconds",
+    "value": "30.0",
+    "help": "From a client's replication connection until it is a player, the sky switches at once (SkyChangeSeconds ignored): a client that receives the weather during a sky change keeps a frozen sky. Then this many more seconds, as a margin"
+   },
+   {
+    "key": "SkyJoinMaxSeconds",
+    "value": "300.0",
+    "help": "Seconds after which a replication connection that never became a player stops holding the sky's transitions"
    },
    {
     "key": "CycleEpisodes",
@@ -3485,18 +3836,23 @@
    },
    {
     "key": "GameMasterRampSeconds",
-    "value": "3.0",
-    "help": "Real seconds for an episode a Game Master picks in the Weather tab (INDFORGE weather buttons) to set in; it then lasts its own length. An ambiance (Ambiance row) arrives in the same time and fades out over its own RampMinutes"
+    "value": "0.0",
+    "help": "Real seconds for the fog, rain and wind of an episode a Game Master picks in the weather list of the Weather tab (the game's own list, which shows the director's episodes while it runs) to set in; 0: at once, as the game's own weather buttons. The episode then lasts its own length. An Ambiance episode arrives in the same time, and goes in the same time when its button or the Clear square is clicked again; at its end it fades out over its own RampMinutes"
+   },
+   {
+    "key": "GameMasterSkySeconds",
+    "value": "0.0",
+    "help": "Real seconds over which the sky changes after a Game Master's click; 0: at once, as the game's own weather buttons. The image may then go white for a few seconds (see SkyChangeSeconds): a few seconds here avoid it. A player who joins during the change keeps a frozen sky, so the sky still switches at once while a client connects"
    },
    {
     "key": "GameMasterClearDay",
     "value": "\"Clear\"",
-    "help": "Episode the Clear square of the Day row starts at once, in GameMasterRampSeconds (empty or unknown: no Clear square in that row). The Clear square of the Ambiance row removes the ambiance in the same time"
+    "help": "Episode the Clear square of the Game Master's weather list starts at once by day, even when it is under way; any ambiance goes (empty or unknown: nothing by day)"
    },
    {
     "key": "GameMasterClearNight",
     "value": "\"StillNight\"",
-    "help": "Episode the Clear square of the Night row starts at once, in GameMasterRampSeconds (empty or unknown: no Clear square in that row)"
+    "help": "Episode the Clear square starts at once after sunset (empty or unknown: nothing by night). Without either, no Clear square"
    },
    {
     "key": "FogAmountFull",
@@ -3561,7 +3917,7 @@
    {
     "key": "Episodes",
     "value": "{\"Clear\": {\"StartWeight\": 2.0, \"DayWeight\": 1.0, \"NightWeight\": 1.0, \"MinMinutes\": 25.0\u2026",
-    "help": "StartWeight: chance to be the first episode. DayWeight/NightWeight: its start and Next weights are multiplied by one of these, by day or after sunset (0: never then; 1: unchanged). Min/MaxMinutes: real minutes it lasts. RampMinutes: real minutes to reach its values from the previous ones (short only where real weather changes fast). VariationMinutes: its values drift inside their ranges this often. Fog/FogHeight (0-1; the height density makes the fog: 0.2 valley mist, 0.5 about 400 m of sight, 1 about 120 m; the amount only thickens it up to about 0.03), Rain (0-1), Wind (m/s): ranges drawn from. WindShiftMin/Max: degrees the wind turns as it starts. Severe: capped by MaxMinutes and SevereCooldownMinutes. DawnOnly: starts only around sunrise, ends BurnOffHours game hours after sunrise. LightningPerMinute: average strikes per minute (0: none), harmless, between LightningMinMeters and LightningMaxMeters from every player, coming closer until the middle of the episode. Sky: the map weather states to show, first one the map has (the server log lists them at start, and says when an episode shows a later one): Everon's own are Clear, Cloudy, Overcast and Rainy; the later names are kept for a map or a mod with others (AWM - Summer Version: Clear, Light Cloud, Medium Cloud, Heavy Cloud). Next: episodes that may follow, Name=weight. Icon: image of its Game Master weather button (a .edds of the game or a mod; empty: the icon of its map sky). Group: row of that button in the Weather tab, Day, Night or Ambiance (empty or anything else: Ambiance). A Day or Night button replaces the episode under way; an Ambiance button lays its episode over it (its sky, rain and lightning, the stronger fog and wind) for its own length, then it fades back over its RampMinutes. The director's own draws take every episode, whatever its Group"
+    "help": "StartWeight: chance to be the first episode. DayWeight/NightWeight: its start and Next weights are multiplied by one of these, by day or after sunset (0: never then; 1: unchanged). Min/MaxMinutes: real minutes it lasts. RampMinutes: real minutes to reach its values from the previous ones (short only where real weather changes fast). VariationMinutes: its values drift inside their ranges this often. Fog/FogHeight (0-1; the height density makes the fog: 0.2 valley mist, 0.5 about 400 m of sight, 1 about 120 m; the amount only thickens it up to about 0.03), Rain (0-1), Wind (m/s): ranges drawn from. WindShiftMin/Max: degrees the wind turns as it starts. Severe: capped by MaxMinutes and SevereCooldownMinutes. DawnOnly: starts only around sunrise, ends BurnOffHours game hours after sunrise. LightningPerMinute: average strikes per minute (0: none), harmless, between LightningMinMeters and LightningMaxMeters from every player, coming closer until the middle of the episode. Sky: the map weather states to show, first one the map has (the server log lists them at start, and says when an episode shows a later one): the game's own are Clear, Cloudy, Overcast and Rainy, and this mod adds Foggy, Thunder, Clear Cold and Cloudy cold (skies adapted from Lighting and Weather Overhaul); the later names are kept for a map or a mod with others (AWM - Summer Version: Clear, Light Cloud, Medium Cloud, Heavy Cloud). Next: episodes that may follow, Name=weight. Icon: image of its button in the Game Master's weather list (a .edds of the game or a mod; empty: the icon of its map sky). Group: Day, Night or Ambiance (empty or anything else: Ambiance); the list shows the Day episodes, then the Night ones, then the Ambiance ones. A Day or Night button replaces the episode under way and any ambiance; an Ambiance button lays its episode over it (its sky, rain and lightning, the stronger fog and wind) for its own length, then it fades back over its RampMinutes. The director's own draws take every episode, whatever its Group"
    }
   ]
  },
