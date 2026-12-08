@@ -1081,8 +1081,8 @@ def mod_page(slug):
     for j, (bid, after, pub) in enumerate(older):
         parts.append(build_sec(m, bid, after, pub, "06" + "CDEFGH"[j], latest=False))
     if m["versions"]:
-        lis = "".join('<li><span class="mono">v%s</span><span class="dim mono">%s</span>%s</li>' % (
-            H(v), H(d), t("ui.current", "span", "chip chip-cur") if j == 0 else "") for j, (v, d) in enumerate(m["versions"]))
+        lis = "".join('<li%s><span class="mono">v%s</span><span class="dim mono">%s</span>%s</li>' % (
+            ' class="vlist-cur"' if j == 0 else "", H(v), H(d), ('<span class="vcur" role="img" aria-label="%s" title="%s" data-i18n-attr="aria-label=ui.current;title=ui.current">★</span>' % (H(E["ui.current"]), H(E["ui.current"]))) if j == 0 else "") for j, (v, d) in enumerate(m["versions"]))
         parts.append(sec("versions", "sec.versions", '<ol class="vlist">%s</ol><p><a href="%schangelog/">%s</a></p>' % (lis, BASE, t("logp.h1")), "07"))
     if has("credits"):
         parts.append(sec("credits", "sec.credits", credits_body(m), "08"))
