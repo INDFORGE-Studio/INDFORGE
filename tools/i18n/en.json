@@ -433,7 +433,7 @@
     "Third-party systems keep their own files: <code>$profile:CET/CETConfig.json</code> (hunters), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (helicopters), <code>$profile:EnhancedCompositions/Garrison.json</code> (garrisons, to switch on).",
     "The server runs the version published on the Workshop: an update arrives only after it is republished."
   ],
-  "m.conflict-pve.credits": "Based on Gramps303's ConflictPVERemixedVanilla2.0 and iRON79's creations. Thanks to Bohemia Interactive and to ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, TheUnknownTeam, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 and every creator listed in the dependencies.",
+  "m.conflict-pve.credits": "Based on Gramps303's ConflictPVERemixedVanilla2.0 and iRON79's creations. Thanks to Bohemia Interactive and to ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 and every creator listed in the dependencies.",
   "m.conflict-pve.adapted_h": "Adapted mods",
   "m.conflict-pve.adapted_p": "All are required dependencies, nothing repacked:",
   "m.conflict-pve.adapted": [
@@ -451,7 +451,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran launcher trucks, FP-1 drone truck",
     "<b>WCS suite</b>: arsenal and vehicle tweaks",
     "<b>Wirecutters 2</b> (dax5150), <b>SHS Backpacks</b> (Shadow_Haven_Studios) and other item mods: back in the US arsenal",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (TheUnknownTeam): generator capture, garrisons, Golden Shovel, faster builds"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): generator capture, garrisons, Golden Shovel, faster builds"
   ],
   "m.conflict-pve.builtin_h": "Built in (no longer required)",
   "m.conflict-pve.builtin": [
@@ -473,6 +473,7 @@
     "Every capturable base defended by 3 to 4 groups: rifle squad, machine-gun team, fire team, AT team.",
     "Spetsnaz Overwatch snipers, teams and lone snipers, tracking prey in open fields around the bases.",
     "Foot patrols between bases, armed and transport vehicle patrols, civilian presence.",
+    "Civilian Cessna 172 at the airfield; unarmed Russian helicopter at the Sawmill.",
     "AI spawn points named after what they really spawn, for easier admin and editing.",
     "Random weapon caches: switched off on this map for now, coming soon."
   ],
@@ -523,7 +524,7 @@
     "<b>Commander actions</b> grouped on the HQ table, next to the construction panel: logistics, combat support and construction.",
     "<b>Garrisons.</b> Barracks: 5 soldiers patrolling plus the full unit list. Armory, vehicle workshops and fuel depot: a two-person team. Antenna: a two-person recon team.",
     "<b>Garrison rules.</b> The first group is free. A wiped group returns after 10 minutes if supplies allow and no enemy is near. Not recruitable, not saved. Corporals and above switch it with the <em>Garrison</em> action.",
-    "<b>Vehicle service</b> while a guard lives: the fuel depot refuels allied vehicles for free; the workshops repair and rearm them for supplies.",
+    "<b>Vehicle service</b> while a guard lives: the fuel depot refuels allied vehicles for free; the workshops repair (helicopters included) and rearm them for supplies, taken only when the vehicle actually gets health back. A burning vehicle is not repaired.",
     "<b>Golden Shovel</b> in the US and USSR arsenals, from the rank of Sergeant.",
     "With INDFORGE - Conflict PvE only: capture by fuel, supplies from the generator and enemy sabotage."
   ],
@@ -625,7 +626,7 @@
     "FPV-RPG drone (125), FPV drone (100), dropper drone (75), recon drone (50), batteries (2), controller and goggles (0): Corporal.",
     "Jammer bag (100): Private. Long-range drone antenna (200): Sergeant. Drone command station (300): Lieutenant.",
     "<b>TPN-19 radar jammer</b>, buildable in Conflict bases by US, USSR or FIA (cost 300): jams drones within 250 m as soon as it is built. ON/OFF switch on the side door handle, usable by anyone. Generator sounds follow its state. Also available to Game Masters.",
-    "<b>Friend or foe:</b> a jammer worn, carried or built into a base no longer cuts the drones of its own side and allies. A jammer left on the ground jams everyone.",
+    "<b>Friend or foe:</b> a jammer never cuts the drones of its own side and allies. Worn, carried or built into a base, it takes that side; dropped on the ground or left without its base, it keeps the last side it had, else the side of the base it stands in. A jammer with no side at all switches off.",
     "Drone controller in the secondary weapon slot; a mask can be worn with drone goggles."
   ],
   "m.solo-push-pull.tag": "Push or pull any car or truck on your own. Even the BTR.",

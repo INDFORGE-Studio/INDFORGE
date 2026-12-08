@@ -13,7 +13,7 @@
    "updated": "2026-11-27",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [
     "Volmog_0"
    ],
@@ -421,7 +421,7 @@
     {
      "id": "660C6D2259B60EE8",
      "name": "Enhanced Compositions",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "686AC479236F235D",
@@ -556,7 +556,7 @@
     {
      "id": "65D10E606F9A0B25",
      "name": "Realistic Combat Drones - WCS",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "68746C2DCDABB93D",
@@ -841,9 +841,9 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 193,
+    "downloads": 308,
     "rating": 100,
-    "votes": 4
+    "votes": 5
    }
   },
   {
@@ -852,13 +852,13 @@
    "title": "INDFORGE - Forest",
    "workshop": true,
    "name": "INDFORGE - Forest",
-   "version": "0.0.3",
-   "size": 117144,
+   "version": "0.0.4",
+   "size": 117416,
    "created": "2026-11-11",
-   "updated": "2026-11-24",
-   "game": "1.9.0.37",
+   "updated": "2026-11-27",
+   "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "CONFLICT",
@@ -872,6 +872,10 @@
    "unlisted": false,
    "versions": [
     [
+     "0.0.4",
+     "2026-11-27"
+    ],
+    [
      "0.0.3",
      "2026-11-24"
     ],
@@ -884,7 +888,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- Updated for INDFORGE - Conflict PvE 2.1.0: everything new in Conflict PvE now comes to Belleau Wood.\n- Server freezes fixed: AI spawn within a budget around each player.\n- Enemy HQ: attack plans, road ambushes, roadblocks, mortar recon-strikes, air strikes, Geran raids.\n- Radio alerts, new weather with lightning and thunder, Radar/Jammer truck, FP-1 drone truck.\n- Thomoskis Modernised FIA and AWM - Summer Version are no longer dependencies.\n- Workshop dependency list restored.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/",
+   "changelog": "- Airfield North base moved to the Sawmill (Sawmill 01), with its patrols and counter-attacks.\n- Civilian Cessna 172 at the airfield; unarmed Russian helicopter at the sawmill.",
    "scenarios": [
     "INDFORGE Forest Conflict (Belleau Wood)"
    ],
@@ -925,7 +929,7 @@
     {
      "id": "69BD142259FCF144",
      "name": "INDFORGE - Conflict PvE",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "65AD7D0D9941A380",
@@ -1025,7 +1029,7 @@
     {
      "id": "660C6D2259B60EE8",
      "name": "Enhanced Compositions",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "686AC479236F235D",
@@ -1160,7 +1164,7 @@
     {
      "id": "65D10E606F9A0B25",
      "name": "Realistic Combat Drones - WCS",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "68746C2DCDABB93D",
@@ -1445,7 +1449,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 366,
+    "downloads": 479,
     "rating": 100,
     "votes": 2
    }
@@ -1462,7 +1466,7 @@
    "updated": null,
    "game": null,
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "AI",
@@ -1491,13 +1495,13 @@
    "title": "Enhanced Compositions",
    "workshop": true,
    "name": "Enhanced Compositions",
-   "version": "1.1.0",
-   "size": 2392724,
+   "version": "1.1.1",
+   "size": 2393226,
    "created": "2025-08-19",
-   "updated": "2026-11-16",
-   "game": "1.9.0.37",
+   "updated": "2026-11-27",
+   "game": "1.9.0.42",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "COMPOSITIONS",
@@ -1509,6 +1513,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "1.1.1",
+     "2026-11-27"
+    ],
     [
      "1.1.0",
      "2026-11-16"
@@ -1550,7 +1558,7 @@
      "2026-07-27"
     ]
    ],
-   "changelog": "V1.1.0 FIA HEADQUARTERS WITH GENERATOR\n\n- The original FIA headquarters (tent and hut) has been restored to its version without a generator for missions that do not use the new capture.\n- New items: ‘FIA Headquarters, Tent (Generator)’ and ‘FIA Headquarters, Hut (Generator)’, with the generator out of order.\n- The repair key and jerry can are now stored in a crate in every HQ equipped with a generator (the same crate found in small FIA garages), rather than being left on the floor.\n- All the commander’s actions are grouped together on the HQ table, next to the construction panel: logistics, combat support and construction. Only the commander of the faction controlling the base can see them.\n- The generator repair and refuelling interactions are now easier to access.\n- Fix: the ‘Become Commander’ panel was appearing twice in the FIA tent HQ.",
+   "changelog": "VEHICLE REPAIR BY GARRISONS FIXED\n\n- Vehicle workshops now really repair allied vehicles parked nearby (helicopters included). Before this fix, the repair never worked and the base still paid supplies.\n- Supplies are now taken only when the vehicle actually gets health back.\n- A burning vehicle is no longer repaired, so the base does not spend its supplies against the fire.",
    "scenarios": [],
    "direct": [],
    "deps": [],
@@ -1559,7 +1567,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 4716,
+    "downloads": 4880,
     "rating": 91,
     "votes": 23
    }
@@ -1576,7 +1584,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "ARMA",
@@ -1769,7 +1777,7 @@
     {
      "id": "65D10E606F9A0B25",
      "name": "Realistic Combat Drones - WCS",
-     "author": "TheUnknownTeam"
+     "author": "INDFORGE Studio"
     },
     {
      "id": "66A513FA8DEEB7C0",
@@ -1782,9 +1790,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4350,
-    "rating": 92,
-    "votes": 51
+    "downloads": 4473,
+    "rating": 93,
+    "votes": 54
    }
   },
   {
@@ -1799,7 +1807,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "ARMA",
@@ -2080,6 +2088,16 @@
      "author": "Worst Case Scenario"
     },
     {
+     "id": "61C74A8B647617DA",
+     "name": "WCS_Attachments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "65CF7AE8574E06D2",
+     "name": "WCS_Weapons",
+     "author": "Worst Case Scenario"
+    },
+    {
      "id": "615A80027C5C9170",
      "name": "WCS_Vehicles",
      "author": "Worst Case Scenario"
@@ -2235,7 +2253,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2123,
+    "downloads": 2148,
     "rating": 100,
     "votes": 14
    }
@@ -2252,7 +2270,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "AUC",
@@ -2337,7 +2355,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 940,
+    "downloads": 954,
     "rating": 95,
     "votes": 21
    }
@@ -2354,7 +2372,7 @@
    "updated": "2026-06-01",
    "game": "1.7.0.41",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "CHARACTERS",
@@ -2515,7 +2533,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 1967,
+    "downloads": 1974,
     "rating": 100,
     "votes": 2
    }
@@ -2532,7 +2550,7 @@
    "updated": "2026-06-01",
    "game": "1.7.0.41",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "CHERCHETOI",
@@ -2605,7 +2623,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 1843,
+    "downloads": 1850,
     "rating": 100,
     "votes": 1
    }
@@ -2622,7 +2640,7 @@
    "updated": "2026-06-08",
    "game": "1.7.0.41",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [
     "Unknown Soldiers"
    ],
@@ -2969,7 +2987,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2720,
+    "downloads": 2724,
     "rating": 75,
     "votes": 4
    }
@@ -2986,7 +3004,7 @@
    "updated": "2025-11-05",
    "game": "1.6.0.54",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "DESERTSTORM",
@@ -3047,7 +3065,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 5043,
+    "downloads": 5081,
     "rating": 96,
     "votes": 24
    }
@@ -3064,7 +3082,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "CHARACTERS",
@@ -3155,9 +3173,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 6489,
+    "downloads": 6542,
     "rating": 95,
-    "votes": 43
+    "votes": 44
    }
   },
   {
@@ -3172,7 +3190,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "DJI",
@@ -3272,7 +3290,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 48574,
+    "downloads": 49232,
     "rating": 91,
     "votes": 69
    }
@@ -3283,13 +3301,13 @@
    "title": "Realistic Combat Drones - WCS",
    "workshop": true,
    "name": "Realistic Combat Drones - WCS",
-   "version": "1.0.3",
-   "size": 565597,
+   "version": "1.0.4",
+   "size": 567435,
    "created": "2025-07-08",
-   "updated": "2026-11-14",
-   "game": "1.9.0.37",
+   "updated": "2026-11-27",
+   "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "DJI",
@@ -3301,6 +3319,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "1.0.4",
+     "2026-11-27"
+    ],
     [
      "1.0.3",
      "2026-11-14"
@@ -3342,7 +3364,7 @@
      "2026-04-09"
     ]
    ],
-   "changelog": "- Reorganization of configuration files",
+   "changelog": "- Fixed: a built or dropped drone jammer no longer jams its own side's drones (it keeps the side of its builder or carrier, else the base it stands in).",
    "scenarios": [],
    "direct": [
     {
@@ -3491,7 +3513,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 58607,
+    "downloads": 59703,
     "rating": 91,
     "votes": 47
    }
@@ -3508,7 +3530,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "PULL",
@@ -3568,10 +3590,10 @@
    "image": 62970,
    "scenarioIds": [],
    "stats": {
-    "subs": 3,
-    "downloads": 988838,
+    "subs": 5,
+    "downloads": 1004351,
     "rating": 91,
-    "votes": 22
+    "votes": 23
    }
   },
   {
@@ -3586,7 +3608,7 @@
    "updated": "2026-11-07",
    "game": "1.9.0.37",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "CHARACTERS",
@@ -3668,7 +3690,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23680,
+    "downloads": 23792,
     "rating": 90,
     "votes": 62
    }
@@ -3685,7 +3707,7 @@
    "updated": "2025-07-31",
    "game": "1.4.0.48",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "ASSETS",
@@ -3748,7 +3770,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 4701,
+    "downloads": 4705,
     "rating": 93,
     "votes": 29
    }
@@ -3765,7 +3787,7 @@
    "updated": "2024-08-28",
    "game": "1.2.0.124",
    "license": "Arma Public License (APL)",
-   "author": "TheUnknownTeam",
+   "author": "INDFORGE Studio",
    "contributors": [],
    "tags": [
     "BUKHANKA",
@@ -3825,11 +3847,11 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12553,
+    "downloads": 12578,
     "rating": 100,
     "votes": 18
    }
   }
  ],
- "stats_date": "2026-11-24"
+ "stats_date": "2026-12-08"
 }

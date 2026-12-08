@@ -260,7 +260,7 @@
   "tips.ec-svc.h": "Faire réparer son véhicule",
   "tips.ec-svc.s": [
     "Tant qu'un garde est en vie, arrêtez-vous à côté du dépôt de carburant : il refait le plein de vos véhicules gratuitement.",
-    "Les ateliers réparent et réarment vos véhicules, contre du ravitaillement."
+    "Les ateliers réparent (hélicoptères compris) et réarment vos véhicules contre du ravitaillement, prélevé seulement quand le véhicule regagne de la santé. Un véhicule en feu n'est pas réparé."
   ],
 
   "tips.ec-gold.h": "La pelle dorée",
@@ -300,10 +300,10 @@
 
   "tips.rw-iff.h": "Ne pas brouiller ses propres drones",
   "tips.rw-iff.s": [
-    "Porté, tenu ou construit dans une base, un brouilleur ne coupe plus les drones de son camp et de ses alliés.",
-    "Posé au sol, il brouille tout le monde."
+    "Porté, tenu ou construit dans une base, un brouilleur ne coupe jamais les drones de son camp et de ses alliés.",
+    "Posé au sol ou privé de sa base, il garde le dernier camp qu'il avait, sinon celui de la base où il se trouve. Sans aucun camp, il s'éteint."
   ],
-  "tips.rw-iff.x": "Ne laissez pas traîner votre sac brouilleur près de vos pilotes.",
+  "tips.rw-iff.x": "Un sac brouilleur ramassé par l'ennemi passe dans son camp.",
 
   "tips.rw-kit.h": "Équiper un pilote de drone",
   "tips.rw-kit.s": [

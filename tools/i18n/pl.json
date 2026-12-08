@@ -433,7 +433,7 @@
     "Systemy innych autorów mają własne pliki: <code>$profile:CET/CETConfig.json</code> (łowcy), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (śmigłowce), <code>$profile:EnhancedCompositions/Garrison.json</code> (garnizony, do włączenia).",
     "Serwer uruchamia wersję opublikowaną w Workshop: aktualizacja dociera dopiero po ponownej publikacji."
   ],
-  "m.conflict-pve.credits": "Na podstawie ConflictPVERemixedVanilla2.0 autorstwa Gramps303 i dzieł iRON79. Podziękowania dla Bohemia Interactive oraz dla ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, TheUnknownTeam, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 i każdego twórcy wymienionego w zależnościach.",
+  "m.conflict-pve.credits": "Na podstawie ConflictPVERemixedVanilla2.0 autorstwa Gramps303 i dzieł iRON79. Podziękowania dla Bohemia Interactive oraz dla ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 i każdego twórcy wymienionego w zależnościach.",
   "m.conflict-pve.adapted_h": "Zaadaptowane mody",
   "m.conflict-pve.adapted_p": "Wszystkie są wymaganymi zależnościami, nic nie jest przepakowane:",
   "m.conflict-pve.adapted": [
@@ -451,7 +451,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): ciężarówki startowe Geranów, ciężarówka z dronami FP-1",
     "<b>Pakiet WCS</b>: poprawki arsenału i pojazdów",
     "<b>Wirecutters 2</b> (dax5150), <b>SHS Backpacks</b> (Shadow_Haven_Studios) i inne mody z przedmiotami: z powrotem w arsenale US",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (TheUnknownTeam): przejęcie generatora, garnizony, Golden Shovel, szybsza budowa"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): przejęcie generatora, garnizony, Golden Shovel, szybsza budowa"
   ],
   "m.conflict-pve.builtin_h": "Wbudowane (już niewymagane)",
   "m.conflict-pve.builtin": [
@@ -473,6 +473,7 @@
     "Każda baza do przejęcia jest broniona przez 3 do 4 grup: drużynę strzelecką, zespół karabinu maszynowego, zespół ogniowy, zespół AT.",
     "Snajperzy Spetsnaz Overwatch, zespoły i samotni snajperzy, tropiący zwierzynę na otwartych polach wokół baz.",
     "Patrole piesze między bazami, patrole pojazdów uzbrojonych i transportowych, obecność cywilów.",
+    "Cywilna Cessna 172 na lotnisku; nieuzbrojony rosyjski śmigłowiec przy tartaku.",
     "Punkty pojawiania się AI nazwane według tego, co naprawdę tworzą, dla łatwiejszej administracji i edycji.",
     "Losowe skrytki z bronią: na tej mapie na razie wyłączone, wkrótce."
   ],
@@ -523,7 +524,7 @@
     "<b>Akcje dowódcy</b> zgrupowane na stole dowództwa, obok panelu budowy: logistyka, wsparcie bojowe i budowa.",
     "<b>Garnizony.</b> Koszary: 5 patrolujących żołnierzy plus pełna lista jednostek. Zbrojownia, warsztaty pojazdów i skład paliwa: zespół dwuosobowy. Antena: dwuosobowy zespół rozpoznawczy.",
     "<b>Zasady garnizonu.</b> Pierwsza grupa jest darmowa. Zniszczona grupa wraca po 10 minutach, jeśli pozwala na to zaopatrzenie i nie ma w pobliżu wroga. Nie można jej rekrutować ani zapisywać. Corporal i wyżsi włączają ją akcją <em>Garrison</em>.",
-    "<b>Serwis pojazdów</b>, dopóki żyje strażnik: skład paliwa tankuje sojusznicze pojazdy za darmo; warsztaty naprawiają je i przezbrajają za zaopatrzenie.",
+    "<b>Serwis pojazdów</b>, dopóki żyje strażnik: skład paliwa tankuje sojusznicze pojazdy za darmo; warsztaty naprawiają je (także śmigłowce) i przezbrajają za zaopatrzenie, pobierane tylko wtedy, gdy pojazd naprawdę odzyskuje wytrzymałość. Płonący pojazd nie jest naprawiany.",
     "<b>Golden Shovel</b> w arsenałach US i USSR, od rangi Sergeant.",
     "Tylko z INDFORGE - Conflict PvE: przejęcie za pomocą paliwa, zaopatrzenie z generatora i sabotaż wroga."
   ],
@@ -625,7 +626,7 @@
     "Dron FPV-RPG (125), dron FPV (100), dron zrzutowy (75), dron rozpoznawczy (50), baterie (2), kontroler i gogle (0): Corporal.",
     "Torba zakłócacza (100): Private. Antena dronowa dalekiego zasięgu (200): Sergeant. Stacja dowodzenia dronami (300): Lieutenant.",
     "<b>Zakłócacz radarowy TPN-19</b>, budowalny w bazach Conflict przez US, USSR lub FIA (koszt 300): zakłóca drony w promieniu 250 m od razu po zbudowaniu. Przełącznik ON/OFF na klamce bocznych drzwi, dostępny dla każdego. Dźwięki generatora odpowiadają jego stanowi. Dostępny także dla Game Masterów.",
-    "<b>Swój czy wróg:</b> zakłócacz noszony, przenoszony lub wbudowany w bazę nie odcina już dronów własnej strony i sojuszników. Zakłócacz pozostawiony na ziemi zakłóca wszystkich.",
+    "<b>Swój czy wróg:</b> zakłócacz nigdy nie odcina dronów własnej strony i sojuszników. Noszony, przenoszony lub wbudowany w bazę przyjmuje tę stronę; pozostawiony na ziemi lub bez swojej bazy zachowuje ostatnią stronę, jaką miał, a w przeciwnym razie stronę bazy, w której się znajduje. Zakłócacz bez żadnej strony wyłącza się.",
     "Kontroler drona w gnieździe broni dodatkowej; maskę można nosić razem z goglami dronowymi."
   ],
   "m.solo-push-pull.tag": "Pchaj lub ciągnij każdy samochód i ciężarówkę w pojedynkę. Nawet BTR.",

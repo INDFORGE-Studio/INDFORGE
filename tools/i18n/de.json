@@ -433,7 +433,7 @@
     "Systeme von Drittanbietern behalten ihre eigenen Dateien: <code>$profile:CET/CETConfig.json</code> (Jäger), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (Hubschrauber), <code>$profile:EnhancedCompositions/Garrison.json</code> (Garnisonen, zum Einschalten).",
     "Der Server führt die im Workshop veröffentlichte Version aus: Ein Update kommt erst an, wenn es neu veröffentlicht wurde."
   ],
-  "m.conflict-pve.credits": "Basierend auf Gramps303s ConflictPVERemixedVanilla2.0 und iRON79s Kreationen. Dank an Bohemia Interactive und an ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, TheUnknownTeam, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 und jeden Ersteller, der in den Abhängigkeiten genannt ist.",
+  "m.conflict-pve.credits": "Basierend auf Gramps303s ConflictPVERemixedVanilla2.0 und iRON79s Kreationen. Dank an Bohemia Interactive und an ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 und jeden Ersteller, der in den Abhängigkeiten genannt ist.",
   "m.conflict-pve.adapted_h": "Angepasste Mods",
   "m.conflict-pve.adapted_p": "Alle sind erforderliche Abhängigkeiten, nichts neu verpackt:",
   "m.conflict-pve.adapted": [
@@ -451,7 +451,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran-Starttrucks, FP-1-Drohnen-Lkw",
     "<b>WCS-Paket</b>: Anpassungen an Arsenal und Fahrzeugen",
     "<b>Wirecutters 2</b> (dax5150), <b>SHS Backpacks</b> (Shadow_Haven_Studios) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (TheUnknownTeam): Generator-Eroberung, Garnisonen, Golden Shovel, schnellerer Bau"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): Generator-Eroberung, Garnisonen, Golden Shovel, schnellerer Bau"
   ],
   "m.conflict-pve.builtin_h": "Integriert (nicht mehr erforderlich)",
   "m.conflict-pve.builtin": [
@@ -473,6 +473,7 @@
     "Jede einnehmbare Basis wird von 3 bis 4 Gruppen verteidigt: Schützengruppe, MG-Team, Feuerteam, Panzerabwehrteam.",
     "Spetsnaz-Overwatch-Scharfschützen, Teams und einzelne Scharfschützen, die auf offenem Feld rund um die Basen ihre Beute verfolgen.",
     "Fußpatrouillen zwischen den Basen, bewaffnete und Transportfahrzeug-Patrouillen, zivile Präsenz.",
+    "Ziviles Cessna 172 auf dem Flugplatz; unbewaffneter russischer Hubschrauber am Sägewerk.",
     "KI-Spawnpunkte nach dem benannt, was sie wirklich spawnen, für leichtere Administration und Bearbeitung.",
     "Zufällige Waffenlager: auf dieser Karte vorerst ausgeschaltet, kommen bald."
   ],
@@ -523,7 +524,7 @@
     "<b>Kommandanten-Aktionen</b> gebündelt am HQ-Tisch, neben dem Bau-Panel: Logistik, Gefechtsunterstützung und Bau.",
     "<b>Garnisonen.</b> Kaserne: 5 patrouillierende Soldaten plus die vollständige Einheitenliste. Waffenkammer, Fahrzeugwerkstätten und Treibstofflager: ein Zweierteam. Antenne: ein Zweier-Aufklärungsteam.",
     "<b>Garnisonsregeln.</b> Die erste Gruppe ist kostenlos. Eine ausgelöschte Gruppe kehrt nach 10 Minuten zurück, wenn die Vorräte reichen und kein Feind in der Nähe ist. Nicht rekrutierbar, nicht gespeichert. Corporals und höher schalten sie mit der Aktion <em>Garrison</em> um.",
-    "<b>Fahrzeugservice</b>, solange ein Wächter lebt: Das Treibstofflager betankt verbündete Fahrzeuge kostenlos; die Werkstätten reparieren und munitionieren sie gegen Vorräte auf.",
+    "<b>Fahrzeugservice</b>, solange ein Wächter lebt: Das Treibstofflager betankt verbündete Fahrzeuge kostenlos; die Werkstätten reparieren (Hubschrauber eingeschlossen) und munitionieren sie gegen Vorräte auf, die nur abgezogen werden, wenn das Fahrzeug wirklich Lebenspunkte zurückgewinnt. Ein brennendes Fahrzeug wird nicht repariert.",
     "<b>Golden Shovel</b> in den US- und USSR-Arsenalen, ab dem Rang Sergeant.",
     "Nur mit INDFORGE - Conflict PvE: Eroberung per Treibstoff, Vorräte vom Generator und feindliche Sabotage."
   ],
@@ -625,7 +626,7 @@
     "FPV-RPG-Drohne (125), FPV-Drohne (100), Abwurfdrohne (75), Aufklärungsdrohne (50), Akkus (2), Controller und Brille (0): Corporal.",
     "Störsender-Tasche (100): Private. Drohnen-Langstreckenantenne (200): Sergeant. Drohnen-Kommandostation (300): Lieutenant.",
     "<b>Radarstörsender TPN-19</b>, in Conflict-Basen von US, USSR oder FIA baubar (Kosten 300): stört Drohnen im Umkreis von 250 m, sobald er gebaut ist. EIN/AUS-Schalter am Türgriff an der Seite, von jedem bedienbar. Generatorgeräusche folgen seinem Zustand. Auch für Game Master verfügbar.",
-    "<b>Freund oder Feind:</b> Ein getragener, mitgeführter oder in eine Basis eingebauter Störsender kappt nicht mehr die Drohnen der eigenen Seite und der Verbündeten. Ein am Boden abgelegter Störsender stört alle.",
+    "<b>Freund oder Feind:</b> Ein Störsender kappt nie die Drohnen der eigenen Seite und der Verbündeten. Getragen, mitgeführt oder in eine Basis eingebaut, übernimmt er diese Seite; am Boden abgelegt oder ohne seine Basis behält er die letzte Seite, die er hatte, sonst die der Basis, in der er steht. Ein Störsender ganz ohne Seite schaltet sich ab.",
     "Drohnen-Controller im Slot der Sekundärwaffe; zur Drohnenbrille kann eine Maske getragen werden."
   ],
   "m.solo-push-pull.tag": "Schiebe oder ziehe jedes Auto und jeden Lastwagen allein. Sogar den BTR.",

@@ -1,10 +1,7 @@
 {
  "q.bcd9d3c294": "- Poprawiono listę zależności: dodano Cessna 172, usunięto Modern Compositions.",
- "q.9f92731f84": "- Zaktualizowano pod INDFORGE - Conflict PvE 2.1.0: wszystkie nowości z Conflict PvE trafiają teraz do Belleau Wood.\n- Naprawiono zawieszenia serwera: AI pojawia się w ramach budżetu wokół każdego gracza.\n- Dowództwo wroga: plany ataku, zasadzki drogowe, blokady drogowe, uderzenia moździerzy naprowadzane przez rozpoznanie, naloty, rajdy Geranów.\n- Alerty radiowe, nowa pogoda z błyskawicami i grzmotami, ciężarówka Radar/Zagłuszarka, ciężarówka z dronami FP-1.\n- Thomoskis Modernised FIA i AWM - Summer Version nie są już zależnościami.\n- Przywrócono listę zależności w Workshop.\n\nPełny changelog, uwagi dla administratorów serwera i pełna lista modów:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/",
- "q.12804e7e8f": "V1.1.0 DOWÓDZTWO FIA Z GENERATOREM\n\n- Oryginalne dowództwo FIA (namiot i chata) przywrócono do wersji bez generatora, dla misji, które nie korzystają z nowego przejęcia.\n- Nowe elementy: ‘FIA Headquarters, Tent (Generator)’ i ‘FIA Headquarters, Hut (Generator)’, z niesprawnym generatorem.\n- Klucz do naprawy i kanister są teraz przechowywane w skrzyni w każdym dowództwie wyposażonym w generator (tej samej, co w małych garażach FIA), zamiast leżeć na ziemi.\n- Wszystkie akcje dowódcy są zgrupowane na stole dowództwa, obok panelu budowy: logistyka, wsparcie bojowe i budowa. Widzi je tylko dowódca frakcji kontrolującej bazę.\n- Interakcje naprawy i tankowania generatora są teraz łatwiej dostępne.\n- Poprawka: panel ‘Become Commander’ pojawiał się dwa razy w dowództwie FIA w namiocie.",
  "q.f8d579b195": "- Aktualizacja do v1.9",
  "q.7c192be8d5": "Prosta aktualizacja do wersji 1.6",
- "q.101e3ae782": "- Reorganizacja plików konfiguracyjnych",
  "q.b990fa3c60": "- Zawsze więcej, zawsze więcej... To nie jest dobre, narkotyki są złe.",
  "q.074a787762": "- Aktualizacja v1.0.0",
  "q.6ff738db49": "Naprawiono zawieszenia serwera, przez które pojazdy szarpały i ślizgały się przy dużej liczbie AI w pobliżu. Patrole ConflictPVERemixed, garnizony baz i kontrataki pojawiają się teraz w odległości 600 m zamiast około 750, nigdy bliżej niż 300 m od gracza, rozłożone w czasie i w ramach budżetu żołnierzy AI wokół każdego gracza (80 dla samotnego gracza, więcej dla grupy graczy). Odległe kontrataki zasypiają, gdy cała mapa jest pełna, i budzą się, gdy się zbliżasz: odbicie przez wroga jest opóźnione, nigdy zablokowane.",
@@ -69,5 +66,8 @@
  "q.245606eeef": "Przywrócono listę zależności w Workshop.",
  "q.9b57febd9c": "Użyj poniższej listy modów jako całego bloku \"mods\" konfiguracji serwera (kolejność ładowania ma znaczenie).",
  "q.f869a7c3e0": "Forest korzysta z tych samych plików ustawień $profile co Conflict PvE 2.1.0: zobacz stronę Conflict PvE, gdzie są nowe (AIBudget, Movement, RadioAlerts, DroneTeam, NightGear, MavicLight, RadarTruck) i zastąpione (Weather, EnemyHQ, FireSupport, AIDoctrine).",
- "q.39115a9e89": "Scenariusz: {77A7CBC536D7A088}Missions/Conflict_BelleauWood_US_INDFORGE.conf"
+ "q.39115a9e89": "Scenariusz: {77A7CBC536D7A088}Missions/Conflict_BelleauWood_US_INDFORGE.conf",
+ "q.6b08eb5591": "- Baza Airfield North przeniesiona do tartaku (Sawmill 01), razem z patrolami i kontratakami.\n- Cywilna Cessna 172 na lotnisku; nieuzbrojony rosyjski śmigłowiec przy tartaku.",
+ "q.b3737f4164": "NAPRAWA POJAZDÓW PRZEZ GARNIZONY POPRAWIONA\n\n- Warsztaty pojazdów naprawdę naprawiają teraz sojusznicze pojazdy zaparkowane w pobliżu (także śmigłowce). Przed tą poprawką naprawa nigdy nie działała, a baza i tak płaciła zaopatrzeniem.\n- Zaopatrzenie jest teraz pobierane tylko wtedy, gdy pojazd faktycznie odzyskuje wytrzymałość.\n- Płonący pojazd nie jest już naprawiany, więc baza nie wydaje zaopatrzenia na walkę z ogniem.",
+ "q.ec307825d9": "- Poprawka: zbudowany lub pozostawiony na ziemi zakłócacz dronów nie zakłóca już dronów własnej strony (zachowuje stronę budującego lub niosącego, a w przeciwnym razie stronę bazy, w której stoi)."
 }

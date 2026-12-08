@@ -433,7 +433,7 @@
     "I sistemi di terzi mantengono i propri file: <code>$profile:CET/CETConfig.json</code> (cacciatori), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (elicotteri), <code>$profile:EnhancedCompositions/Garrison.json</code> (guarnigioni, da attivare).",
     "Il server esegue la versione pubblicata sul Workshop: un aggiornamento arriva solo dopo la ripubblicazione."
   ],
-  "m.conflict-pve.credits": "Basata su ConflictPVERemixedVanilla2.0 di Gramps303 e sulle creazioni di iRON79. Grazie a Bohemia Interactive e a ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, TheUnknownTeam, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 e a ogni creatore elencato nelle dipendenze.",
+  "m.conflict-pve.credits": "Basata su ConflictPVERemixedVanilla2.0 di Gramps303 e sulle creazioni di iRON79. Grazie a Bohemia Interactive e a ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 e a ogni creatore elencato nelle dipendenze.",
   "m.conflict-pve.adapted_h": "Mod adattati",
   "m.conflict-pve.adapted_p": "Sono tutti dipendenze obbligatorie, nulla è reimpacchettato:",
   "m.conflict-pve.adapted": [
@@ -451,7 +451,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): camion lanciatori di Geran, camion droni FP-1",
     "<b>Suite WCS</b>: ritocchi all'arsenale e ai veicoli",
     "<b>Wirecutters 2</b> (dax5150), <b>SHS Backpacks</b> (Shadow_Haven_Studios) e altri mod di oggetti: di nuovo nell'arsenale US",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (TheUnknownTeam): cattura del generatore, guarnigioni, Pala d'Oro, costruzioni più rapide"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): cattura del generatore, guarnigioni, Pala d'Oro, costruzioni più rapide"
   ],
   "m.conflict-pve.builtin_h": "Integrati (non più richiesti)",
   "m.conflict-pve.builtin": [
@@ -473,6 +473,7 @@
     "Ogni base conquistabile è difesa da 3 a 4 gruppi: squadra di fucilieri, squadra mitraglieri, squadra di fuoco, squadra AT.",
     "Cecchini Overwatch Spetsnaz, squadre e cecchini solitari, che braccano la preda nei campi aperti attorno alle basi.",
     "Pattuglie a piedi tra le basi, pattuglie di veicoli armati e di trasporto, presenza di civili.",
+    "Cessna 172 civile all'aeroporto; elicottero russo disarmato alla segheria.",
     "Punti di generazione IA chiamati come ciò che generano davvero, per amministrare e modificare più facilmente.",
     "Depositi di armi casuali: disattivati su questa mappa per ora, in arrivo."
   ],
@@ -523,7 +524,7 @@
     "<b>Azioni del comandante</b> raggruppate sul tavolo del QG, accanto al pannello di costruzione: logistica, supporto al combattimento e costruzione.",
     "<b>Guarnigioni.</b> Caserma: 5 soldati in pattuglia più l'elenco completo delle unità. Armeria, officine veicoli e deposito carburante: una squadra di due persone. Antenna: una squadra di ricognizione di due persone.",
     "<b>Regole delle guarnigioni.</b> Il primo gruppo è gratuito. Un gruppo annientato ritorna dopo 10 minuti se i rifornimenti lo permettono e non ci sono nemici vicini. Non reclutabile, non salvato. Caporali e superiori la attivano con l'azione <em>Garrison</em>.",
-    "<b>Servizio veicoli</b> finché una guardia è viva: il deposito carburante rifornisce gratis i veicoli alleati; le officine li riparano e li riarmano in cambio di rifornimenti.",
+    "<b>Servizio veicoli</b> finché una guardia è viva: il deposito carburante rifornisce gratis i veicoli alleati; le officine li riparano (elicotteri compresi) e li riarmano in cambio di rifornimenti, prelevati solo quando il veicolo recupera davvero salute. Un veicolo in fiamme non viene riparato.",
     "<b>Pala d'Oro</b> negli arsenali US e USSR, dal grado di Sergeant.",
     "Solo con INDFORGE - Conflict PvE: cattura tramite carburante, rifornimenti dal generatore e sabotaggio nemico."
   ],
@@ -625,7 +626,7 @@
     "Drone FPV-RPG (125), drone FPV (100), drone sganciatore (75), drone da ricognizione (50), batterie (2), controller e visore (0): Corporal.",
     "Borsa jammer (100): Private. Antenna drone a lungo raggio (200): Sergeant. Stazione di comando droni (300): Lieutenant.",
     "<b>Jammer radar TPN-19</b>, costruibile nelle basi Conflict da US, USSR o FIA (costo 300): disturba i droni entro 250 m non appena è costruito. Interruttore ON/OFF sulla maniglia della portiera laterale, utilizzabile da chiunque. I suoni del generatore seguono il suo stato. Disponibile anche per i Game Master.",
-    "<b>Amico o nemico:</b> un jammer indossato, trasportato o costruito in una base non blocca più i droni del proprio schieramento e degli alleati. Un jammer lasciato a terra disturba tutti.",
+    "<b>Amico o nemico:</b> un jammer non blocca mai i droni del proprio schieramento e degli alleati. Indossato, trasportato o costruito in una base, prende quello schieramento; lasciato a terra o rimasto senza la sua base, mantiene l'ultimo schieramento che aveva, altrimenti quello della base in cui si trova. Un jammer senza alcuno schieramento si spegne.",
     "Controller drone nello slot dell'arma secondaria; si può indossare una maschera insieme al visore drone."
   ],
   "m.solo-push-pull.tag": "Spingi o tira qualsiasi auto o camion da solo. Perfino il BTR.",
