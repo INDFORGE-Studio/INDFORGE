@@ -532,6 +532,61 @@
     "Wszystkie ustawienia garnizonów znajdują się w <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "Plik jest tworzony przy pierwszym uruchomieniu z <code>\"Enabled\": false</code>: ustaw <code>true</code>, aby włączyć garnizony. Mod nigdy go nie nadpisuje."
   ],
+  "m.enhanced-compositions.inc": [
+    "<b>Skrzynie wojskowe INDFORGE:</b> 23 pojedyncze skrzynie (broń, amunicja, wyrzutnie, materiały wybuchowe, wyposażenie, sprzęt medyczny, gadżety do pojazdów) i 10 stosów, dla US, USSR, FIA i cywilów. Każda zachowuje funkcje skrzyni vanilla, na której się opiera. Wszystkie są dostępne w trybie Game Master.",
+    "<b>Nasze skrzynie w każdej kompozycji EC</b> (obozy odrodzenia, schrony arsenału, namioty dowodzenia i medyczne, chaty FIA), zamiast skrzyń arsenału vanilla, w tym samym miejscu i pod tym samym kątem. Same skrzynie vanilla nie są zmieniane.",
+    "<b>Small Ammunition Supply Point</b> US/USSR (dawniej Small Ammo Storage, WIP) nadaje się teraz do użytku: postawiony w trybie Game Master lub zbudowany w Conflict, ma swój znak amunicji, podłoże i schron, zamiast być pusty. Na liście znajduje się zaraz po magazynie vanilla tej samej frakcji.",
+    "<b>Obrysy budowy:</b> każda kompozycja EC, którą można zbudować, ma własny obrys o rozmiarach jak obrysy Bohemii, zamiast domyślnego okręgu 7,5 m.",
+    "<b>Trawa</b> nie przerasta już przez nasze skrzynie i stosy.",
+    "<b>Przenośne biurko polowe Bohemii</b> (nowa zależność: Sample Mod - New Prop) w namiotach dowództwa FIA oraz w obozach odrodzenia US i FIA, z radiem, lampą i popielniczką na blacie. Jego szuflady otwierają się z animacją i dźwiękiem (tylko wizualnie, bez synchronizacji w trybie wieloosobowym).",
+    "<b>Poprawka:</b> usunięcie kompozycji EC nie zostawia już obiektów na ziemi (butelki obozu odrodzenia, maszt i flaga, przedmioty dowództwa FIA z generatorem). W Conflict w jej miejscu może nadal pojawić się skrzynia zaopatrzenia: to zwrot vanilla, tak jak przy kompozycjach vanilla."
+  ],
+  "m.enhanced-compositions.gal_h": "Pierwsze spojrzenie na skrzynie wojskowe INDFORGE",
+  "m.enhanced-compositions.gal": [
+    "Stos US z dwóch skrzyń, etykieta „SUPPLY POINT”",
+    "Skrzynia US na sprzęt medyczny",
+    "Skrzynia USSR na materiały wybuchowe",
+    "Skrzynia FIA na amunicję",
+    "Ślady otwierania na etykiecie wieka",
+    "Stos cywilny, etykieta po czesku",
+    "Pojedyncze skrzynie US obok siebie: jeden rozmiar na przeznaczenie, i stos"
+  ],
+  "m.enhanced-compositions.credits": "Wielkie DZIĘKI dla diaspora za model „Military case” oraz dla wszystkich członków Bohemia Interactive.",
+  "m.enhanced-compositions.cr_h": "Skrzynie wojskowe INDFORGE",
+  "m.enhanced-compositions.cr": [
+    "<b>„Military case”</b>, model 3D autorstwa diaspora, na licencji Creative Commons Attribution 4.0 (CC BY 4.0), zmodyfikowany przez INDFORGE Studio: zmiany wymieniono poniżej.",
+    "<b>Oznaczenia, ikony i etykiety skrzyń:</b> Bohemia Interactive (Arma Reforger), używane wyłącznie w Arma Reforger.",
+    "<b>Przenośne biurko polowe:</b> „Sample Mod - New Prop” od Bohemia Interactive (wymagana zależność).",
+    "<b>Czcionka napisów:</b> Inter, autorstwa The Inter Project Authors, SIL Open Font License 1.1. Rozpowszechniane są tylko litery narysowane w teksturach, a nie plik czcionki.",
+    "<b>Logo INDFORGE:</b> własność INDFORGE Studio."
+  ],
+  "m.enhanced-compositions.chg_h": "Zmiany wprowadzone w oryginalnym modelu (CC BY 4.0)",
+  "m.enhanced-compositions.chg_p": "Licencja CC BY 4.0 wymaga wskazania zmian. Oto one, tak jak zapisano je wraz z modelem w modzie (INDFORGE Studio, 2026-12-01, orientacja 2026-12-03).",
+  "m.enhanced-compositions.chg": [
+    "<b>Konwersja do FBX:</b> glTF przekonwertowano do FBX na potrzeby Workbench Arma Reforger; jego 132 części scalono w jedną siatkę, usunięto obrót wyświetlania, obiekt przeskalowano równomiernie (1,00 × 0,75 × 0,38 m, proporcje bez zmian), a jego punkt obrotu umieszczono pośrodku spodu.",
+    "<b>Oznaczenia usunięte</b> z tekstury: emblemat z czaszką, przednia etykieta (i jej kopia z tyłu) oraz wszystkie napisy cyrylicą z atlasu (blok tekstu technicznego, napisy na pasku i na jednym boku, mikronapisy), zretuszowane przez klonowanie otaczającej farby.",
+    "<b>Nowe oznaczenia:</b> logo INDFORGE i ogólne napisy szablonowe („CASE, EQUIPMENT”, „THIS SIDE UP”, „HANDLE WITH CARE”, „NSN 0000-00-000-0000”, „GROSS WT”, „66 LBS”, „10.0 CU FT”, „LOT 07-26”). Napisy fikcyjne: żadnej prawdziwej marki, producenta ani jednostki.",
+    "<b>Tylko pierwsza wersja:</b> farba przekolorowana w 3 wariantach, zieleń oliwkowa (US), czerń matowa (FIA) i kolor piaskowy (USSR), z zachowaniem oryginalnego zużycia i detali. W wersji dystrybuowanej tę farbę zastąpiono farbą ze zmiany 8.",
+    "<b>Tekstury:</b> usunięto mapę emisyjną; mapy przeorganizowano do formatu Enfusion (_BCR, _NMO) i zmniejszono z 4096 do 2048 pikseli. Wersja dystrybuowana ma 32 mapy _BCR i jedną wspólną mapę _NMO.",
+    "<b>Kolizja:</b> do każdego FBX dodano bryłę kolizji (UBX_&lt;name&gt;, użycie PropFireView).",
+    "<b>Poziom szczegółowości:</b> do każdego FBX dodano uproszczony LOD (&lt;name&gt;_LOD1): 6552 trójkąty zamiast 9930 na gołej skrzyni; płaszczyzny oznaczeń są zawarte w LOD-ach.",
+    "<b>Kolory skrzyń vanilla</b> (wersja dystrybuowana): farbę wykonano na nowo w kolorach skrzyń Arma Reforger, US, USSR, FIA oraz fioletowy wariant CIVILIAN dla stosu cywilnego, zmierzonych w materiałach gry. Przednie napisy (logo i „CASE, EQUIPMENT”) usunięto, aby zrobić miejsce na oznaczenie przeznaczenia; logo INDFORGE pozostaje, dyskretnie, na wieku, na jednym boku i z tyłu.",
+    "<b>8 modeli:</b> goła skrzynia i górna skrzynia stosów (skala 1) oraz 6 pojedynczych skrzyń, po jednej na przeznaczenie, wspólnych dla 3 frakcji (każda frakcja zmienia tylko materiały). Każda pojedyncza skrzynia jest przeskalowana równomiernie, proporcje bez zmian: EQUIPMENT i MEDICAL EQUIPMENT 0,917, WEAPONS 0,990, AMMUNITION 0,807, LAUNCHERS 1,126, EXPLOSIVES 0,591; kolizja i LOD mają tę samą skalę.",
+    "<b>Płaszczyzny oznaczeń</b> przed pojedynczymi skrzyniami oraz płaszczyzna insygniów na górnej skrzyni stosów. Pojedyncze skrzynie US wyświetlają na tych płaszczyznach kalkomanię US z gry; na pojedynczych skrzyniach USSR i FIA płaszczyzny są ukryte, a przednie etykiety są namalowane w teksturze.",
+    "<b>Etykiety przeznaczenia</b> w języku każdej frakcji: angielskim (US), rosyjskim (USSR), czeskim (FIA i stos cywilny). Etykiety stosów są namalowane szablonem w teksturze (czcionka Inter), wąskimi literami w 2 wierszach, pod namalowaną jasną tabliczką; literówkę vanilla „AMMUNTION” poprawiono na „AMMUNITION”.",
+    "<b>Ślady otwierania</b> namalowane na etykietach wieka pojedynczych skrzyń wszystkich 3 frakcji: farba czysto przecięta wzdłuż szczeliny wieka, a wokół niej odpryśnięta, porysowana i przetarta (do 15 mm).",
+    "<b>Orientacja</b> (2026-12-03): każdy model obrócono o 180° wokół jego osi pionowej, wokół punktu obrotu, tak aby jego przód był skierowany tak samo jak przód skrzyń vanilla."
+  ],
+  "m.enhanced-compositions.chg_bi_h": "Zawartość Arma Reforger - Bohemia Interactive",
+  "m.enhanced-compositions.chg_bi": [
+    "Poniższe materiały, ikonografia i etykiety pochodzą z Arma Reforger, © Bohemia Interactive, i są używane wyłącznie w Arma Reforger.",
+    "<b>Używane przez odwołanie</b> (nie skopiowane do moda): materiały oznaczeń z gry EquipmentBoxWooden_decal_US.emat (przód pojedynczych skrzyń US) i ArsenalBox_01_Decal*.emat (insygnia stosów). Zmienia się tylko rozmieszczenie słów i piktogramów (powiększone, długie etykiety w 2 wierszach, naklejki przesunięte i lekko pochylone).",
+    "<b>Pojedyncze skrzynie FIA:</b> szablon atlasów EquipmentBoxWooden_decal_FIA_A / _FIA_BCR, przekolorowany na jasny (232, 228, 212), z wyglądem startej farby, długa etykieta w 2 wierszach, naklejki (romb EXPLOSIVE, koło MEDICAL z czerwonym krzyżem) przesunięte i pochylone.",
+    "<b>Etykieta wieka pojedynczych skrzyń US i USSR:</b> szablon atlasu EquipmentBoxWooden_decal_A / _BCR, w swoim żółtym kolorze vanilla na skrzyniach US i przekolorowany na złamaną biel (224, 220, 204) na skrzyniach USSR, aby mógł nosić ślady otwierania (zmiana 12).",
+    "<b>Ikony zawartości</b> z przodu pojedynczych skrzyń WEAPONS, EQUIPMENT i AMMUNITION (US, USSR, FIA): szablony nabojów i kamizelki z ArsenalBox_01_Decal_A.edds oraz ikona „weapon_primary” z icons_radialWeapons, namalowane szablonem w naszych teksturach, przekolorowane na kolor oznaczeń każdej frakcji, z wyglądem startej farby.",
+    "<b>Przednia etykieta pojedynczych skrzyń USSR:</b> nasz atlas INDFORGE_MilitaryCase_01_decal_USSR_BCR powstał z EquipmentBoxWooden_decal_BCR.edds Bohemii, przekolorowany (napisy USSR w złamanej bieli 224, 220, 204), bez innych zmian; jest namalowany w teksturach tych 6 skrzyń, zamiast EquipmentBoxWooden_decal_USSR.emat."
+  ],
+  "m.enhanced-compositions.chg_tribute": "<b>Hołd:</b> etykieta identyfikacyjna na pojedynczej skrzyni AMMUNITION US jest hołdem dla diaspora, z kodem QR prowadzącym do strony diaspora na Sketchfab (jej kod DataMatrix odczytuje się jako „MFR DIASPORA”). Jej kody NSN i CAGE oraz pozostałe numery są fikcyjne.",
   "m.auc-factions.tag": "Frakcje ukraińskie, rosyjskie i batalionów szturmowych dla Arma Ukraine Community.",
   "m.auc-factions.intro": [
     "AUC - Factions to specjalna konfiguracja frakcji WCS NATO i RU, i trochę więcej, dla serwerów PvPvE [AUC] Arma Ukraine Community. Opiera się na tych modach dla stabilności i immersyjnej rozgrywki."

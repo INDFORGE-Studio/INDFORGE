@@ -532,6 +532,61 @@
     "All garrison settings live in <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "The file is created on first launch with <code>\"Enabled\": false</code>: set it to <code>true</code> to turn garrisons on. The mod never overwrites it."
   ],
+  "m.enhanced-compositions.inc": [
+    "<b>INDFORGE military cases:</b> 23 single cases (weapons, ammunition, launchers, explosives, equipment, medical, vehicle gadgets) and 10 stacks, for US, USSR, FIA and civilians. Each one keeps the functions of the vanilla box it is based on. All are available in the Game Master.",
+    "<b>Our cases in every EC composition</b> (spawn camps, arsenal shelters, command and medical tents, FIA cabins), in place of the vanilla arsenal boxes, at the same place and angle. The vanilla boxes themselves are not changed.",
+    "<b>Small Ammunition Supply Point</b> US/USSR (formerly Small Ammo Storage, WIP) is now usable: placed in the Game Master or built in Conflict, it comes with its ammo sign, ground and shelter instead of appearing empty. It is listed right after the vanilla depot of the same faction.",
+    "<b>Build outlines:</b> each buildable EC composition has its own outline, sized like Bohemia's, instead of the default 7.5 m circle.",
+    "<b>Grass</b> no longer grows through our cases and stacks.",
+    "<b>Bohemia's portable field desk</b> (new dependency: Sample Mod - New Prop) in the FIA headquarters tents and in the US and FIA spawn camps, with the radio, lamp and ashtray on top. Its drawers open with animation and sound (visual only, not shared in multiplayer).",
+    "<b>Fix:</b> deleting an EC composition no longer leaves objects on the ground (spawn camp bottles, flag pole and flag, items of the FIA headquarters with generator). In Conflict, a supply crate may still appear in its place: it is the vanilla refund, as with vanilla compositions."
+  ],
+  "m.enhanced-compositions.gal_h": "First look at the INDFORGE military cases",
+  "m.enhanced-compositions.gal": [
+    "US stack of two cases, “SUPPLY POINT” label",
+    "US medical equipment case",
+    "USSR explosives case",
+    "FIA ammunition case",
+    "Opening wear on the lid label",
+    "Civilian stack, Czech label",
+    "US single cases side by side: one size per usage, and a stack"
+  ],
+  "m.enhanced-compositions.credits": "A big THX to diaspora for the “Military case” model, and to every member of Bohemia Interactive.",
+  "m.enhanced-compositions.cr_h": "INDFORGE military cases",
+  "m.enhanced-compositions.cr": [
+    "<b>“Military case”</b> 3D model by diaspora, licensed under Creative Commons Attribution 4.0 (CC BY 4.0), modified by INDFORGE Studio: the changes are listed below.",
+    "<b>Crate markings, icons and labels:</b> Bohemia Interactive (Arma Reforger), used only in Arma Reforger.",
+    "<b>Portable field desk:</b> “Sample Mod - New Prop” by Bohemia Interactive (required dependency).",
+    "<b>Lettering font:</b> Inter, by The Inter Project Authors, SIL Open Font License 1.1. Only the letters drawn into the textures are distributed, not the font file.",
+    "<b>INDFORGE logo:</b> property of INDFORGE Studio."
+  ],
+  "m.enhanced-compositions.chg_h": "Changes made to the original model (CC BY 4.0)",
+  "m.enhanced-compositions.chg_p": "The CC BY 4.0 licence asks for the changes to be indicated. Here they are, as recorded with the model in the mod (INDFORGE Studio, 2026-12-01, orientation on 2026-12-03).",
+  "m.enhanced-compositions.chg": [
+    "<b>FBX conversion:</b> the glTF was converted to FBX for the Arma Reforger Workbench; its 132 parts were merged into a single mesh, the display rotation was removed, the object was scaled uniformly (1.00 × 0.75 × 0.38 m, proportions unchanged) and its pivot was placed at the bottom centre.",
+    "<b>Markings erased</b> from the texture: the skull emblem, the front label (and its copy on the back) and every Cyrillic inscription of the atlas (technical text block, inscriptions on a strap and on one side, micro-inscriptions), retouched by cloning the surrounding paint.",
+    "<b>New markings:</b> the INDFORGE logo and generic stencils (“CASE, EQUIPMENT”, “THIS SIDE UP”, “HANDLE WITH CARE”, “NSN 0000-00-000-0000”, “GROSS WT”, “66 LBS”, “10.0 CU FT”, “LOT 07-26”). Fictitious inscriptions: no real brand, manufacturer or unit.",
+    "<b>First version only:</b> paint recoloured in 3 variants, olive green (US), matte black (FIA) and sand (USSR), keeping the original wear and details. In the distributed version this paint is replaced by the one of change 8.",
+    "<b>Textures:</b> emissive map removed; maps rearranged into the Enfusion format (_BCR, _NMO) and reduced from 4096 to 2048 pixels. The distributed version has 32 _BCR maps and one shared _NMO map.",
+    "<b>Collision:</b> a collision box (UBX_&lt;name&gt;, usage PropFireView) added to each FBX.",
+    "<b>Level of detail:</b> a simplified LOD (&lt;name&gt;_LOD1) added to each FBX: 6,552 triangles instead of 9,930 on the bare case; the marking planes are included in the LODs.",
+    "<b>Vanilla crate colours</b> (distributed version): paint redone in the colours of the Arma Reforger crates, US, USSR, FIA and a violet CIVILIAN variant for the civilian stack, measured in the game's materials. The front inscriptions (logo and “CASE, EQUIPMENT”) were removed to make room for the usage marking; the INDFORGE logo remains, discreetly, on the lid, on one side and on the back.",
+    "<b>8 models:</b> the bare case and the top case of the stacks (scale 1), and 6 single cases, one per usage, shared by the 3 factions (each faction only changes the materials). Each single case is scaled uniformly, proportions unchanged: EQUIPMENT and MEDICAL EQUIPMENT 0.917, WEAPONS 0.990, AMMUNITION 0.807, LAUNCHERS 1.126, EXPLOSIVES 0.591; collision and LOD follow the same scale.",
+    "<b>Marking planes</b> in front of the single cases, and an insignia plane on the top case of the stacks. The US single cases show the game's US decal on these planes; on the USSR and FIA single cases the planes are hidden and the front labels are painted into the texture.",
+    "<b>Usage labels</b> in each faction's language: English (US), Russian (USSR), Czech (FIA and the civilian stack). Stack labels are stencil-painted in the texture (Inter font), narrow lettering on 2 lines, under a painted light plate; the vanilla typo “AMMUNTION” is corrected to “AMMUNITION”.",
+    "<b>Opening wear</b> painted on the lid labels of the single cases of all 3 factions: paint cut cleanly along the lid seam, chipped, scratched and rubbed around it (up to 15 mm).",
+    "<b>Orientation</b> (2026-12-03): every model turned 180° about its vertical axis, around its pivot, so that its front faces the same way as the vanilla crates."
+  ],
+  "m.enhanced-compositions.chg_bi_h": "Arma Reforger content - Bohemia Interactive",
+  "m.enhanced-compositions.chg_bi": [
+    "The materials, iconography and labels below come from Arma Reforger, © Bohemia Interactive, and are used only in Arma Reforger.",
+    "<b>Used by reference</b> (not copied into the mod): the game marking materials EquipmentBoxWooden_decal_US.emat (front of the US single cases) and ArsenalBox_01_Decal*.emat (stack insignia). Only the placement of the words and pictograms changes (enlarged, long labels on 2 lines, stickers offset and slightly tilted).",
+    "<b>FIA single cases:</b> the stencil of the EquipmentBoxWooden_decal_FIA_A / _FIA_BCR atlases, recoloured light (232, 228, 212), with a worn-paint look, long label on 2 lines, stickers (EXPLOSIVE diamond, MEDICAL circle with red cross) offset and tilted.",
+    "<b>Lid label of the US and USSR single cases:</b> the stencil of the EquipmentBoxWooden_decal_A / _BCR atlas, in its vanilla yellow on the US cases and recoloured off-white (224, 220, 204) on the USSR cases, so that it can carry the opening wear (change 12).",
+    "<b>Content icons</b> on the front of the WEAPONS, EQUIPMENT and AMMUNITION single cases (US, USSR, FIA): the cartridges and vest stencils of ArsenalBox_01_Decal_A.edds and the “weapon_primary” icon of icons_radialWeapons, stencil-painted into our textures, recoloured to each faction's marking colour, with a worn-paint look.",
+    "<b>Front label of the USSR single cases:</b> our atlas INDFORGE_MilitaryCase_01_decal_USSR_BCR is derived from Bohemia's EquipmentBoxWooden_decal_BCR.edds, recoloured (USSR lettering off-white 224, 220, 204), nothing else changed; it is painted into the textures of these 6 cases, in place of EquipmentBoxWooden_decal_USSR.emat."
+  ],
+  "m.enhanced-compositions.chg_tribute": "<b>Tribute:</b> the identification label on the US AMMUNITION single case is a tribute to diaspora, with a QR code to their Sketchfab page (its DataMatrix code reads “MFR DIASPORA”). Its NSN and CAGE codes and its other numbers are fictitious.",
   "m.auc-factions.tag": "Ukrainian, Russian and assault-battalion factions for the Arma Ukraine Community.",
   "m.auc-factions.intro": [
     "AUC - Factions is a specific configuration of the WCS NATO and RU factions, and a little more, for the PvPvE servers of the [AUC] Arma Ukraine Community. It builds on these mods for stability and immersive gameplay."

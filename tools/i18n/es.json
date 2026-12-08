@@ -532,6 +532,61 @@
     "Todos los ajustes de guarnición están en <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "El archivo se crea en el primer arranque con <code>\"Enabled\": false</code>: ponlo en <code>true</code> para activar las guarniciones. El mod nunca lo sobrescribe."
   ],
+  "m.enhanced-compositions.inc": [
+    "<b>Cajas militares INDFORGE:</b> 23 cajas individuales (armas, munición, lanzadores, explosivos, equipo, material médico, accesorios de vehículo) y 10 pilas, para US, USSR, FIA y civiles. Cada una conserva las funciones de la caja vanilla en la que se basa. Todas están disponibles en el Game Master.",
+    "<b>Nuestras cajas en cada composición EC</b> (campamentos de aparición, refugios de arsenal, tiendas de mando y médicas, cabañas de la FIA), en lugar de las cajas de arsenal vanilla, en el mismo lugar y con el mismo ángulo. Las cajas vanilla en sí no se modifican.",
+    "<b>Small Ammunition Supply Point</b> US/USSR (antes Small Ammo Storage, WIP) ya se puede usar: colocado en el Game Master o construido en Conflict, llega con su señal de munición, su suelo y su refugio en lugar de aparecer vacío. Aparece en la lista justo después del depósito vanilla de la misma facción.",
+    "<b>Contornos de construcción:</b> cada composición EC construible tiene su propio contorno, dimensionado como los de Bohemia, en lugar del círculo predeterminado de 7,5 m.",
+    "<b>La hierba</b> ya no crece a través de nuestras cajas y pilas.",
+    "<b>El escritorio de campaña portátil de Bohemia</b> (nueva dependencia: Sample Mod - New Prop) en las tiendas del cuartel general de la FIA y en los campamentos de aparición US y FIA, con la radio, la lámpara y el cenicero encima. Sus cajones se abren con animación y sonido (solo visual, no se comparte en multijugador).",
+    "<b>Corrección:</b> eliminar una composición EC ya no deja objetos en el suelo (botellas del campamento de aparición, mástil y bandera, objetos del cuartel general de la FIA con generador). En Conflict, todavía puede aparecer una caja de suministros en su lugar: es el reembolso vanilla, como con las composiciones vanilla."
+  ],
+  "m.enhanced-compositions.gal_h": "Primer vistazo a las cajas militares INDFORGE",
+  "m.enhanced-compositions.gal": [
+    "Pila US de dos cajas, etiqueta «SUPPLY POINT»",
+    "Caja US de equipo médico",
+    "Caja USSR de explosivos",
+    "Caja FIA de munición",
+    "Desgaste de apertura en la etiqueta de la tapa",
+    "Pila civil, etiqueta en checo",
+    "Cajas individuales US una al lado de otra: un tamaño por uso, y una pila"
+  ],
+  "m.enhanced-compositions.credits": "Un enorme GRACIAS a diaspora por el modelo «Military case», y a todos los miembros de Bohemia Interactive.",
+  "m.enhanced-compositions.cr_h": "Cajas militares INDFORGE",
+  "m.enhanced-compositions.cr": [
+    "<b>«Military case»</b>, modelo 3D de diaspora, con licencia Creative Commons Attribution 4.0 (CC BY 4.0), modificado por INDFORGE Studio: los cambios se enumeran a continuación.",
+    "<b>Marcas, iconos y etiquetas de las cajas:</b> Bohemia Interactive (Arma Reforger), usados solo en Arma Reforger.",
+    "<b>Escritorio de campaña portátil:</b> «Sample Mod - New Prop» de Bohemia Interactive (dependencia obligatoria).",
+    "<b>Fuente de las letras:</b> Inter, de The Inter Project Authors, SIL Open Font License 1.1. Solo se distribuyen las letras dibujadas en las texturas, no el archivo de la fuente.",
+    "<b>Logotipo INDFORGE:</b> propiedad de INDFORGE Studio."
+  ],
+  "m.enhanced-compositions.chg_h": "Cambios realizados en el modelo original (CC BY 4.0)",
+  "m.enhanced-compositions.chg_p": "La licencia CC BY 4.0 pide que se indiquen los cambios. Aquí están, tal como se registraron con el modelo en el mod (INDFORGE Studio, 2026-12-01, orientación el 2026-12-03).",
+  "m.enhanced-compositions.chg": [
+    "<b>Conversión a FBX:</b> el glTF se convirtió a FBX para el Workbench de Arma Reforger; sus 132 piezas se fusionaron en una sola malla, se eliminó la rotación de visualización, el objeto se escaló de forma uniforme (1,00 × 0,75 × 0,38 m, proporciones sin cambios) y su pivote se colocó en el centro de la base.",
+    "<b>Marcas borradas</b> de la textura: el emblema de la calavera, la etiqueta frontal (y su copia en la parte trasera) y todas las inscripciones cirílicas del atlas (bloque de texto técnico, inscripciones en una correa y en un lateral, microinscripciones), retocadas clonando la pintura circundante.",
+    "<b>Nuevas marcas:</b> el logotipo INDFORGE y estarcidos genéricos («CASE, EQUIPMENT», «THIS SIDE UP», «HANDLE WITH CARE», «NSN 0000-00-000-0000», «GROSS WT», «66 LBS», «10.0 CU FT», «LOT 07-26»). Inscripciones ficticias: ninguna marca, fabricante ni unidad reales.",
+    "<b>Solo en la primera versión:</b> pintura recoloreada en 3 variantes, verde oliva (US), negro mate (FIA) y arena (USSR), conservando el desgaste y los detalles originales. En la versión distribuida, esta pintura se sustituye por la del cambio 8.",
+    "<b>Texturas:</b> mapa emisivo eliminado; mapas reorganizados al formato Enfusion (_BCR, _NMO) y reducidos de 4096 a 2048 píxeles. La versión distribuida tiene 32 mapas _BCR y un mapa _NMO compartido.",
+    "<b>Colisión:</b> una caja de colisión (UBX_&lt;name&gt;, uso PropFireView) añadida a cada FBX.",
+    "<b>Nivel de detalle:</b> un LOD simplificado (&lt;name&gt;_LOD1) añadido a cada FBX: 6552 triángulos en lugar de 9930 en la caja desnuda; los planos de marcado se incluyen en los LOD.",
+    "<b>Colores de las cajas vanilla</b> (versión distribuida): pintura rehecha con los colores de las cajas de Arma Reforger, US, USSR, FIA y una variante CIVILIAN violeta para la pila civil, medidos en los materiales del juego. Las inscripciones frontales (logotipo y «CASE, EQUIPMENT») se eliminaron para dejar sitio al marcado de uso; el logotipo INDFORGE permanece, discretamente, en la tapa, en un lateral y en la parte trasera.",
+    "<b>8 modelos:</b> la caja desnuda y la caja superior de las pilas (escala 1), y 6 cajas individuales, una por uso, compartidas por las 3 facciones (cada facción solo cambia los materiales). Cada caja individual se escala de forma uniforme, proporciones sin cambios: EQUIPMENT y MEDICAL EQUIPMENT 0,917, WEAPONS 0,990, AMMUNITION 0,807, LAUNCHERS 1,126, EXPLOSIVES 0,591; la colisión y el LOD siguen la misma escala.",
+    "<b>Planos de marcado</b> delante de las cajas individuales, y un plano de insignia en la caja superior de las pilas. Las cajas individuales US muestran la calcomanía US del juego en estos planos; en las cajas individuales USSR y FIA, los planos están ocultos y las etiquetas frontales están pintadas en la textura.",
+    "<b>Etiquetas de uso</b> en el idioma de cada facción: inglés (US), ruso (USSR), checo (FIA y la pila civil). Las etiquetas de las pilas están estarcidas en la textura (fuente Inter), con letras estrechas en 2 líneas, bajo una placa clara pintada; la errata vanilla «AMMUNTION» se corrige a «AMMUNITION».",
+    "<b>Desgaste de apertura</b> pintado en las etiquetas de la tapa de las cajas individuales de las 3 facciones: pintura cortada limpiamente a lo largo de la junta de la tapa, desconchada, rayada y rozada a su alrededor (hasta 15 mm).",
+    "<b>Orientación</b> (2026-12-03): cada modelo se giró 180° sobre su eje vertical, alrededor de su pivote, para que su frente mire en la misma dirección que el de las cajas vanilla."
+  ],
+  "m.enhanced-compositions.chg_bi_h": "Contenido de Arma Reforger - Bohemia Interactive",
+  "m.enhanced-compositions.chg_bi": [
+    "Los materiales, la iconografía y las etiquetas siguientes proceden de Arma Reforger, © Bohemia Interactive, y se usan solo en Arma Reforger.",
+    "<b>Usados por referencia</b> (no copiados en el mod): los materiales de marcado del juego EquipmentBoxWooden_decal_US.emat (frontal de las cajas individuales US) y ArsenalBox_01_Decal*.emat (insignias de las pilas). Solo cambia la disposición de las palabras y los pictogramas (ampliados, etiquetas largas en 2 líneas, pegatinas desplazadas y ligeramente inclinadas).",
+    "<b>Cajas individuales FIA:</b> el estarcido de los atlas EquipmentBoxWooden_decal_FIA_A / _FIA_BCR, recoloreado en claro (232, 228, 212), con aspecto de pintura desgastada, etiqueta larga en 2 líneas, pegatinas (rombo EXPLOSIVE, círculo MEDICAL con cruz roja) desplazadas e inclinadas.",
+    "<b>Etiqueta de la tapa de las cajas individuales US y USSR:</b> el estarcido del atlas EquipmentBoxWooden_decal_A / _BCR, en su amarillo vanilla en las cajas US y recoloreado en blanco roto (224, 220, 204) en las cajas USSR, para que pueda llevar el desgaste de apertura (cambio 12).",
+    "<b>Iconos de contenido</b> en el frontal de las cajas individuales WEAPONS, EQUIPMENT y AMMUNITION (US, USSR, FIA): los estarcidos de cartuchos y de chaleco de ArsenalBox_01_Decal_A.edds y el icono «weapon_primary» de icons_radialWeapons, estarcidos en nuestras texturas, recoloreados con el color de marcado de cada facción, con aspecto de pintura desgastada.",
+    "<b>Etiqueta frontal de las cajas individuales USSR:</b> nuestro atlas INDFORGE_MilitaryCase_01_decal_USSR_BCR deriva de EquipmentBoxWooden_decal_BCR.edds de Bohemia, recoloreado (letras USSR en blanco roto 224, 220, 204), sin ningún otro cambio; está pintado en las texturas de estas 6 cajas, en lugar de EquipmentBoxWooden_decal_USSR.emat."
+  ],
+  "m.enhanced-compositions.chg_tribute": "<b>Homenaje:</b> la etiqueta de identificación de la caja individual AMMUNITION US es un homenaje a diaspora, con un código QR que lleva a su página de Sketchfab (su código DataMatrix dice «MFR DIASPORA»). Sus códigos NSN y CAGE y sus demás números son ficticios.",
   "m.auc-factions.tag": "Facciones ucranianas, rusas y de batallón de asalto para la Arma Ukraine Community.",
   "m.auc-factions.intro": [
     "AUC - Factions es una configuración específica de las facciones WCS NATO y RU, y algo más, para los servidores PvPvE de [AUC] Arma Ukraine Community. Se apoya en estos mods para ofrecer estabilidad y una jugabilidad inmersiva."

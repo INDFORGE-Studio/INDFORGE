@@ -242,6 +242,15 @@ table { border-collapse: collapse; width: 100%; }
 .feat li::before { content: ""; position: absolute; left: 13px; top: 21px; width: 8px; height: 8px; border: 1.5px solid var(--green); transform: rotate(45deg); }
 .feat li:hover { border-color: var(--line2); }
 .feat-inc li::before { border-color: var(--amber); background: var(--amber-d); }
+/* Gallery under an incoming list: 3 columns on desktop, 2 on tablet, 1 on phone; wide images span the row. */
+.gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; margin-top: 12px; }
+.gal-item { margin: 0; background: var(--panel); border: 1px solid var(--line); }
+.gal-item:hover { border-color: var(--line2); }
+.gal-item a { display: block; }
+.gal-item img { display: block; width: 100%; height: auto; }
+.gal-item figcaption { padding: 8px 10px; font-size: 13px; color: var(--txt2); border-top: 1px solid var(--line); }
+.gal-wide { grid-column: 1 / -1; }
+.cr-chg > :not(summary) { margin: 12px 14px; }
 .steps { list-style: none; padding: 0; counter-reset: st; display: grid; gap: 10px; }
 .steps li { counter-increment: st; position: relative; padding: 12px 14px 12px 56px; background: var(--panel); border: 1px solid var(--line); color: var(--txt2); }
 .steps li::before { content: counter(st, decimal-leading-zero); position: absolute; left: 14px; top: 12px; font: 600 13px var(--f-mono); color: var(--amber); }

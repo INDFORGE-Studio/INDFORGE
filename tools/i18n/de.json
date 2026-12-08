@@ -532,6 +532,61 @@
     "Alle Garnisonseinstellungen liegen in <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "Die Datei wird beim ersten Start mit <code>\"Enabled\": false</code> angelegt: Setze es auf <code>true</code>, um Garnisonen einzuschalten. Der Mod überschreibt sie nie."
   ],
+  "m.enhanced-compositions.inc": [
+    "<b>INDFORGE-Militärkisten:</b> 23 Einzelkisten (Waffen, Munition, Werfer, Sprengstoffe, Ausrüstung, Sanitätsmaterial, Fahrzeug-Gadgets) und 10 Stapel, für US, USSR, FIA und Zivilisten. Jede behält die Funktionen der Vanilla-Kiste, auf der sie basiert. Alle sind im Game Master verfügbar.",
+    "<b>Unsere Kisten in jeder EC-Komposition</b> (Spawn-Camps, Arsenal-Unterstände, Kommando- und Sanitätszelte, FIA-Hütten), anstelle der Vanilla-Arsenalkisten, an derselben Stelle und im selben Winkel. Die Vanilla-Kisten selbst werden nicht verändert.",
+    "<b>Small Ammunition Supply Point</b> US/USSR (früher Small Ammo Storage, WIP) ist jetzt nutzbar: Im Game Master platziert oder in Conflict gebaut, kommt es mit seinem Munitionsschild, seinem Boden und seinem Unterstand, statt leer zu erscheinen. Es steht direkt nach dem Vanilla-Depot derselben Fraktion in der Liste.",
+    "<b>Bauumrisse:</b> Jede baubare EC-Komposition hat ihren eigenen Umriss, so bemessen wie die von Bohemia, statt des Standardkreises von 7,5 m.",
+    "<b>Gras</b> wächst nicht mehr durch unsere Kisten und Stapel.",
+    "<b>Bohemias tragbarer Feldschreibtisch</b> (neue Abhängigkeit: Sample Mod - New Prop) in den Zelten des FIA-Hauptquartiers und in den US- und FIA-Spawn-Camps, mit Funkgerät, Lampe und Aschenbecher darauf. Seine Schubladen öffnen sich mit Animation und Ton (nur optisch, im Mehrspielermodus nicht synchronisiert).",
+    "<b>Fehlerbehebung:</b> Das Löschen einer EC-Komposition lässt keine Objekte mehr am Boden zurück (Flaschen des Spawn-Camps, Fahnenmast und Fahne, Gegenstände des FIA-Hauptquartiers mit Generator). In Conflict kann an ihrer Stelle noch eine Vorratskiste erscheinen: Das ist die Vanilla-Rückerstattung, wie bei Vanilla-Kompositionen."
+  ],
+  "m.enhanced-compositions.gal_h": "Erster Blick auf die INDFORGE-Militärkisten",
+  "m.enhanced-compositions.gal": [
+    "US-Stapel aus zwei Kisten, Etikett „SUPPLY POINT“",
+    "US-Kiste für Sanitätsausrüstung",
+    "USSR-Kiste für Sprengstoffe",
+    "FIA-Munitionskiste",
+    "Öffnungsabnutzung am Deckeletikett",
+    "Ziviler Stapel, tschechisches Etikett",
+    "US-Einzelkisten nebeneinander: eine Größe pro Verwendung, und ein Stapel"
+  ],
+  "m.enhanced-compositions.credits": "Ein großes DANKE an diaspora für das Modell „Military case“ und an alle Mitglieder von Bohemia Interactive.",
+  "m.enhanced-compositions.cr_h": "INDFORGE-Militärkisten",
+  "m.enhanced-compositions.cr": [
+    "<b>„Military case“</b>, 3D-Modell von diaspora, lizenziert unter Creative Commons Attribution 4.0 (CC BY 4.0), von INDFORGE Studio verändert: Die Änderungen sind unten aufgeführt.",
+    "<b>Kistenmarkierungen, Symbole und Etiketten:</b> Bohemia Interactive (Arma Reforger), nur in Arma Reforger verwendet.",
+    "<b>Tragbarer Feldschreibtisch:</b> „Sample Mod - New Prop“ von Bohemia Interactive (erforderliche Abhängigkeit).",
+    "<b>Schriftart der Beschriftung:</b> Inter, von The Inter Project Authors, SIL Open Font License 1.1. Verbreitet werden nur die in die Texturen gezeichneten Buchstaben, nicht die Schriftdatei.",
+    "<b>INDFORGE-Logo:</b> Eigentum von INDFORGE Studio."
+  ],
+  "m.enhanced-compositions.chg_h": "Änderungen am Originalmodell (CC BY 4.0)",
+  "m.enhanced-compositions.chg_p": "Die Lizenz CC BY 4.0 verlangt, dass Änderungen angegeben werden. Hier sind sie, so wie sie mit dem Modell im Mod festgehalten sind (INDFORGE Studio, 2026-12-01, Ausrichtung am 2026-12-03).",
+  "m.enhanced-compositions.chg": [
+    "<b>FBX-Konvertierung:</b> Das glTF wurde für die Workbench von Arma Reforger in FBX konvertiert; seine 132 Teile wurden zu einem einzigen Mesh zusammengeführt, die Anzeigedrehung wurde entfernt, das Objekt wurde gleichmäßig skaliert (1,00 × 0,75 × 0,38 m, Proportionen unverändert) und sein Pivot wurde unten mittig gesetzt.",
+    "<b>Markierungen entfernt</b> aus der Textur: das Totenkopf-Emblem, das vordere Etikett (und seine Kopie auf der Rückseite) und alle kyrillischen Aufschriften des Atlas (technischer Textblock, Aufschriften auf einem Gurt und auf einer Seite, Mikroaufschriften), retuschiert durch Klonen der umgebenden Lackierung.",
+    "<b>Neue Markierungen:</b> das INDFORGE-Logo und generische Schablonenaufschriften („CASE, EQUIPMENT“, „THIS SIDE UP“, „HANDLE WITH CARE“, „NSN 0000-00-000-0000“, „GROSS WT“, „66 LBS“, „10.0 CU FT“, „LOT 07-26“). Fiktive Aufschriften: keine echte Marke, kein echter Hersteller, keine echte Einheit.",
+    "<b>Nur erste Version:</b> Lackierung in 3 Varianten umgefärbt, Olivgrün (US), Mattschwarz (FIA) und Sand (USSR), unter Beibehaltung der ursprünglichen Abnutzung und Details. In der verbreiteten Version wird diese Lackierung durch die aus Änderung 8 ersetzt.",
+    "<b>Texturen:</b> Emissive-Map entfernt; Maps in das Enfusion-Format umgeordnet (_BCR, _NMO) und von 4096 auf 2048 Pixel verkleinert. Die verbreitete Version hat 32 _BCR-Maps und eine gemeinsame _NMO-Map.",
+    "<b>Kollision:</b> eine Kollisionsbox (UBX_&lt;name&gt;, Verwendung PropFireView) zu jedem FBX hinzugefügt.",
+    "<b>Detailstufe:</b> ein vereinfachtes LOD (&lt;name&gt;_LOD1) zu jedem FBX hinzugefügt: 6.552 Dreiecke statt 9.930 bei der nackten Kiste; die Markierungsebenen sind in den LODs enthalten.",
+    "<b>Farben der Vanilla-Kisten</b> (verbreitete Version): Lackierung in den Farben der Kisten von Arma Reforger neu gemacht, US, USSR, FIA und eine violette CIVILIAN-Variante für den zivilen Stapel, gemessen an den Materialien des Spiels. Die vorderen Aufschriften (Logo und „CASE, EQUIPMENT“) wurden entfernt, um Platz für die Verwendungsmarkierung zu schaffen; das INDFORGE-Logo bleibt dezent auf dem Deckel, auf einer Seite und auf der Rückseite.",
+    "<b>8 Modelle:</b> die nackte Kiste und die obere Kiste der Stapel (Maßstab 1) sowie 6 Einzelkisten, eine pro Verwendung, von den 3 Fraktionen gemeinsam genutzt (jede Fraktion ändert nur die Materialien). Jede Einzelkiste ist gleichmäßig skaliert, Proportionen unverändert: EQUIPMENT und MEDICAL EQUIPMENT 0,917, WEAPONS 0,990, AMMUNITION 0,807, LAUNCHERS 1,126, EXPLOSIVES 0,591; Kollision und LOD folgen demselben Maßstab.",
+    "<b>Markierungsebenen</b> vor den Einzelkisten und eine Abzeichenebene auf der oberen Kiste der Stapel. Die US-Einzelkisten zeigen auf diesen Ebenen das US-Decal des Spiels; bei den USSR- und FIA-Einzelkisten sind die Ebenen ausgeblendet und die vorderen Etiketten in die Textur gemalt.",
+    "<b>Verwendungsetiketten</b> in der Sprache jeder Fraktion: Englisch (US), Russisch (USSR), Tschechisch (FIA und der zivile Stapel). Die Stapeletiketten sind per Schablone in die Textur gemalt (Schrift Inter), schmale Buchstaben auf 2 Zeilen, unter einer gemalten hellen Platte; der Vanilla-Tippfehler „AMMUNTION“ ist zu „AMMUNITION“ korrigiert.",
+    "<b>Öffnungsabnutzung</b> auf die Deckeletiketten der Einzelkisten aller 3 Fraktionen gemalt: Lack sauber entlang der Deckelfuge geschnitten, rundherum abgeplatzt, zerkratzt und abgerieben (bis zu 15 mm).",
+    "<b>Ausrichtung</b> (2026-12-03): Jedes Modell wurde um 180° um seine vertikale Achse gedreht, um seinen Pivot, sodass seine Vorderseite in dieselbe Richtung zeigt wie die der Vanilla-Kisten."
+  ],
+  "m.enhanced-compositions.chg_bi_h": "Inhalte aus Arma Reforger - Bohemia Interactive",
+  "m.enhanced-compositions.chg_bi": [
+    "Die folgenden Materialien, Symbole und Etiketten stammen aus Arma Reforger, © Bohemia Interactive, und werden nur in Arma Reforger verwendet.",
+    "<b>Per Verweis verwendet</b> (nicht in den Mod kopiert): die Markierungsmaterialien des Spiels EquipmentBoxWooden_decal_US.emat (Vorderseite der US-Einzelkisten) und ArsenalBox_01_Decal*.emat (Stapelabzeichen). Nur die Anordnung der Wörter und Piktogramme ändert sich (vergrößert, lange Etiketten auf 2 Zeilen, Aufkleber versetzt und leicht geneigt).",
+    "<b>FIA-Einzelkisten:</b> die Schablone der Atlanten EquipmentBoxWooden_decal_FIA_A / _FIA_BCR, hell umgefärbt (232, 228, 212), mit abgenutzter Lackoptik, langes Etikett auf 2 Zeilen, Aufkleber (EXPLOSIVE-Raute, MEDICAL-Kreis mit rotem Kreuz) versetzt und geneigt.",
+    "<b>Deckeletikett der US- und USSR-Einzelkisten:</b> die Schablone des Atlas EquipmentBoxWooden_decal_A / _BCR, in ihrem Vanilla-Gelb auf den US-Kisten und auf den USSR-Kisten in Altweiß (224, 220, 204) umgefärbt, damit sie die Öffnungsabnutzung tragen kann (Änderung 12).",
+    "<b>Inhaltssymbole</b> auf der Vorderseite der Einzelkisten WEAPONS, EQUIPMENT und AMMUNITION (US, USSR, FIA): die Patronen- und Westenschablonen aus ArsenalBox_01_Decal_A.edds und das Symbol „weapon_primary“ aus icons_radialWeapons, per Schablone in unsere Texturen gemalt, in die Markierungsfarbe jeder Fraktion umgefärbt, mit abgenutzter Lackoptik.",
+    "<b>Vorderes Etikett der USSR-Einzelkisten:</b> Unser Atlas INDFORGE_MilitaryCase_01_decal_USSR_BCR ist von Bohemias EquipmentBoxWooden_decal_BCR.edds abgeleitet, umgefärbt (USSR-Beschriftung in Altweiß 224, 220, 204), sonst nichts verändert; er ist in die Texturen dieser 6 Kisten gemalt, anstelle von EquipmentBoxWooden_decal_USSR.emat."
+  ],
+  "m.enhanced-compositions.chg_tribute": "<b>Hommage:</b> Das Identifikationsetikett auf der US-Einzelkiste AMMUNITION ist eine Hommage an diaspora, mit einem QR-Code zur Sketchfab-Seite von diaspora (sein DataMatrix-Code lautet „MFR DIASPORA“). Seine NSN- und CAGE-Codes und seine anderen Nummern sind fiktiv.",
   "m.auc-factions.tag": "Ukrainische, russische und Sturmbataillon-Fraktionen für die Arma Ukraine Community.",
   "m.auc-factions.intro": [
     "AUC - Factions ist eine spezifische Konfiguration der WCS-Fraktionen NATO und RU und ein wenig mehr, für die PvPvE-Server der [AUC] Arma Ukraine Community. Er baut auf diesen Mods auf, für Stabilität und immersives Gameplay."

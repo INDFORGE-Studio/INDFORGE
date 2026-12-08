@@ -408,6 +408,16 @@ BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "
 LATER_MODS = {("forest", "b2e7e63"): (("69A8A34027DA65C5", "69BAEE0D439966FE"), "conflict-pve", "2.2.0")}
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
+# Images shown under a mod's incoming list: slug -> (folder in assets/img, names, wide ones).
+# Each name has <name>-s.webp (600 px wide) and <name>.webp (1200 px); captions are m.<slug>.gal.<i>.
+GALLERY = {"enhanced-compositions": ("ec-cases", ["us-stack", "us-medical", "ussr-explosives", "fia-ammunition",
+                                                  "lid-wear", "civilian-stack", "us-sizes"], {"us-sizes"})}
+# Links after the items of m.<slug>.cr (third-party assets): slug -> {item index: [(url, label)]}.
+CREDIT_LINKS = {"enhanced-compositions": {
+    0: [("https://skfb.ly/6BNt8", "Military case"), ("https://sketchfab.com/diaspora", "diaspora"),
+        ("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")],
+    2: [(WORKSHOP + "5614E48153A5B50D", "Sample Mod - New Prop")],
+    3: [("https://rsms.me/inter/", "Inter"), ("https://spdx.org/licenses/OFL-1.1.html", "OFL 1.1")]}}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
 CFG_TIP_BUILDS = {("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
@@ -928,7 +938,39 @@ def credits_body(m):
 <h3>%s</h3>
 <ul class="feat">%s</ul>""" % (t(k + "adapted_h"), t(k + "adapted_p", "p"), tl(k + "adapted"), ext(RHS_EULA, "EULA"), H(SOUND_CREDIT), H(SKY_CREDIT),
                                t(k + "builtin_h"), tl(k + "builtin"))
+    if (k + "cr") in SRC["en"]:
+        # Third-party assets of the mod, with their links, and the change list their licence asks for.
+        links = CREDIT_LINKS.get(m["slug"], {})
+        lis = "".join("<li>%s%s</li>" % (t("%scr.%d" % (k, i), "span"), "".join(" · " + ext(h, H(x)) for h, x in links.get(i, ())))
+                      for i in range(len(SRC["en"][k + "cr"])))
+        body += """
+<h3>%s%s</h3>
+<ul class="feat">%s</ul>
+<details class="deps-table cr-chg">
+  <summary>%s</summary>
+  %s<ol class="steps">%s</ol>
+  <h4>%s</h4>
+  <ul class="feat">%s</ul>
+  %s
+</details>""" % (t(k + "cr_h"), " " + badge_inc() if (k + "inc") in SRC["en"] else "", lis, t(k + "chg_h"), t(k + "chg_p", "p"),
+                 tl(k + "chg"), t(k + "chg_bi_h"), tl(k + "chg_bi"), t(k + "chg_tribute", "p"))
     return body
+
+
+def gallery(slug):
+    """Images of what is coming, under the incoming list (alt text and captions translated)."""
+    if slug not in GALLERY:
+        return ""
+    folder, names, wide = GALLERY[slug]
+    k = "m.%s." % slug
+    figs = "".join(
+        '<figure class="gal-item%s"><a href="%sassets/img/%s/%s.webp" target="_blank" rel="noopener"><img src="%sassets/img/%s/%s-s.webp" '
+        'srcset="%sassets/img/%s/%s-s.webp 600w, %sassets/img/%s/%s.webp 1200w" sizes="%s" width="600" height="%d" %s loading="lazy" decoding="async"></a>%s</figure>' % (
+            " gal-wide" if n in wide else "", BASE, folder, n, BASE, folder, n, BASE, folder, n, BASE, folder, n,
+            "(min-width: 900px) 900px, 100vw" if n in wide else "(min-width: 900px) 300px, (min-width: 560px) 50vw, 100vw",
+            91 if n in wide else 440, ta("alt", "%sgal.%d" % (k, i)), t("%sgal.%d" % (k, i), "figcaption"))
+        for i, n in enumerate(names))
+    return '<h3>%s</h3><div class="gal">%s</div>' % (t(k + "gal_h"), figs)
 
 
 def facts(m):
@@ -1016,7 +1058,7 @@ def mod_page(slug):
             note = t(k + "new_note", "p", "dim") if has("new_note") else ""
             parts.append(sec("new", "sec.new", '<ul class="feat">%s</ul>%s%s' % (tl(k + "new"), note, link), "02B"))
     elif has("inc"):
-        parts.append(sec("incoming", "sec.incoming", '<ul class="feat feat-inc">%s</ul>' % tl(k + "inc"), "02B", "sec-inc",
+        parts.append(sec("incoming", "sec.incoming", '<ul class="feat feat-inc">%s</ul>%s' % (tl(k + "inc"), gallery(slug)), "02B", "sec-inc",
                          t("sec.incoming.d", "p", "dim", {"v": m["version"]})))
     if has("setup"):
         parts.append(sec("setup", "sec.setup", '<ol class="steps">%s</ol>' % tl(k + "setup"), "03"))
@@ -1054,7 +1096,7 @@ def mod_page(slug):
         + ([("changelog", "sec.changelog")] if m["changelog"] else [])
         + [("build-" + b[0], None) for b in older]
         + ([("versions", "sec.versions")] if m["versions"] else [])
-        + ([("credits", "sec.credits")] if has("adapted") else []))
+        + ([("credits", "sec.credits")] if has("adapted") or has("cr") else []))
     side = """<aside class="mside">
   <div class="panel">
     <h2 class="panel-h">%s</h2>
