@@ -1138,7 +1138,7 @@ HOME_FX = """<div class="hfx" aria-hidden="true">
 # Public test server: its name as the in-game server browser shows it. Never an address or a port.
 # LIVE_ID is its public listing on gamemonitoring.net (free, keyless, CORS open): site.js reads
 # only online/offline, players and the reading time from it.
-TEST_SERVER = "[EU] ARMA UKRAINE | PvE 1pp                   INDFORGE Forest Conflict (Belleau Wood)"
+TEST_SERVER = "[EU] ARMA UKRAINE | PvE 1pp                   Gramps303's Everon Conflict"
 LIVE_ID = 17976932
 
 
