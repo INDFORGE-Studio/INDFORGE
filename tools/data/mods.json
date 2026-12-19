@@ -841,9 +841,9 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 308,
+    "downloads": 372,
     "rating": 100,
-    "votes": 5
+    "votes": 6
    }
   },
   {
@@ -1449,7 +1449,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 479,
+    "downloads": 511,
     "rating": 100,
     "votes": 2
    }
@@ -1567,7 +1567,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 4880,
+    "downloads": 4961,
     "rating": 91,
     "votes": 23
    }
@@ -1790,9 +1790,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4473,
+    "downloads": 4570,
     "rating": 93,
-    "votes": 54
+    "votes": 56
    }
   },
   {
@@ -2253,9 +2253,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2148,
+    "downloads": 2170,
     "rating": 100,
-    "votes": 14
+    "votes": 15
    }
   },
   {
@@ -2355,7 +2355,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 954,
+    "downloads": 964,
     "rating": 95,
     "votes": 21
    }
@@ -2533,7 +2533,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 1974,
+    "downloads": 1976,
     "rating": 100,
     "votes": 2
    }
@@ -2623,7 +2623,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 1850,
+    "downloads": 1852,
     "rating": 100,
     "votes": 1
    }
@@ -2987,7 +2987,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2724,
+    "downloads": 2726,
     "rating": 75,
     "votes": 4
    }
@@ -3065,7 +3065,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 5081,
+    "downloads": 5118,
     "rating": 96,
     "votes": 24
    }
@@ -3173,9 +3173,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 6542,
-    "rating": 95,
-    "votes": 44
+    "downloads": 6590,
+    "rating": 96,
+    "votes": 45
    }
   },
   {
@@ -3290,7 +3290,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 49232,
+    "downloads": 49793,
     "rating": 91,
     "votes": 69
    }
@@ -3513,7 +3513,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 59703,
+    "downloads": 60323,
     "rating": 91,
     "votes": 47
    }
@@ -3590,8 +3590,8 @@
    "image": 62970,
    "scenarioIds": [],
    "stats": {
-    "subs": 5,
-    "downloads": 1004351,
+    "subs": 6,
+    "downloads": 1018990,
     "rating": 91,
     "votes": 23
    }
@@ -3690,7 +3690,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23792,
+    "downloads": 23870,
     "rating": 90,
     "votes": 62
    }
@@ -3770,7 +3770,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 4705,
+    "downloads": 4710,
     "rating": 93,
     "votes": 29
    }
@@ -3847,11 +3847,11 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12578,
+    "downloads": 12596,
     "rating": 100,
     "votes": 18
    }
   }
  ],
- "stats_date": "2026-12-08"
+ "stats_date": "2026-12-19"
 }
