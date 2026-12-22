@@ -428,6 +428,10 @@
     "<b>Guarniciones</b> en los edificios de Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versión 2.3.2, en tu idioma:</b> todos los textos INDFORGE de la misión siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
+    "<b>El cuartel general aliado responde por radio:</b> la voz de su comandante, un pitido y el panel de radio para cada llamada aceptada o rechazada, y un aviso antes de que caiga fuego aliado cerca de ti. Hace falta un AN/PRC-152 para oír la voz; la respuesta escrita llega siempre.",
+    "<b>Mensajes de radio más legibles:</b> panel oscuro, texto más grande, 12 segundos en pantalla, tanto para el cuartel general como para las alertas de dron, caza, mortero, Geran y misil de crucero.",
+    "<b>Paracaidistas enemigos y vallas:</b> su líder corta las vallas metálicas, las alambradas y la valla soviética de red de Kolguyev con los cortaalambres de ACE, en 7 a 10 segundos, en lugar de quedarse parado ante ellas.",
     "<b>Helicóptero de ataque enemigo:</b> un Mi-8 armado patrulla cerca del grupo más grande de jugadores. Nuestro propio sistema sustituye a las oleadas de MBS: un solo helicóptero a la vez, y al menos 23 minutos de respiro una vez derribado.",
     "<b>Incursiones en helicóptero del cuartel general enemigo:</b> cuando un dron o varios informes te sitúan a pie, un equipo puede llegar en un Mi-8, un Mi-8MTT negro o un MH-6M, en paracaídas o con aterrizaje de asalto. El helicóptero vuela bajo, fuera de tu vista y lejos de tus radares y de tu C-RAM.",
     "<b>Incursiones de Geran más precisas:</b> atacan el arsenal o el depósito de suministros que construiste en una base capturada o, si no hay, su tienda, y los repetidores de radio que controlas. La torreta C-RAM Mantis de la base principal los toma como objetivos.",
@@ -436,10 +440,6 @@
     "<b>Radar e inhibidor construidos, saboteados en lugar de destruidos:</b> echan humo y dejan de funcionar hasta que los reparas con una llave (8 s).",
     "<b>Construcción:</b> no se pierden más golpes de pala, y las composiciones pequeñas necesitan dos golpes, uno con la Pala de oro. Un punto de suministros que has despejado sigue despejado, también tras un reinicio del servidor.",
     "<b>Versión 2.3.1:</b> WCS_ATV, el quad de WCS, en el garaje US; ACE Wirecutters Dev sustituye a Wirecutters 2.",
-    "<b>Versión 2.3.2, en tu idioma:</b> todos los textos INDFORGE de la misión siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
-    "<b>El cuartel general aliado responde por radio:</b> la voz de su comandante, un pitido y el panel de radio para cada llamada aceptada o rechazada, y un aviso antes de que caiga fuego aliado cerca de ti. Hace falta un AN/PRC-152 para oír la voz; la respuesta escrita llega siempre.",
-    "<b>Mensajes de radio más legibles:</b> panel oscuro, texto más grande, 12 segundos en pantalla, tanto para el cuartel general como para las alertas de dron, caza, mortero, Geran y misil de crucero.",
-    "<b>Paracaidistas enemigos y vallas:</b> su líder corta las vallas metálicas, las alambradas y la valla soviética de red de Kolguyev con los cortaalambres de ACE, en 7 a 10 segundos, en lugar de quedarse parado ante ellas.",
     "<b>Textos de las alertas de radio (administradores de servidor):</b> un texto que empieza por # sigue el idioma de cada jugador. Tus propias palabras siguen funcionando, iguales para todos.",
     "<b>Administradores de servidor:</b> la lista de mods ha cambiado, toma el bloque completo de abajo. Se requiere Enhanced Compositions 1.2.0."
   ],

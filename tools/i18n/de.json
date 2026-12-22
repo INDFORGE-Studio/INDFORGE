@@ -428,6 +428,10 @@
     "<b>Garnisonen</b> in Gebäuden von Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.3.2, in deiner Sprache:</b> Alle INDFORGE-Texte der Mission folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
+    "<b>Das verbündete HQ antwortet per Funk:</b> die Stimme seines Kommandanten, ein Funkton und das Funkfeld bei jeder angenommenen oder abgelehnten Anforderung, dazu eine Warnung, bevor eigenes Feuer in deiner Nähe einschlägt. Um die Stimme zu hören, brauchst du ein AN/PRC-152; die schriftliche Antwort kommt immer.",
+    "<b>Besser lesbare Funksprüche:</b> dunkles Feld, größere Schrift, 12 Sekunden auf dem Bildschirm, für das HQ und für die Warnungen vor Drohnen, Jets, Mörsern, Geran und Marschflugkörpern.",
+    "<b>Feindliche Fallschirmjäger und Zäune:</b> Ihr Anführer schneidet Maschendrahtzäune, Stacheldraht und den sowjetischen Netzzaun von Kolguyev mit dem Drahtschneider von ACE durch, in 7 bis 10 Sekunden, statt davor stehen zu bleiben.",
     "<b>Feindlicher Kampfhubschrauber:</b> Eine bewaffnete Mi-8 patrouilliert nahe der größten Spielergruppe. Unser eigenes System ersetzt die MBS-Wellen: immer nur ein Hubschrauber und nach seinem Abschuss mindestens 23 Minuten Ruhe.",
     "<b>Luftlandeangriffe des feindlichen HQ:</b> Sobald eine Drohne oder mehrere Meldungen dich zu Fuß verorten, kann ein Team per Mi-8, schwarzer Mi-8MTT oder MH-6M kommen, mit dem Fallschirm oder per Sturmlandung. Der Hubschrauber fliegt tief, außerhalb deiner Sicht und weit weg von deinen Radaren und deinem C-RAM.",
     "<b>Präzisere Geran-Angriffe:</b> Sie treffen das Arsenal oder Vorratsdepot, das du in einer eingenommenen Basis gebaut hast, sonst deren Zelt, sowie die Funkrelais, die du hältst. Der Mantis-C-RAM-Turm der Hauptbasis nimmt sie ins Visier.",
@@ -436,10 +440,6 @@
     "<b>Gebautes Radar und gebauter Störsender werden sabotiert statt zerstört:</b> Sie rauchen und funktionieren nicht mehr, bis du sie mit einem Schraubenschlüssel reparierst (8 s).",
     "<b>Bauen:</b> keine verlorenen Spatenhiebe mehr, und kleine Kompositionen brauchen zwei Hiebe, mit der Goldenen Schaufel nur einen. Ein Vorratspunkt, den du gesäubert hast, bleibt gesäubert, auch nach einem Serverneustart.",
     "<b>Version 2.3.1:</b> WCS_ATV, das Quad von WCS, in der US-Garage; ACE Wirecutters Dev ersetzt Wirecutters 2.",
-    "<b>Version 2.3.2, in deiner Sprache:</b> Alle INDFORGE-Texte der Mission folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
-    "<b>Das verbündete HQ antwortet per Funk:</b> die Stimme seines Kommandanten, ein Funkton und das Funkfeld bei jeder angenommenen oder abgelehnten Anforderung, dazu eine Warnung, bevor eigenes Feuer in deiner Nähe einschlägt. Um die Stimme zu hören, brauchst du ein AN/PRC-152; die schriftliche Antwort kommt immer.",
-    "<b>Besser lesbare Funksprüche:</b> dunkles Feld, größere Schrift, 12 Sekunden auf dem Bildschirm, für das HQ und für die Warnungen vor Drohnen, Jets, Mörsern, Geran und Marschflugkörpern.",
-    "<b>Feindliche Fallschirmjäger und Zäune:</b> Ihr Anführer schneidet Maschendrahtzäune, Stacheldraht und den sowjetischen Netzzaun von Kolguyev mit dem Drahtschneider von ACE durch, in 7 bis 10 Sekunden, statt davor stehen zu bleiben.",
     "<b>Texte der Funkwarnungen (Server-Admins):</b> Ein Text, der mit # beginnt, folgt der Sprache jedes Spielers. Eigene Worte funktionieren weiterhin, dann für alle gleich.",
     "<b>Server-Admins:</b> Die Mod-Liste hat sich geändert, nimm den vollständigen Block unten. Enhanced Compositions 1.2.0 ist erforderlich."
   ],

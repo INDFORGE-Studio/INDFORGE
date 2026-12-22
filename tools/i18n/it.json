@@ -428,6 +428,10 @@
     "<b>Guarnigioni</b> negli edifici di Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versione 2.3.2, nella tua lingua:</b> tutti i testi INDFORGE della missione seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato.",
+    "<b>Il QG alleato risponde via radio:</b> la voce del suo comandante, un segnale acustico e il pannello radio per ogni chiamata accettata o rifiutata, e un avviso prima che il fuoco amico cada vicino a te. Serve un AN/PRC-152 per sentire la voce; la risposta scritta arriva sempre.",
+    "<b>Messaggi radio più leggibili:</b> pannello scuro, testo più grande, 12 secondi a schermo, per il QG e per gli avvisi di droni, jet, mortai, Geran e missili da crociera.",
+    "<b>Paracadutisti nemici e recinzioni:</b> il loro capo taglia le reti metalliche, il filo spinato e la recinzione sovietica a rete di Kolguyev con le tronchesi di ACE, in 7-10 secondi, invece di restarne bloccato.",
     "<b>Elicottero d'attacco nemico:</b> un Mi-8 armato pattuglia vicino al gruppo di giocatori più numeroso. Il nostro sistema sostituisce le ondate di MBS: un solo elicottero alla volta, e almeno 23 minuti di tregua una volta abbattuto.",
     "<b>Raid in elicottero del QG nemico:</b> quando un drone o più rapporti ti localizzano a piedi, può arrivare una squadra in Mi-8, Mi-8MTT nero o MH-6M, con paracadute o con atterraggio d'assalto. L'elicottero vola basso, fuori dalla tua vista e lontano dai tuoi radar e dal tuo C-RAM.",
     "<b>Raid di Geran più precisi:</b> colpiscono l'arsenale o il deposito di rifornimenti che hai costruito in una base conquistata, altrimenti la sua tenda, e i relè radio che tieni. La torretta C-RAM Mantis della base principale li prende come bersagli.",
@@ -436,10 +440,6 @@
     "<b>Radar e disturbatore costruiti: sabotati invece che distrutti:</b> fumano e smettono di funzionare finché non li ripari con una chiave (8 s).",
     "<b>Costruzione:</b> niente più colpi di pala persi, e le composizioni piccole richiedono due colpi, uno solo con la Pala d'oro. Un punto di rifornimento che hai ripulito resta libero, anche dopo un riavvio del server.",
     "<b>Versione 2.3.1:</b> WCS_ATV, il quad di WCS, nel garage US; ACE Wirecutters Dev sostituisce Wirecutters 2.",
-    "<b>Versione 2.3.2, nella tua lingua:</b> tutti i testi INDFORGE della missione seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato.",
-    "<b>Il QG alleato risponde via radio:</b> la voce del suo comandante, un segnale acustico e il pannello radio per ogni chiamata accettata o rifiutata, e un avviso prima che il fuoco amico cada vicino a te. Serve un AN/PRC-152 per sentire la voce; la risposta scritta arriva sempre.",
-    "<b>Messaggi radio più leggibili:</b> pannello scuro, testo più grande, 12 secondi a schermo, per il QG e per gli avvisi di droni, jet, mortai, Geran e missili da crociera.",
-    "<b>Paracadutisti nemici e recinzioni:</b> il loro capo taglia le reti metalliche, il filo spinato e la recinzione sovietica a rete di Kolguyev con le tronchesi di ACE, in 7-10 secondi, invece di restarne bloccato.",
     "<b>Testi degli avvisi radio (amministratori di server):</b> un testo che inizia con # segue la lingua di ogni giocatore. Le tue parole funzionano ancora, uguali per tutti.",
     "<b>Amministratori di server:</b> la lista delle mod è cambiata, prendi il blocco completo qui sotto. Enhanced Compositions 1.2.0 è obbligatoria."
   ],

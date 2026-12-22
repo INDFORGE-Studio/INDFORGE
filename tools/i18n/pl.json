@@ -428,6 +428,10 @@
     "<b>Garnizony</b> w budynkach Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Wersja 2.3.2, w twoim języku:</b> wszystkie teksty INDFORGE w misji są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
+    "<b>Sojusznicze dowództwo odpowiada przez radio:</b> głos dowódcy, sygnał radiowy i panel radiowy przy każdym przyjętym lub odrzuconym wezwaniu oraz ostrzeżenie, zanim własny ogień spadnie blisko ciebie. Aby słyszeć głos, potrzebujesz AN/PRC-152; pisemna odpowiedź przychodzi zawsze.",
+    "<b>Czytelniejsze komunikaty radiowe:</b> ciemny panel, większy tekst, 12 sekund na ekranie, dla dowództwa oraz alarmów o dronach, odrzutowcach, moździerzach, Geranach i pociskach manewrujących.",
+    "<b>Wrodzy spadochroniarze i ogrodzenia:</b> ich dowódca przecina ogrodzenia z siatki, drut kolczasty i radzieckie ogrodzenie siatkowe z Kolguyeva nożycami do drutu z ACE, w 7 do 10 sekund, zamiast się na nich zatrzymywać.",
     "<b>Wrogi śmigłowiec szturmowy:</b> uzbrojony Mi-8 patroluje w pobliżu największej grupy graczy. Nasz własny system zastępuje fale MBS: jeden śmigłowiec naraz i co najmniej 23 minuty wytchnienia po jego zestrzeleniu.",
     "<b>Rajdy śmigłowcowe dowództwa wroga:</b> gdy dron lub kilka meldunków wykryje cię pieszo, może przylecieć zespół w Mi-8, czarnym Mi-8MTT lub MH-6M, na spadochronach albo z lądowaniem szturmowym. Śmigłowiec leci nisko, poza zasięgiem twojego wzroku i z dala od twoich radarów i C-RAM.",
     "<b>Celniejsze rajdy Geranów:</b> uderzają w arsenał lub skład zaopatrzenia zbudowany przez ciebie w zajętej bazie, a jeśli ich nie ma, w jej namiot, oraz w przekaźniki radiowe, które trzymasz. Wieżyczka C-RAM Mantis w głównej bazie bierze je na cel.",
@@ -436,10 +440,6 @@
     "<b>Zbudowany radar i zakłócacz są sabotowane zamiast niszczone:</b> dymią i przestają działać, dopóki nie naprawisz ich kluczem (8 s).",
     "<b>Budowanie:</b> koniec ze straconymi uderzeniami łopaty, a małe kompozycje wymagają dwóch uderzeń, ze Złotą łopatą jednego. Oczyszczony przez ciebie punkt zaopatrzenia pozostaje oczyszczony, także po restarcie serwera.",
     "<b>Wersja 2.3.1:</b> WCS_ATV, quad z WCS, w garażu US; ACE Wirecutters Dev zastępuje Wirecutters 2.",
-    "<b>Wersja 2.3.2, w twoim języku:</b> wszystkie teksty INDFORGE w misji są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
-    "<b>Sojusznicze dowództwo odpowiada przez radio:</b> głos dowódcy, sygnał radiowy i panel radiowy przy każdym przyjętym lub odrzuconym wezwaniu oraz ostrzeżenie, zanim własny ogień spadnie blisko ciebie. Aby słyszeć głos, potrzebujesz AN/PRC-152; pisemna odpowiedź przychodzi zawsze.",
-    "<b>Czytelniejsze komunikaty radiowe:</b> ciemny panel, większy tekst, 12 sekund na ekranie, dla dowództwa oraz alarmów o dronach, odrzutowcach, moździerzach, Geranach i pociskach manewrujących.",
-    "<b>Wrodzy spadochroniarze i ogrodzenia:</b> ich dowódca przecina ogrodzenia z siatki, drut kolczasty i radzieckie ogrodzenie siatkowe z Kolguyeva nożycami do drutu z ACE, w 7 do 10 sekund, zamiast się na nich zatrzymywać.",
     "<b>Teksty alarmów radiowych (administratorzy serwerów):</b> tekst zaczynający się od # wyświetla się w języku każdego gracza. Własne słowa nadal działają, takie same dla wszystkich.",
     "<b>Administratorzy serwerów:</b> lista modów się zmieniła, weź cały blok poniżej. Wymagane jest Enhanced Compositions 1.2.0."
   ],

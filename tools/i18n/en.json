@@ -428,6 +428,10 @@
     "<b>Garrisons</b> in Enhanced Compositions buildings."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.3.2, in your language:</b> every INDFORGE text of the mission follows the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.",
+    "<b>The allied HQ answers by radio:</b> its commander's voice, a radio beep and the radio panel for every accepted or refused call, and a warning before friendly rounds land near you. An AN/PRC-152 is needed to hear the voice; the written answer always comes.",
+    "<b>Radio messages easier to read:</b> dark panel, larger text, 12 seconds on screen, for the HQ and for the drone, jet, mortar, Geran and cruise missile alerts.",
+    "<b>Enemy paratroopers and fences:</b> their leader cuts chain-link fences, barbed wire and the Soviet net fence of Kolguyev with the ACE wire cutters, in 7 to 10 seconds, instead of being stopped by them.",
     "<b>Enemy attack helicopter:</b> an armed Mi-8 patrols near the biggest group of players. Our own system replaces the MBS waves: one helicopter at a time, and at least 23 minutes of respite once it is shot down.",
     "<b>Enemy HQ helicopter raids:</b> once a drone or several reports place you on foot, a team may come by Mi-8, black Mi-8MTT or MH-6M, by parachute or by assault landing. The helicopter flies low, out of your sight and away from your radars and C-RAM.",
     "<b>Sharper Geran raids:</b> they strike the arsenal or supply depot you built in a captured base, else its tent, and the radio relays you hold. The Mantis C-RAM turret of the main base takes them as targets.",
@@ -436,10 +440,6 @@
     "<b>Built radar and jammer sabotaged instead of destroyed:</b> they smoke and stop working until you repair them with a wrench (8 s).",
     "<b>Building:</b> no more lost shovel hits, and small compositions take two hits, one with the Golden Shovel. A supply point you cleared stays clear, after a server restart too.",
     "<b>Version 2.3.1:</b> WCS_ATV, the WCS quad bike, in the US garage; ACE Wirecutters Dev replaces Wirecutters 2.",
-    "<b>Version 2.3.2, in your language:</b> every INDFORGE text of the mission follows the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.",
-    "<b>The allied HQ answers by radio:</b> its commander's voice, a radio beep and the radio panel for every accepted or refused call, and a warning before friendly rounds land near you. An AN/PRC-152 is needed to hear the voice; the written answer always comes.",
-    "<b>Radio messages easier to read:</b> dark panel, larger text, 12 seconds on screen, for the HQ and for the drone, jet, mortar, Geran and cruise missile alerts.",
-    "<b>Enemy paratroopers and fences:</b> their leader cuts chain-link fences, barbed wire and the Soviet net fence of Kolguyev with the ACE wire cutters, in 7 to 10 seconds, instead of being stopped by them.",
     "<b>Texts of the radio alerts (server admins):</b> a text starting with # follows the language of each player. Your own words still work, the same for everybody.",
     "<b>Server admins:</b> the mod list changed, take the full block below. Enhanced Compositions 1.2.0 is required."
   ],
