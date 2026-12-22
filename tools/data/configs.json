@@ -404,9 +404,34 @@
     "help": "Seconds after the call before the enemy HQ gets the caller's position"
    },
    {
+    "key": "ApprovedVoice",
+    "value": "[\"Sounds/INDF_RadioAlerts/US_RequestConfirmed.wav|1.79\"]",
+    "help": "The call is accepted (request confirmed)"
+   },
+   {
+    "key": "RefusedVoice",
+    "value": "[\"Sounds/INDF_RadioAlerts/US_FireSupportDenied.wav|3.48\"]",
+    "help": "The call is refused: call not available, weather, target nobody sees, friendlies too close (fire support denied)"
+   },
+   {
+    "key": "NoCapacityVoice",
+    "value": "[\"Sounds/INDF_RadioAlerts/US_NoSpareCapacity.wav|4.16\"]",
+    "help": "The HQ cannot now: a call already on its way, wait between two calls, not enough supplies (no spare capacity)"
+   },
+   {
+    "key": "CalledOffVoice",
+    "value": "[\"Sounds/INDF_RadioAlerts/US_RequestCancelled.wav|4.12\"]",
+    "help": "An accepted call that could not be carried out, supplies given back (request cancelled)"
+   },
+   {
+    "key": "IncomingVoice",
+    "value": "[\"Sounds/INDF_RadioAlerts/US_AttackConfirmed.wav|5.71\"]",
+    "help": "Friendly players near the target, before the first impact (attack on target location confirmed)"
+   },
+   {
     "key": "Calls",
     "value": "{\"AirStrike\": {\"Title\": \"#INDF_PvE-AlliedHQ_Call_AirStrike\", \"Enabled\": true, \"Prefab\":…",
-    "help": null
+    "help": "Per call of the radial menu. Title: name in the messages (starting with #, a key of the translation table of the mod: each player reads it in the language of his game; or your own words, the same for everybody). Enabled: false refuses the call. Prefab: an RHS call-in (Aircraft true) or a Game Master effect module. Aircraft: true, grounded by the weather and its run comes from the HQ; false, a shell that comes from the HQ's side. ImpactSeconds: from the spawn of the prefab to its impact (for the warning). SupplyCost: paid by the HQ base of the caller's faction. CooldownSeconds: between two of these calls of the same squad and of the same player. DelaySecondsMin|Max: before the first round. Dispersion: each round lands within this many metres of the point. Rounds, RoundIntervalSeconds: the salvo. DangerCloseDistance: no call with a living friendly soldier this close to the target, 0 for none (and no warning). Radar, MobileHQ: false, this call is never relayed by a radar truck or the mobile HQ"
    }
   ]
  },
@@ -3780,8 +3805,8 @@
    },
    {
     "key": "DurationSeconds",
-    "value": "8.0",
-    "help": "Seconds an alert stays on screen (2 to 30)"
+    "value": "12.0",
+    "help": "Seconds the text of a radio call stays on screen, alerts and answers of the allied HQ (2 to 30; 6 while another radio message waits)"
    },
    {
     "key": "PlayerGapSeconds",

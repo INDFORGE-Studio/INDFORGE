@@ -20,6 +20,8 @@ TOOLS = os.path.join(ROOT, "tools")
 BASE = "/INDFORGE/"
 SITE = "https://indforge-studio.github.io/INDFORGE/"
 WORKSHOP = "https://reforger.armaplatform.com/workshop/"
+# Support page. site.js opens its window over the site; nothing is requested from Buy Me a Coffee before the click.
+COFFEE = "https://buymeacoffee.com/indforge.studio"
 BASE_GAME = "58D0FB3206B6F859"
 
 ALL_LANGS = [
@@ -510,6 +512,7 @@ def icon(name):
         "rating": '<path d="M7 11v9H4v-9zM7 11l4-7c1.6 0 2.4 1 2 2.6L12.4 10H19c1.2 0 2 1 1.8 2.2l-1.3 6.2c-.2 1-1 1.6-2 1.6H7"/>',
         "subs": '<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/>',
         "dl": '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+        "mug": '<path d="M5 10h11v8.5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM16 12h2a2.2 2.2 0 0 1 0 5.6h-2"/><path class="steam" d="M8 7c-1.1-1.3 1.1-2.2 0-3.8M12.5 7c-1.1-1.3 1.1-2.2 0-3.8"/>',
     }
     return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">%s</svg>' % paths[name]
 
@@ -615,7 +618,7 @@ def header(active):
 
 
 def footer():
-    links = "".join('<a href="%s">%s</a>' % (url(p), t(k)) for p, k, _ in NAV)
+    links = "".join('<a href="%s">%s</a>' % (url(p), t(k)) for p, k, _ in NAV + [("legal/", "legal.title", "legal")])
     return """<footer class="foot">
   <div class="wrap foot-in">
     <div class="foot-brand">
@@ -1171,8 +1174,9 @@ def srv_strip():
     return """<div class="srv" data-live="%s">
     <span class="srv-l"><span class="srv-ping" aria-hidden="true"><i></i><i></i></span>%s</span>
     <span class="srv-mid"><span class="srv-name">%s</span>%s</span>
-    <button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>
-  </div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"))
+    <span class="srv-r"><button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>%s</span>
+  </div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
+                 ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"))
 
 
 def home():
@@ -1224,7 +1228,7 @@ def home():
   <section class="panel hl" aria-labelledby="h-latest">
     <h2 class="panel-h" id="h-latest">%s</h2>%s
     <ol class="lt hl-list">%s</ol>
-    <a class="more" href="%sroadmap/">%s%s</a>
+    <p class="more-row"><a class="more" href="%sroadmap/">%s%s</a><a class="more-l" href="%slegal/">%s</a></p>
   </section>
 </div>
 <section class="stats home-stats" aria-label="Stats">%s</section>
@@ -1236,7 +1240,7 @@ def home():
         t("home.featured_t", "h2"), t("home.featured_p", "p"),
         t("intel.ref"), "IFG/HQ-" + redact(4) + "-26", t("ui.classified"), redact(12),
         BASE, t("home.featured_cta"), icon("arrow"),
-        t("home.latest"), t("home.latest_d", "p", "dim"), latest, BASE, t("home.latest_more"), icon("arrow"),
+        t("home.latest"), t("home.latest_d", "p", "dim"), latest, BASE, t("home.latest_more"), icon("arrow"), BASE, t("legal.title"),
         stat_html)
     page("", "home.title", body, "home", cls="p-home")
 
@@ -1575,6 +1579,22 @@ def about():
     page("about/", "about.title", body, "about")
 
 
+LEGAL_DATE = "2026-12-22"  # last change of the legal texts: update it by hand with them
+
+
+def legal():
+    ul = lambda k: '<ul class="feat">%s</ul>' % tl(k)
+    p = lambda k: t(k, "p")
+    parts = [("publisher", "pub", p("legal.pub")), ("hosting", "host", p("legal.host")), ("donations", "don", ul("legal.don")),
+             ("licence", "lic", p("legal.lic") + ul("legal.lics") + t("legal.cred", "p", "legal-c")), ("not-covered", "not", ul("legal.not")),
+             ("fiction", "fic", p("legal.fic")), ("data", "data", p("legal.data") + ul("legal.datas") + p("legal.right")),
+             ("liability", "resp", p("legal.resp")), ("contact", "con", p("legal.con") + t("legal.upd", "p", "mono dim", {"date": LEGAL_DATE}))]
+    body = phead("ROE-01", "legal.kicker", "legal.h1", "legal.lead").replace('class="phead wrap"', 'class="phead wrap phead-c"') + \
+        '<div class="wrap docgrid nogrid">\n<div class="docmain legal">\n%s\n</div></div>' % "\n".join(
+            sec(i, "legal.%s_h" % k, b, "%02d" % (n + 1)) for n, (i, k, b) in enumerate(parts))
+    page("legal/", "legal.title", body, "legal", desc=re.sub("<[^>]+>", "", E["legal.lead"]))
+
+
 def e404():
     body = """<section class="wrap e404">
   <div class="noise" aria-hidden="true"></div>
@@ -1606,7 +1626,7 @@ def e404():
 
 
 def search_index():
-    items = [{"k": "page", "t": key, "tk": 1, "u": url(p)} for p, key, _ in NAV]
+    items = [{"k": "page", "t": key, "tk": 1, "u": url(p)} for p, key, _ in NAV + [("legal/", "legal.title", "legal")]]
     for s in ORDER:
         m = MODS[s]
         it = {"k": "mod", "t": name(m), "s": "m.%s.tag" % s, "x": "%s %s %s" % (m["guid"] or "", s, " ".join(m["tags"])), "u": url("workshop/%s/" % s),
@@ -1701,6 +1721,7 @@ if __name__ == "__main__":
     write_i18n()
     home()
     about()
+    legal()
     mods_index()
     tips()
     for s in ORDER:
