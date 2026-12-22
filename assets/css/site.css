@@ -1663,6 +1663,14 @@ html.fx-off body::before { animation: none; }
   .hfx-scene::before { background-image: url(../img/home-bg-s.webp); opacity: .32; }
 }
 @media (max-width: 1199px) { .hfx-trk, .hfx-tgt, .hfx-rec, .hfx-ch { display: none; } } /* the title reaches the HUD */
+/* legal notice: page, and its link in the last home panel (the home page has no footer) */
+.more-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; margin: auto 0 0; }
+.more-l { font: 400 12px var(--f-mono); color: var(--mute); }
+.legal > .sec > p:not(.dim) { color: var(--txt2); }
+.legal .feat + p, .legal p + .feat { margin-top: 14px; }
+.legal-c code { overflow-wrap: anywhere; }
+.legal a { overflow-wrap: anywhere; }
+@media (max-width: 900px) { .more-l { display: inline-flex; align-items: center; min-height: 32px; } }
 /* coffee (home, server strip): a plain link to the support page; site.js opens its window over the site instead */
 .srv-r { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
 .cafe { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; white-space: nowrap; text-decoration: none;

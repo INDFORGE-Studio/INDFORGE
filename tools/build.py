@@ -618,7 +618,7 @@ def header(active):
 
 
 def footer():
-    links = "".join('<a href="%s">%s</a>' % (url(p), t(k)) for p, k, _ in NAV)
+    links = "".join('<a href="%s">%s</a>' % (url(p), t(k)) for p, k, _ in NAV + [("legal/", "legal.title", "legal")])
     return """<footer class="foot">
   <div class="wrap foot-in">
     <div class="foot-brand">
@@ -1228,7 +1228,7 @@ def home():
   <section class="panel hl" aria-labelledby="h-latest">
     <h2 class="panel-h" id="h-latest">%s</h2>%s
     <ol class="lt hl-list">%s</ol>
-    <a class="more" href="%sroadmap/">%s%s</a>
+    <p class="more-row"><a class="more" href="%sroadmap/">%s%s</a><a class="more-l" href="%slegal/">%s</a></p>
   </section>
 </div>
 <section class="stats home-stats" aria-label="Stats">%s</section>
@@ -1240,7 +1240,7 @@ def home():
         t("home.featured_t", "h2"), t("home.featured_p", "p"),
         t("intel.ref"), "IFG/HQ-" + redact(4) + "-26", t("ui.classified"), redact(12),
         BASE, t("home.featured_cta"), icon("arrow"),
-        t("home.latest"), t("home.latest_d", "p", "dim"), latest, BASE, t("home.latest_more"), icon("arrow"),
+        t("home.latest"), t("home.latest_d", "p", "dim"), latest, BASE, t("home.latest_more"), icon("arrow"), BASE, t("legal.title"),
         stat_html)
     page("", "home.title", body, "home", cls="p-home")
 
@@ -1579,6 +1579,22 @@ def about():
     page("about/", "about.title", body, "about")
 
 
+LEGAL_DATE = "2026-12-22"  # last change of the legal texts: update it by hand with them
+
+
+def legal():
+    ul = lambda k: '<ul class="feat">%s</ul>' % tl(k)
+    p = lambda k: t(k, "p")
+    parts = [("publisher", "pub", p("legal.pub")), ("hosting", "host", p("legal.host")), ("donations", "don", ul("legal.don")),
+             ("licence", "lic", p("legal.lic") + ul("legal.lics") + t("legal.cred", "p", "legal-c")), ("not-covered", "not", ul("legal.not")),
+             ("fiction", "fic", p("legal.fic")), ("data", "data", p("legal.data") + ul("legal.datas") + p("legal.right")),
+             ("liability", "resp", p("legal.resp")), ("contact", "con", p("legal.con") + t("legal.upd", "p", "mono dim", {"date": LEGAL_DATE}))]
+    body = phead("ROE-01", "legal.kicker", "legal.h1", "legal.lead").replace('class="phead wrap"', 'class="phead wrap phead-c"') + \
+        '<div class="wrap docgrid nogrid">\n<div class="docmain legal">\n%s\n</div></div>' % "\n".join(
+            sec(i, "legal.%s_h" % k, b, "%02d" % (n + 1)) for n, (i, k, b) in enumerate(parts))
+    page("legal/", "legal.title", body, "legal", desc=re.sub("<[^>]+>", "", E["legal.lead"]))
+
+
 def e404():
     body = """<section class="wrap e404">
   <div class="noise" aria-hidden="true"></div>
@@ -1610,7 +1626,7 @@ def e404():
 
 
 def search_index():
-    items = [{"k": "page", "t": key, "tk": 1, "u": url(p)} for p, key, _ in NAV]
+    items = [{"k": "page", "t": key, "tk": 1, "u": url(p)} for p, key, _ in NAV + [("legal/", "legal.title", "legal")]]
     for s in ORDER:
         m = MODS[s]
         it = {"k": "mod", "t": name(m), "s": "m.%s.tag" % s, "x": "%s %s %s" % (m["guid"] or "", s, " ".join(m["tags"])), "u": url("workshop/%s/" % s),
@@ -1705,6 +1721,7 @@ if __name__ == "__main__":
     write_i18n()
     home()
     about()
+    legal()
     mods_index()
     tips()
     for s in ORDER:
