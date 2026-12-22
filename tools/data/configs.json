@@ -3564,8 +3564,8 @@
    },
    {
     "key": "WireCutterPrefab",
-    "value": "\"{42232FFE6E7AC415}Prefabs/Items/Core/Wirecutters/Wirecutters.et\"",
-    "help": "Wire cutters put in the kit of the leader of each stick: he cuts a fence the Wirecutters 2 mod can cut when it stops his group or stands across his way (empty: no cutters, no cut)"
+    "value": "\"{8554ED3F088BADA6}Prefabs/Items/Equipment/Wirecutters/ACE_Boltcutters.et\"",
+    "help": "Wire cutters put in the kit of the leader of each stick: he cuts a fence they can cut (the list of ACE Wirecutters is in its cutters) when it stops his group or stands across his way (empty: no cutters, no cut)"
    },
    {
     "key": "CutReach",
@@ -3575,7 +3575,7 @@
    {
     "key": "CutSeconds",
     "value": "7.0",
-    "help": "Seconds a cut takes when Wirecutters 2 gives none for that fence; otherwise the leader takes the time the mod gives a player on it (5 to 12 s). The group waits on the spot meanwhile"
+    "help": "Seconds a cut takes when the wire cutters give none for that fence; otherwise the leader takes the time a player takes on it (10 s with ACE Wirecutters). The group waits on the spot meanwhile"
    },
    {
     "key": "MaxDetour",
