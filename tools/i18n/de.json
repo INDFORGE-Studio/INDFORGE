@@ -100,7 +100,7 @@
   "deps.col_author": "Autor",
   "deps.direct": "{n} direkt vom Projekt deklariert, insgesamt {m} mit ihren eigenen Voraussetzungen.",
   "deps.order": "In Ladereihenfolge, genau wie in der Mod-Liste des Servers von Build {b}.",
-  "deps.later": "In Ladereihenfolge: die Mod-Liste des Servers von Build {b}, plus {n} Mods, die seit {m} {v} benötigt werden, am Ende angefügt.",
+  "deps.later": "In load order: the list {m} {v} needs today. Since build {b}, added: {a}; removed: {r}.",
   "log.workshop_note": "Changelog-Text von der Workshop-Seite, in die gewählte Sprache übersetzt.",
   "log.build_h": "Build {b}: vollständiges Changelog",
   "log.build_note": "Vollständiges Changelog von Build {b}, dem Update nach Version {v}, Hinweise für Server-Admins inklusive. In die gewählte Sprache übersetzt.",
@@ -128,8 +128,8 @@
   "home.stat_cmds": "Admin-Befehle",
   "home.latest": "Letzte Funksprüche",
   "home.latest_d": "Die aktuelle Version jedes Mods.",
-  "home.featured_t": "Conflict PvE: Der Feind hat ein Hauptquartier",
-  "home.featured_p": "Jäger rücken nur nach Aufklärung aus, Mörser brauchen einen Beobachter, Drohnen sehen nach Haltung und Bewuchs, und das Wetter verändert, was der Feind tun kann. Lies das freigegebene Dossier, bevor du in den Einsatz gehst.",
+  "home.featured_t": "Conflict PvE 2.3: the enemy takes to the air",
+  "home.featured_p": "An armed Mi-8 hunts near the biggest group, the enemy headquarters sends its teams by parachute or assault landing, and Geran drones strike what you built in the bases you took. Read the declassified dossier before you deploy.",
   "home.featured_cta": "Feind-Dossier lesen",
   "about.title": "Über uns",
   "about.kicker": "Personalakte",
@@ -210,7 +210,7 @@
     "<code>INDFORGE enemy HQ:</code> Spuren, entsandte Gruppen, Pläne, Hinterhalte, Schläge, Lernen (<code>INDFORGE enemy HQ: learning</code>) und alle 5 Minuten eine Bilanz.",
     "<code>INDFORGE AI doctrine:</code> beim Start, bei Wetterwechseln und alle 5 Minuten.",
     "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> und <code>INDFORGE fuel truck:</code> Basiseroberung.",
-    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code>, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>, <code>INDFORGE allied HQ:</code>, <code>INDFORGE vehicle unstuck:</code>.",
+    "<code>INDFORGE hunter size:</code>, <code>INDFORGE drone sight:</code>, <code>INDFORGE patrol trucks:</code>, <code>INDFORGE session:</code>, <code>INDFORGE weather:</code>, <code>INDFORGE night gear:</code>, <code>INDFORGE drone team:</code>, <code>INDFORGE radio alerts:</code>, <code>INDFORGE allied HQ:</code>, <code>INDFORGE vehicle unstuck:</code>, <code>INDFORGE para drop:</code>, <code>[INDF_AttackHeli…]</code>.",
     "Aktualisierung der Einstellungen: Beim Start schreibt jedes System mit seinem Tag <code>updated to this version</code> und die Zahl der ergänzten Einstellungen, aktualisierten Standardwerte, behaltenen Werte, entfernten Einstellungen und aktualisierten Hilfetexte; <code>is up to date</code>, wenn sich nichts ändert, deine Werte aber behalten werden; <code>defaults written there</code> für eine neu angelegte Datei; <code>is not valid JSON</code> für eine unlesbare Datei, die unverändert bleibt.",
     "AI Framework (in Entwicklung, noch nicht veröffentlicht): Zeilen, die mit <code>[INDF_CombatHeliConfig]</code>, <code>[INDF_POIManager]</code>, <code>[INDF_MilitaryGarrisonManager]</code>, <code>[INDF_CounterAttackDirector]</code> und <code>[INDF_CombatHeliSpawner]</code> beginnen."
   ],
@@ -234,7 +234,7 @@
   "intel.stamp": "Streng geheim — für Spieler freigegeben",
   "intel.ref": "Ref.",
   "intel.summary": "Zusammenfassung",
-  "intel.summary_p": "Der Feind weiß nicht mehr durch Magie, wo du bist. Sein Hauptquartier handelt nach Meldungen: dem, was seine Drohnen und Patrouillen tatsächlich sehen. Es sagt voraus, wohin du gehst, wählt einen Plan, ruft seine Mörser und passt sich an Wetter und Nacht an. Bleib unentdeckt, und er bleibt blind.",
+  "intel.summary_p": "The enemy no longer knows where you are by magic. Its headquarters acts on reports: what its drones and patrols actually see. It predicts where you are going, chooses a plan, calls its mortars, sends its helicopters and adapts to weather and night. Stay unseen and it stays blind.",
   "intel.hq": "Kommandostruktur",
   "intel.hq_s": [
     "<b>Quellen.</b> Ein feindlicher Drohnenkontakt oder eine feindliche Gruppe, die einen Spieler oder ein Spielerfahrzeug erkennt. Nahe Meldungen verschmelzen zu einer <em>Spur</em>: letzte bekannte Position, Zeit, Quelle, zu Fuß oder im Fahrzeug.",
@@ -306,21 +306,24 @@
   "intel.air": "Luft- und Fernschläge",
   "intel.air_s": [
     "<b>Gleitbombe</b> auf Spieler zu Fuß, die eine Mavic im Blick behält — ihr rotes Licht blinkt schnell. Schieß die Drohne ab oder brich ihre Sicht.",
-    "<b>Marschflugkörper</b> auf eine Basis, die du dem Feind gerade abgenommen hast. Die Basissirene ertönt vor dem Einschlag.",
+    "<b>Cruise missile</b> on a base or a radio relay you just took from the enemy. The base siren sounds before impact.",
     "<b>Su-57-Aufklärungsüberflüge</b> können dich beim HQ melden.",
-    "<b>Geran-Angriffe</b> von Starttrucks, die kilometerweit entfernt auf Straßen stehen. Zerstöre den Truck oder töte den Fahrer, und der Angriff endet.",
+    "<b>Geran raids</b> from launch trucks parked kilometres away. In a base you took, they strike the arsenal or supply depot you built, else the tent; they also strike the radio relays you hold. Kill the truck or its driver and the raid stops.",
+    "<b>The Mantis C-RAM turret</b> of the main base takes Geran drones as targets.",
     "Nie auf die Hauptbasis einer Fraktion, nie in unmittelbarer Nähe feindlicher Soldaten, nie wenn das Wetter Flugzeuge am Boden hält."
   ],
   "intel.weather": "Wetter",
   "intel.weather_s": [
     "21 glaubwürdige Episoden bei Tag und bei Nacht in Folge: klar, stille Nacht, Nachtnebel, tiefer Stratus, Hitzedunst, heiter, windig, Aufklaren, wolkig, bedeckt, Morgendunst, Dunst, graue Front, Nieselregen, Schauer, Regen, trockenes Gewitter, Gewitter, Nachtgewitter, Gewitterausläufer, Nebelbänke — mit weichen Übergängen.",
-    "Drohnen bleiben ab 10 m/s Wind, bei Starkregen oder dichtem Nebel am Boden; Hubschrauberabsetzungen und Wellen ab 14 m/s; Fallschirmjäger ab 8 m/s.",
-    "Nebel und Regen verkürzen die Sicht der Mörserbeobachter. Wärmebildgeräte sehen durch leichten Nebel."
+    "Drones are grounded from 10 m/s of wind, heavy rain or thick fog; helicopters, attack and raids alike, from 14 m/s; parachute jumps from 8 m/s.",
+    "Nebel und Regen verkürzen die Sicht der Mörserbeobachter. Wärmebildgeräte sehen durch leichten Nebel.",
+    "Our skies are built from the game's files: the light of the day is ours, the nights are the game's own."
   ],
   "intel.night": "Nacht",
   "intel.night_s": [
     "Manche Soldaten bekommen Nachtsichtgeräte — häufiger Scharfschützen und Spezialkräfte, tagsüber seltener.",
-    "Was ein Soldat sieht, hängt davon ab, was er trägt: bloßes Auge, Nachtsicht oder Wärmebildzielfernrohr. Manche feindlichen Drohnen tragen eine Wärmebildkamera."
+    "Was ein Soldat sieht, hängt davon ab, was er trägt: bloßes Auge, Nachtsicht oder Wärmebildzielfernrohr. Manche feindlichen Drohnen tragen eine Wärmebildkamera.",
+    "Through lowered night vision (RHS or WCS), our lightning does not blind you: you only hear it."
   ],
   "intel.radio": "Funkwarnungen",
   "intel.radio_p": "Kurze Hinweise im Funkstil erreichen die betroffenen Spieler: Drohne über dir, Abfanggruppe unterwegs, Mörser, Geran, Rakete, Jet, Hinterhalt, eigene Jäger verfolgen den Jet, Radarkontakt mit dem Jet, der Feind peilt dein Radar oder deinen Störsender an, Sender geortet. Nie die genaue Position des Feindes.",
@@ -328,7 +331,9 @@
   "intel.base_s": [
     "In der Zone zu stehen erobert keine Generatorbasis mehr: Repariere den Generator mit einem Schraubenschlüssel und fülle ihn dann mit 18 L Treibstoff, während die Sirene ertönt. Funkkontakt zu deinem HQ ist erforderlich.",
     "Etwa 30 s nach der Einnahme geht der nächste feindliche Soldat zum Generator, um ihn zu sabotieren (8 s). Töte ihn zuerst.",
-    "Mauere den Generator mit HESCO ein, und ein Sprengtrupp legt Sprengladungen an die nächste Wand: 20 s Zündschnur, töte ihn oder entschärfe."
+    "Mauere den Generator mit HESCO ein, und ein Sprengtrupp legt Sprengladungen an die nächste Wand: 20 s Zündschnur, töte ihn oder entschärfe.",
+    "The radar and the drone jammer you built are not destroyed any more, but sabotaged: they smoke and stop. Repair them with a wrench (8 s), then switch them on again.",
+    "A supply point you cleared stays clear, after a server restart too."
   ],
   "intel.guide": "Überlebensleitfaden fürs Feld",
   "intel.guide_s": [
@@ -336,6 +341,7 @@
     "Brich die Sichtlinie mit Bewuchs, geh in Bauchlage, bleib unter einer Drohne regungslos.",
     "Wenn du entdeckt wurdest, wechsle die Richtung: Sie zielen dorthin, wo du sein müsstest, nicht dorthin, wo du warst.",
     "Beobachte das Mavic-Licht. Rot: Du wirst beobachtet. Schnelles rotes Blinken: Bewegung, sofort.",
+    "Attack helicopter overhead: get under cover, or bring it down for at least 23 minutes of respite.",
     "Eine Sirene an deiner Basis bedeutet, dass ein Schlag kommt: Verlass die Basis.",
     "Töte den Saboteur, bevor er den Generator erreicht."
   ],
@@ -393,16 +399,19 @@
   "m.conflict-pve.tag": "Kooperatives PvE-Conflict auf Everon: US-Spieler gegen einen Gegner, der denkt.",
   "m.conflict-pve.intro": [
     "INDFORGE - Conflict PvE macht aus dem Conflict-Modus eine kooperative PvE-Kampagne auf Everon. Die Spieler kämpfen als US; die USSR und die FIA werden von KI mit Gefechtsdoktrin, einem Hauptquartier, das auf Aufklärung reagiert, Mörsern, Drohnen und Hubschraubern gesteuert.",
-    "Gebaut auf Gramps303s ConflictPVERemixedVanilla2.0 und auf den Paketen WCS, RHS und ACE: über 100 Workshop-Mods, alle als Abhängigkeiten deklariert, nichts neu verpackt. Für fortgeschrittene bis erfahrene Spieler, die taktisches Teamspiel mögen. Einzelgänger vergießen vielleicht ein Tränchen."
+    "Built on Gramps303's ConflictPVERemixedVanilla2.0 and on the WCS, RHS and ACE suites: 100 Workshop mods, all declared dependencies, nothing repacked. For intermediate to advanced players who enjoy tactical team play. Lone wolves might shed a little tear."
   ],
   "m.conflict-pve.f": [
     "<b>Feindliches Hauptquartier.</b> Jägergruppen rücken nur nach Aufklärung aus: einer feindlichen Drohne oder einer Patrouille, die dich oder dein Fahrzeug entdeckt. Sie gehen dorthin, wo du inzwischen sein müsstest, durchsuchen das Gebiet, marschieren in Kolonne und entfalten sich bei Feindkontakt zur Linie.",
     "<b>Generator-Eroberung</b> (mit Enhanced Compositions). Repariere den Generator des FIA-HQ mit einem Schraubenschlüssel und fülle ihn mit Treibstoff (18 L, etwa 20 s), während die Basissirene ertönt. Funkkontakt zu deinem HQ ist erforderlich.",
     "<b>Treibstoffwirtschaft.</b> Ein laufender Generator gibt seiner Basis Vorräte für jeden verbrannten Liter: 15 aus Kanistern, 22,5 von einem freundlichen Treibstofflager oder einer Tankstelle, 30 vom aufgestellten M1091-Tankwagen. Eine Generatorbasis hält höchstens 1500 Vorräte. Stelle den Tankwagen stehend und leer auf: Solange er aufgestellt ist, bleibt seine Kabine verschlossen.",
     "<b>Sabotage und Durchbruch.</b> Etwa 30 s nach einer Eroberung versucht der nächste feindliche Soldat, den Generator auszuschalten. Mauere ihn mit HESCO ein, und ein Sprengtrupp sprengt die nächste Wand: Töte ihn oder entschärfe die Ladungen innerhalb von 20 s.",
+    "<b>Built radar and drone jammer</b> that the enemy sabotages: repair them with a wrench.",
     "<b>Harte HESCO.</b> Kugeln, Granaten und Fahrzeuge richten nichts aus. Nur Sprengstoff: 1, 2 oder 4 M112-Ladungen je nach Größe.",
-    "<b>Experten-KI</b>, Umgebungs- und Hubschrauberpatrouillen.",
+    "<b>Expert AI</b> and ambient patrols, with tracer magazines and modern weapons.",
     "<b>KI-Doktrin.</b> Feuerdisziplin, taktischer Rückzug, Gefechtsreichweiten nach Haltung, Bewegung, Wetter und Nacht.",
+    "<b>Enemy attack helicopter:</b> an armed Mi-8 with its crew patrols near the biggest group of players, one at a time.",
+    "<b>Enemy HQ helicopter raids</b> on intelligence only: parachute jump or assault landing, then the team hunts you.",
     "<b>Feindliche Mörser</b> mit vorgeschobenen Beobachtern, echter Ballistik und Gegenbatteriefeuer.",
     "<b>Overwatch</b>-Scharfschützenteams: ein Spetsnaz-Scharfschütze mit Beobachter oder allein.",
     "<b>Drohnenkrieg.</b> Feindliche Drohnen, vor denen du dich verstecken kannst (Haltung, Bewuchs), Störsender, Drohnen in gespeicherten Loadouts.",
@@ -419,38 +428,38 @@
     "<b>Garnisonen</b> in Gebäuden von Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
-    "<b>Tablet des alliierten HQ</b> für Truppführer: 155-mm-Artillerie, 81-mm-Mörser und Luftschläge auf ein Ziel bis 2 km vom Anrufer, oder weiter, wenn ein aufgestellter Radar-Lkw oder das mobile HQ (5 km) den Ruf weiterleitet.",
-    "<b>Neue Himmel</b>, angepasst aus Lighting and Weather Overhaul: Nebel, Donner, kalte klare und kalte bewölkte Tage. Unsere Wetterepisoden laufen darauf; die Wetter-Schaltflächen des Game Masters stehen jetzt in der eigenen Sofortwetter-Liste des Spiels.",
-    "<b>Generator-Vorräte je nach Treibstoff:</b> 15 pro Liter aus Kanistern, 22,5 von Tankstellen, 30 von einem aufgestellten Tankwagen; höchstens 1500 in einer Generatorbasis. Ein aufgestellter Tankwagen hält seine Kabine verschlossen.",
-    "<b>Baubares Luftraum-Suchradar</b>; aufgestellte Radar-Lkw und verkabelte FP-1-Drohnen-Lkw bleiben über Serverneustarts erhalten.",
-    "<b>Zivile Cessna 172</b> auf dem Flugplatz von Everon; der Hubschrauber im Hafen von St Pierre folgt der Seite der nächsten Basis, nie bewaffnet.",
-    "<b>Festgefahrene KI-Fahrzeuge</b> kommen wieder in Bewegung; die <b>Startausrüstung</b> lässt sich wieder in einem Loadout speichern.",
-    "<b>Leichter gepanzerte Feinde:</b> FIA-Schützen tragen ihre Weste ohne Platten; FIA-Führer, Spezialeinheiten und russische Reguläre behalten nur Front- und Rückenplatte.",
-    "<b>Das feindliche HQ</b> behält am Spielende, was es gelernt hat. <b>Server-Admins:</b> Die Einstellungsdateien aktualisieren sich beim Serverstart selbst."
+    "<b>Enemy attack helicopter:</b> an armed Mi-8 patrols near the biggest group of players. Our own system replaces the MBS waves: one helicopter at a time, and at least 23 minutes of respite once it is shot down.",
+    "<b>Enemy HQ helicopter raids:</b> once a drone or several reports place you on foot, a team may come by Mi-8, black Mi-8MTT or MH-6M, by parachute or by assault landing. The helicopter flies low, out of your sight and away from your radars and C-RAM.",
+    "<b>Sharper Geran raids:</b> they strike the arsenal or supply depot you built in a captured base, else its tent, and the radio relays you hold. The Mantis C-RAM turret of the main base takes them as targets.",
+    "<b>Our own skies</b>, built from the game's files alone: real game nights, and night vision works again. Through lowered night vision, our lightning leaves only its sound.",
+    "<b>Better equipped AI:</b> tracer magazines, modern RHS and WCS weapons, a minimum kit, smoke grenades for medics and leaders only. Enemy grenadiers carry the MM Vepr-12 shotgun, also in the US arsenal.",
+    "<b>Built radar and jammer sabotaged instead of destroyed:</b> they smoke and stop working until you repair them with a wrench (8 s).",
+    "<b>Building:</b> no more lost shovel hits, and small compositions take two hits, one with the Golden Shovel. A supply point you cleared stays clear, after a server restart too.",
+    "<b>Version 2.3.1:</b> WCS_ATV, the WCS quad bike, in the US garage; ACE Wirecutters Dev replaces Wirecutters 2.",
+    "<b>Server admins:</b> the mod list changed, take the full block below. Enhanced Compositions 1.2.0 is required."
   ],
   "m.conflict-pve.admin": [
-    "Unsere Systeme werden über Dateien <code>$profile:INDFORGE_*/config.json</code> eingestellt: KI-Doktrin, feindliches HQ, Mörser, Generator-Eroberung, Jägerstärke, Drohnensicht, Namensschilder, Patrouillentrucks, Spaten, Sitzungsbericht und mehr. Die Admin-Konsole listet jeden Schlüssel mit seinem Hilfetext.",
-    "Systeme von Drittanbietern behalten ihre eigenen Dateien: <code>$profile:CET/CETConfig.json</code> (Jäger), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (Hubschrauber), <code>$profile:EnhancedCompositions/Garrison.json</code> (Garnisonen, zum Einschalten).",
+    "Our systems are set from <code>$profile:INDFORGE_*/config.json</code> files: AI doctrine, enemy HQ, attack helicopter, helicopter raids, mortars, generator capture, hunter size, drone sight, name tags, patrol trucks, shovel, session report, and more. The admin console lists every key with its help text.",
+    "Systeme von Drittanbietern behalten ihre eigenen Dateien: <code>$profile:CET/CETConfig.json</code> (Jäger), <code>$profile:EnhancedCompositions/Garrison.json</code> (Garnisonen, zum Einschalten).",
     "Der Server führt die im Workshop veröffentlichte Version aus: Ein Update kommt erst an, wenn es neu veröffentlicht wurde."
   ],
-  "m.conflict-pve.credits": "Basierend auf Gramps303s ConflictPVERemixedVanilla2.0 und iRON79s Kreationen. Dank an Bohemia Interactive und an ACE, RHS, SHS, TFO, WCS, AkiraSeki, Chungus, darc_, dax5150, Gramps303, iRON79, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, zboq0 und jeden Ersteller, der in den Abhängigkeiten genannt ist.",
+  "m.conflict-pve.credits": "Basierend auf Gramps303s ConflictPVERemixedVanilla2.0 und iRON79s Kreationen. Dank an Bohemia Interactive und an ACE, RHS, SHS, TFO, WCS, AkiraSeki, Gramps303, iRON79, kuka-, MikeKn, PandaMods, Punkster, r34p3r, SalamiBoiDev, SammyS_, streetone, INDFORGE Studio, Thomoskis, tommills2209, Volmog_0, WhiskeyDreamzZz, WhoaItsLouie, WillowSaysWhat, Yumango, zboq0 und jeden Ersteller, der in den Abhängigkeiten genannt ist.",
   "m.conflict-pve.adapted_h": "Angepasste Mods",
   "m.conflict-pve.adapted_p": "Alle sind erforderliche Abhängigkeiten, nichts neu verpackt:",
   "m.conflict-pve.adapted": [
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): Szenario-Basis (ihre Mörser werden durch unsere ersetzt)",
     "<b>NBS C-RAM</b> (Punkster): Bekämpfung von Drohnen und Infanterie, leisere Sounds, mit Erlaubnis",
-    "<b>DarcChopper</b> &amp; <b>DarcCore</b> (darc_): KI-Patrouillenhubschrauber, mit Erlaubnis",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): Nachschub-Einstellungen, mit Erlaubnis",
-    "<b>MBS Auto Spawn AI helicopters</b> (tommills2209): Spawner angepasst",
     "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): Anpassungen für Conflict",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): INDFORGE-Jägertrupps",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): Drohnen in gespeicherten Loadouts",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): Modelle der Störsender-Rucksäcke",
     "<b>AI Use Drones</b>: US-Drohnenpiloten",
-    "<b>Chungus Shotguns</b>: neue Ausrüstung",
+    "<b>MM Vepr-12</b> (Yumango): shotguns of the enemy grenadiers and of the US arsenal",
+    "<b>kuka Parachute</b> (kuka-): canopies of the enemy paratroopers",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran-Starttrucks, FP-1-Drohnen-Lkw",
     "<b>WCS-Paket</b>: Anpassungen an Arsenal und Fahrzeugen",
-    "<b>Wirecutters 2</b> (dax5150), <b>SHS Backpacks</b> (Shadow_Haven_Studios) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
+    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): Generator-Eroberung, Garnisonen, Golden Shovel, schnellerer Bau"
   ],
   "m.conflict-pve.builtin_h": "Integriert (nicht mehr erforderlich)",
@@ -485,7 +494,7 @@
     "<b>Weniger Abhängigkeiten:</b> Thomoskis Modernised FIA und AWM - Summer Version werden nicht mehr benötigt.",
     "<b>Abhängigkeitsliste im Workshop wiederhergestellt.</b>"
   ],
-  "m.forest.new_note": "Diese Neuerungen kommen mit Conflict PvE 2.1.0. Auf Belleau Wood wurden sie noch nicht im Spiel geprüft, Wetter und feindliches HQ eingeschlossen.",
+  "m.forest.new_note": "These changes come with Conflict PvE 2.1.0. Those of Conflict PvE 2.2 and 2.3 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
   "m.forest.admin": [
     "Dieselben Server-Profildateien wie Conflict PvE: Die Einstellungen und Befehle der Admin-Konsole gelten auch hier.",
     "Setze <code>game.scenarioId</code> auf die oben genannte Szenario-ID und nutze den kompletten Mods-Block unten: Forest, Conflict PvE samt Abhängigkeiten, Belleau Wood und die beiden Eisenbahn-Mods."
@@ -519,7 +528,8 @@
     "Enhanced Compositions gibt Missionsbauern, Game Mastern und Spielern einfachere Conflict-Kompositionen, die sich leicht an Missionen oder Karten anpassen lassen, auf denen der Conflict-Mod schwer einzurichten ist, plus eine neue Art, Basen zu erobern, und KI-Garnisonen, die Gebäude schützen."
   ],
   "m.enhanced-compositions.f": [
-    "<b>Kompositionen:</b> kleine Antenne, Munitionslager (WIP), Feldlazarett (WIP), Fahrzeugwartung und Wohnbereich für US und USSR, wobei der Wohnbereich die vollständige Liste der KI-Gruppen in seinem Menü hat; kleines FIA-Hauptquartier, Zelt und Hütte, jeweils mit oder ohne Generator.",
+    "<b>Compositions:</b> small antenna, Small Ammunition Supply Point, field hospital (WIP), vehicle maintenance and living area for US and USSR, the living area with the full list of AI groups in its menu; small FIA headquarters, tent and hut, each with or without a generator.",
+    "<b>INDFORGE military cases:</b> 23 single cases and 10 stacks for US, USSR, FIA and civilians, with the functions of the vanilla boxes. They are in every EC composition and in the Game Master.",
     "<b>FIA-HQ-Generator.</b> Startet defekt und leer, kann nicht zerstört werden. Repariere ihn mit einem Schraubenschlüssel (8 s, jede Fraktion), fülle ihn mit einem Kanister: Er läuft, bis der Tank leer ist. Eine Kiste in jedem Generator-HQ enthält einen Schraubenschlüssel und einen Kanister.",
     "<b>Kommandanten-Aktionen</b> gebündelt am HQ-Tisch, neben dem Bau-Panel: Logistik, Gefechtsunterstützung und Bau.",
     "<b>Garnisonen.</b> Kaserne: 5 patrouillierende Soldaten plus die vollständige Einheitenliste. Waffenkammer, Fahrzeugwerkstätten und Treibstofflager: ein Zweierteam. Antenne: ein Zweier-Aufklärungsteam.",
@@ -532,16 +542,7 @@
     "Alle Garnisonseinstellungen liegen in <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "Die Datei wird beim ersten Start mit <code>\"Enabled\": false</code> angelegt: Setze es auf <code>true</code>, um Garnisonen einzuschalten. Der Mod überschreibt sie nie."
   ],
-  "m.enhanced-compositions.inc": [
-    "<b>INDFORGE-Militärkisten:</b> 23 Einzelkisten (Waffen, Munition, Werfer, Sprengstoffe, Ausrüstung, Sanitätsmaterial, Fahrzeug-Gadgets) und 10 Stapel, für US, USSR, FIA und Zivilisten. Jede behält die Funktionen der Vanilla-Kiste, auf der sie basiert. Alle sind im Game Master verfügbar.",
-    "<b>Unsere Kisten in jeder EC-Komposition</b> (Spawn-Camps, Arsenal-Unterstände, Kommando- und Sanitätszelte, FIA-Hütten), anstelle der Vanilla-Arsenalkisten, an derselben Stelle und im selben Winkel. Die Vanilla-Kisten selbst werden nicht verändert.",
-    "<b>Small Ammunition Supply Point</b> US/USSR (früher Small Ammo Storage, WIP) ist jetzt nutzbar: Im Game Master platziert oder in Conflict gebaut, kommt es mit seinem Munitionsschild, seinem Boden und seinem Unterstand, statt leer zu erscheinen. Es steht direkt nach dem Vanilla-Depot derselben Fraktion in der Liste.",
-    "<b>Bauumrisse:</b> Jede baubare EC-Komposition hat ihren eigenen Umriss, so bemessen wie die von Bohemia, statt des Standardkreises von 7,5 m.",
-    "<b>Gras</b> wächst nicht mehr durch unsere Kisten und Stapel.",
-    "<b>Bohemias tragbarer Feldschreibtisch</b> (neue Abhängigkeit: Sample Mod - New Prop) in den Zelten des FIA-Hauptquartiers und in den US- und FIA-Spawn-Camps, mit Funkgerät, Lampe und Aschenbecher darauf. Seine Schubladen öffnen sich mit Animation und Ton (nur optisch, im Mehrspielermodus nicht synchronisiert).",
-    "<b>Fehlerbehebung:</b> Das Löschen einer EC-Komposition lässt keine Objekte mehr am Boden zurück (Flaschen des Spawn-Camps, Fahnenmast und Fahne, Gegenstände des FIA-Hauptquartiers mit Generator). In Conflict kann an ihrer Stelle noch eine Vorratskiste erscheinen: Das ist die Vanilla-Rückerstattung, wie bei Vanilla-Kompositionen."
-  ],
-  "m.enhanced-compositions.gal_h": "Erster Blick auf die INDFORGE-Militärkisten",
+  "m.enhanced-compositions.gal_h": "The INDFORGE military cases in pictures",
   "m.enhanced-compositions.gal": [
     "US-Stapel aus zwei Kisten, Etikett „SUPPLY POINT“",
     "US-Kiste für Sanitätsausrüstung",
@@ -897,5 +898,27 @@
   "sparks.kw.news": "news neu neuigkeiten update roadmap changelog version kommt",
   "sparks.kw.team": "team wer uber indforge studio kontakt community",
   "cmd.enemyhq_learn": "Lernen des feindlichen HQ. Allein sagt der Befehl, ob es aktiv ist, wie viele Gewichte es kennt, und nennt die Entscheidungen, die am weitesten vom Normalwert abweichen; plan oder ambush zeigt nur die Angriffspläne oder die Hinterhalte, gefolgt von einer Situation (zum Beispiel F-D-C-1: zu Fuß, bei Tag, klares Wetter, ein Spieler), um nur diese zu sehen. reset löscht das Gelernte (alles oder nur plan oder ambush) und schreibt learning.json neu. on und off schalten das Lernen bis zum nächsten Start ein oder aus, ohne etwas zu löschen. test lehrt ein Ergebnis von Hand (Familie, Wahl, Situation und eine Punktzahl von 0 bis 1), für Tests.",
-  "cfg.enemyhq": "Die Schlüssel <code>Learning*</code> regeln, wie das HQ lernt. Sein Gedächtnis liegt in <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, neben dieser Datei: nie im Spielstand, keine Spieler-ID, alle 5 Minuten geschrieben, wenn es sich geändert hat, sowie am Spielende und nach einem reset. Es ist keine Einstellungsdatei. Admin-Befehl: <code>#enemyhq learning</code>."
+  "cfg.enemyhq": "Die Schlüssel <code>Learning*</code> regeln, wie das HQ lernt. Sein Gedächtnis liegt in <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, neben dieser Datei: nie im Spielstand, keine Spieler-ID, alle 5 Minuten geschrieben, wenn es sich geändert hat, sowie am Spielende und nach einem reset. Es ist keine Einstellungsdatei. Admin-Befehl: <code>#enemyhq learning</code>.",
+  "intel.heli_s": [
+    "<b>Attack helicopter.</b> An armed Mi-8 circles a base near the biggest group of players, never your main base. It appears 1.5 to 2 km away and flies at about 150 m. Its gunners hold their fire within 150 m of their own soldiers.",
+    "<b>One at a time.</b> Shoot it down and the next one waits at least 23 minutes.",
+    "<b>Helicopter raids.</b> The HQ sends them only on intelligence: a drone contact, or two reports from its patrols. Only against players on foot, never in the first 10 minutes, and 30 minutes apart.",
+    "<b>Approach.</b> Mi-8, black Mi-8MTT or MH-6M, low through the valleys, out of your sight, away from your radars and out of reach of your C-RAM.",
+    "<b>Parachute jump or assault landing.</b> A landing is more likely at night, in bad weather, near one of your radars, or against one or two players. A helicopter shot down or hit makes the next ones more careful.",
+    "<b>On the ground,</b> the team grows with the number of players nearby. It hunts you, patrols around your last known position, then walks back and leaves. It never lands in a base you hold."
+  ],
+  "m.enhanced-compositions.new": [
+    "<b>INDFORGE-Militärkisten:</b> 23 Einzelkisten (Waffen, Munition, Werfer, Sprengstoffe, Ausrüstung, Sanitätsmaterial, Fahrzeug-Gadgets) und 10 Stapel, für US, USSR, FIA und Zivilisten. Jede behält die Funktionen der Vanilla-Kiste, auf der sie basiert. Alle sind im Game Master verfügbar.",
+    "<b>Unsere Kisten in jeder EC-Komposition</b> (Spawn-Camps, Arsenal-Unterstände, Kommando- und Sanitätszelte, FIA-Hütten), anstelle der Vanilla-Arsenalkisten, an derselben Stelle und im selben Winkel. Die Vanilla-Kisten selbst werden nicht verändert.",
+    "<b>Small Ammunition Supply Point</b> US/USSR (früher Small Ammo Storage, WIP) ist jetzt nutzbar: Im Game Master platziert oder in Conflict gebaut, kommt es mit seinem Munitionsschild, seinem Boden und seinem Unterstand, statt leer zu erscheinen. Es steht direkt nach dem Vanilla-Depot derselben Fraktion in der Liste.",
+    "<b>Bauumrisse:</b> Jede baubare EC-Komposition hat ihren eigenen Umriss, so bemessen wie die von Bohemia, statt des Standardkreises von 7,5 m.",
+    "<b>Gras</b> wächst nicht mehr durch unsere Kisten und Stapel.",
+    "<b>Bohemias tragbarer Feldschreibtisch</b> (neue Abhängigkeit: Sample Mod - New Prop) in den Zelten des FIA-Hauptquartiers und in den US- und FIA-Spawn-Camps, mit Funkgerät, Lampe und Aschenbecher darauf. Seine Schubladen öffnen sich mit Animation und Ton (nur optisch, im Mehrspielermodus nicht synchronisiert).",
+    "<b>Fehlerbehebung:</b> Das Löschen einer EC-Komposition lässt keine Objekte mehr am Boden zurück (Flaschen des Spawn-Camps, Fahnenmast und Fahne, Gegenstände des FIA-Hauptquartiers mit Generator). In Conflict kann an ihrer Stelle noch eine Vorratskiste erscheinen: Das ist die Vanilla-Rückerstattung, wie bei Vanilla-Kompositionen."
+  ],
+  "log.later": "This list is the one of the build. The list to use today, for {m} {v}, is in the Dependencies section. Added since: {a}; removed: {r}.",
+  "cmd.paradrop": "Helicopter raids of the enemy HQ: status (raids under way, men out, landed or lost), on, off (no new raid), clear (ends the raids under way and removes their helicopters and men at once), or here: a raid on the admin's own position, for tests. Optional: a helicopter name (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), and para (parachute jump) or land (assault landing).",
+  "cfg.attackheli": "New in Conflict PvE 2.3.0: the enemy attack helicopter, which replaces the MBS waves. When it comes, where it patrols, its crew, its flight and its wreck. Read once at each server start.",
+  "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. They replace the drops of AI Airborne. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "intel.heli": "Enemy helicopters"
 }

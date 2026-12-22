@@ -101,6 +101,7 @@ COMMANDS = [
     ("#enemyhq roadblocks [reset]", "cmd.enemyhq_rb", "in"),
     ("#enemyhq strike glide | missile | flyby | chase | geran2 | geran4", "cmd.enemyhq_strike", "in"),
     ("#enemyhq learning [plan | ambush] [key] | reset [plan | ambush | all] | on | off\n#enemyhq learning test <plan | ambush> <arm> <key> <score>", "cmd.enemyhq_learn", "in"),
+    ("#paradrop status | on | off | clear | here [profile] [para | land]", "cmd.paradrop", "in"),
     ("#firesupport status | on | off | reload | here", "cmd.firesupport", "in"),
     ("#weather status | next [episode] | hold fog= height= rain= wind= dir= sky= | resume | cycle [stop] | ambiance [episode | stop] | off | on", "cmd.weather", "in"),
     ("#weather thundersync [on|off] | soundspeed [on|off] | rainthunder [on|off|test]", "cmd.weather_thunder", "in"),
@@ -116,7 +117,8 @@ CFG_INCOMING = set()
 # Site notes shown above a settings table (i18n key), by profile folder.
 CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_EnemyHQ": "cfg.enemyhq", "INDFORGE_RadarTruck": "cfg.radartruck",
              "INDFORGE_AlliedHQ": "cfg.alliedhq", "INDFORGE_AmbientVehicles": "cfg.ambientvehicles",
-             "INDFORGE_VehicleUnstuck": "cfg.vehicleunstuck"}
+             "INDFORGE_VehicleUnstuck": "cfg.vehicleunstuck", "INDFORGE_AttackHeli": "cfg.attackheli",
+             "INDFORGE_ParaDrop": "cfg.paradrop"}
 
 # News sections about features merged after the current Conflict PvE Workshop release (shown as Incoming).
 # Emptied when Conflict PvE 2.1.0 shipped them all (light, plans, ambush, air, weather, night, radio).
@@ -145,6 +147,7 @@ TIPS = [
         ("cp-rank", "p", "in", None), ("cp-cram", "p", "in", None),
         ("cp-mavic", "p", "in", "news/#light"), ("cp-wx", "p", "in", "news/#weather"),
         ("cp-ambush", "p", "in", "news/#ambush"), ("cp-air", "p", "in", "news/#air"),
+        ("cp-heli", "p", "in", "news/#heli"), ("cp-drop", "p", "in", "news/#heli"), ("cp-repair", "p", "in", "news/#base"),
         ("cp-radio", "p", "in", "news/#radio"), ("cp-vol", "p", "in", None), ("cp-night", "p", "in", "news/#night"),
         ("cp-cmd", "a", "in", "admins/#cmds"), ("cp-cfg", "a", "in", "admins/#cfg"), ("cp-logs", "a", "in", "admins/#logs"),
     ]),
@@ -154,7 +157,7 @@ TIPS = [
     ]),
     ("enhanced-compositions", [
         ("ec-gen", "p", "in", None), ("ec-cmd", "p", "in", None), ("ec-gar", "p", "in", None), ("ec-svc", "p", "in", None),
-        ("ec-gold", "p", "in", None), ("ec-gm", "m", "in", None), ("ec-adm", "a", "in", None),
+        ("ec-gold", "p", "in", None), ("ec-cases", "m", "in", "workshop/enhanced-compositions/#new"), ("ec-gm", "m", "in", None), ("ec-adm", "a", "in", None),
     ]),
     ("rcd-wcs", [("rw-rank", "p", "in", None), ("rw-tpn", "p", "in", None), ("rw-iff", "p", "in", None), ("rw-kit", "p", "in", None)]),
     ("rcd-rhs", [("rr-where", "p", "in", None)]),
@@ -402,13 +405,14 @@ CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # version it follows; the published version is set by hand once the Workshop page shows it.
 # Every build of a slug keeps its section and anchor on the mod page (newest first); only the latest
 # one must match the dependency list shown on the page.
-BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0")], "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
-# Mods required after a build went out, appended at the end of the page's dependency list (load order):
-# (slug, build) -> (mod ids, slug of the mod that needs them, its version).
-LATER_MODS = {("forest", "b2e7e63"): (("69A8A34027DA65C5", "69BAEE0D439966FE"), "conflict-pve", "2.2.0")}
+BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0"), ("bdb895f", "2.2.1", "2.3.0")],
+          "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
+# Latest builds whose server mod list is no longer the page's dependency list, because a later version changed it:
+# (slug, build) -> (slug of the mod that changed the list, its version). The mods added and removed are worked out.
+LATER_LIST = {("conflict-pve", "bdb895f"): ("conflict-pve", "2.3.1"), ("forest", "b2e7e63"): ("conflict-pve", "2.3.1")}
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
-# Images shown under a mod's incoming list: slug -> (folder in assets/img, names, wide ones).
+# Images shown under a mod's "What's new" list: slug -> (folder in assets/img, names, wide ones).
 # Each name has <name>-s.webp (600 px wide) and <name>.webp (1200 px); captions are m.<slug>.gal.<i>.
 GALLERY = {"enhanced-compositions": ("ec-cases", ["us-stack", "us-medical", "ussr-explosives", "fia-ammunition",
                                                   "lid-wear", "civilian-stack", "us-sizes"], {"us-sizes"})}
@@ -419,14 +423,12 @@ CREDIT_LINKS = {"enhanced-compositions": {
     2: [(WORKSHOP + "5614E48153A5B50D", "Sample Mod - New Prop")],
     3: [("https://rsms.me/inter/", "Inter"), ("https://spdx.org/licenses/OFL-1.1.html", "OFL 1.1")]}}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
-CFG_TIP_BUILDS = {("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
+CFG_TIP_BUILDS = {("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
 RHS_EULA_MODS = ("conflict-pve", "forest")
 RHS_EULA = "https://docs.rhsmods.org/rhs-status-quo-user-documentation/arma-reforger/rhs-status-quo/eula"
 # Required sound credit, shown word for word in every language.
 SOUND_CREDIT = "Additional sounds: Joseph SARDIN - LaSonotheque.org"
-# Required credit of the skies adapted from Lighting and Weather Overhaul (Conflict PvE 2.2.0), word for word.
-SKY_CREDIT = "Sky settings adapted from Lighting and Weather Overhaul (APL)"
 
 
 def name(m):
@@ -818,6 +820,33 @@ def dep_lists(m):
     return entries, js, plain
 
 
+def build_text(slug, bid):
+    with open(os.path.join(TOOLS, "data", "builds", "%s-%s.txt" % (slug, bid)), encoding="utf-8") as f:
+        return f.read()
+
+
+def build_mods(slug, bid):
+    """Server mod list of a build: (its text, [(id, name)] in load order)."""
+    tail = build_text(slug, bid).partition("=== SERVER MOD LIST")[2]
+    mods = tail[tail.index('"mods": ['):tail.index("\n]") + 2]
+    listed = re.findall(r'\{ ?"modId": "([0-9A-F]{16})", "name": "([^"]*)" ?\}', mods)
+    assert len(listed) == mods.count('"modId"'), "build %s: unreadable mod list line" % bid
+    return mods, listed
+
+
+def later_args(m, bid):
+    """Text arguments when the page's list differs from the build's (LATER_LIST), else None."""
+    listed, now = build_mods(m["slug"], bid)[1], [(e["id"], e["name"]) for e in dep_lists(m)[0]]
+    if (m["slug"], bid) not in LATER_LIST:
+        assert listed == now, "build %s: mod list differs from mods.json deps" % bid
+        return None
+    slug, ver = LATER_LIST[(m["slug"], bid)]
+    assert MODS[slug]["version"] == ver, "build %s: LATER_LIST is about %s %s, not the current version" % (bid, slug, ver)
+    was, is_ = {i for i, _ in listed}, {i for i, _ in now}
+    names = lambda pairs, other: H(", ".join(n for i, n in pairs if i not in other)) or "\u2014"
+    return {"b": bid, "m": H(name(MODS[slug])), "v": ver, "a": names(now, was), "r": names(listed, is_)}
+
+
 def deps_section(m):
     slug = m["slug"]
     if not m["workshop"] or not m["guid"]:
@@ -832,9 +861,8 @@ def deps_section(m):
         intro += t("deps.none", "p", "dim")
     if slug in BUILDS:
         bid = BUILDS[slug][-1][0]
-        later = LATER_MODS.get((slug, bid))
-        intro += (t("deps.later", "p", "dim", {"b": bid, "n": len(later[0]), "m": name(MODS[later[1]]), "v": later[2]}) if later
-                  else t("deps.order", "p", "dim", {"b": bid}))
+        later = later_args(m, bid)
+        intro += t("deps.later", "p", "dim", later) if later else t("deps.order", "p", "dim", {"b": bid})
     rows = "".join(
         "<tr><td>%d</td><td>%s</td><td><code>%s</code></td><td>%s</td></tr>" % (
             i + 1, ext(WORKSHOP + d["id"], H(d["name"])), d["id"], H(d.get("author") or "—"))
@@ -866,17 +894,9 @@ def deps_section(m):
 def build_sec(m, bid, after, pub, code, latest=True):
     """Complete changelog of one development build, under its permanent anchor #build-<id>."""
     slug = m["slug"]
-    with open(os.path.join(TOOLS, "data", "builds", "%s-%s.txt" % (slug, bid)), encoding="utf-8") as f:
-        txt = f.read()
-    log, _, tail = txt.partition("=== SERVER MOD LIST")
-    mods = tail[tail.index('"mods": ['):tail.index("\n]") + 2]
-    # The server mod list of the build must be exactly the dependency list shown on the page.
-    listed = re.findall(r'\{ ?"modId": "([0-9A-F]{16})", "name": "([^"]*)" ?\}', mods)
-    assert len(listed) == mods.count('"modId"'), "build %s: unreadable mod list line" % bid
-    later = LATER_MODS.get((slug, bid))
-    if latest:
-        entries = [e for e in dep_lists(m)[0] if not later or e["id"] not in later[0]]
-        assert listed == [(e["id"], e["name"]) for e in entries], "build %s: mod list differs from mods.json deps" % bid
+    log, _, tail = build_text(slug, bid).partition("=== SERVER MOD LIST")
+    mods, listed = build_mods(slug, bid)
+    later = later_args(m, bid) if latest else None
     assert ("Build: %s" % bid) in tail, "build %s: build line missing" % bid
     out, items = [], []
     def flush():
@@ -911,7 +931,7 @@ def build_sec(m, bid, after, pub, code, latest=True):
 </details>
 %s%s%s<p class="mono dim">Build: %s · <a href="#deps">%s</a></p>""" % (
         "".join(out), t("log.modlist", "span", "", {"n": len(listed)}), H(mods),
-        t("deps.later", "p", "dim", {"b": bid, "n": len(later[0]), "m": name(MODS[later[1]]), "v": later[2]}) if later else "", see,
+        t("log.later", "p", "dim", later) if later else "", see,
         cfg_tip() if (slug, bid) in CFG_TIP_BUILDS else "", H(bid), t("sec.deps"))
     note = (t("log.build_note", "p", "dim", {"b": bid, "v": after}) if pending
             else t("log.build_note_pub", "p", "dim", {"b": bid, "v": pub}))
@@ -934,9 +954,9 @@ def credits_body(m):
     if (k + "adapted") in SRC["en"]:
         body += """
 <h3>%s</h3>%s
-<ul class="feat">%s<li><b>RHS - Status Quo</b> (Red Hammer Studios) — %s</li><li class="credit-req" lang="en">%s</li><li class="credit-req" lang="en">%s</li></ul>
+<ul class="feat">%s<li><b>RHS - Status Quo</b> (Red Hammer Studios) — %s</li><li class="credit-req" lang="en">%s</li></ul>
 <h3>%s</h3>
-<ul class="feat">%s</ul>""" % (t(k + "adapted_h"), t(k + "adapted_p", "p"), tl(k + "adapted"), ext(RHS_EULA, "EULA"), H(SOUND_CREDIT), H(SKY_CREDIT),
+<ul class="feat">%s</ul>""" % (t(k + "adapted_h"), t(k + "adapted_p", "p"), tl(k + "adapted"), ext(RHS_EULA, "EULA"), H(SOUND_CREDIT),
                                t(k + "builtin_h"), tl(k + "builtin"))
     if (k + "cr") in SRC["en"]:
         # Third-party assets of the mod, with their links, and the change list their licence asks for.
@@ -958,7 +978,7 @@ def credits_body(m):
 
 
 def gallery(slug):
-    """Images of what is coming, under the incoming list (alt text and captions translated)."""
+    """Images under the "What's new" (or incoming) list, alt text and captions translated."""
     if slug not in GALLERY:
         return ""
     folder, names, wide = GALLERY[slug]
@@ -1060,6 +1080,8 @@ def mod_page(slug):
     elif has("inc"):
         parts.append(sec("incoming", "sec.incoming", '<ul class="feat feat-inc">%s</ul>%s' % (tl(k + "inc"), gallery(slug)), "02B", "sec-inc",
                          t("sec.incoming.d", "p", "dim", {"v": m["version"]})))
+    elif has("new"):
+        parts.append(sec("new", "sec.new", '<ul class="feat">%s</ul>%s' % (tl(k + "new"), gallery(slug)), "02B"))
     if has("setup"):
         parts.append(sec("setup", "sec.setup", '<ol class="steps">%s</ol>' % tl(k + "setup"), "03"))
     if has("admin"):
@@ -1089,7 +1111,7 @@ def mod_page(slug):
 
     toc = "".join('<a href="#%s">%s</a>' % (a, t(kk) if kk else t("log.build_toc") + " · " + H(a[6:])) for a, kk in [
         ("overview", "sec.overview"), ("features", "sec.features")]
-        + ([(new_id, "sec.incoming" if pending else "sec.new")] if build else [("incoming", "sec.incoming")] if has("inc") else [])
+        + ([(new_id, "sec.incoming" if pending else "sec.new")] if build else [("incoming", "sec.incoming")] if has("inc") else [("new", "sec.new")] if has("new") else [])
         + ([("setup", "sec.setup")] if has("setup") else []) + ([("admin", "sec.admin")] if has("admin") else [])
         + ([("commands", "sec.commands")] if slug in ("conflict-pve", "forest") else [])
         + [("deps", "sec.deps")] + ([("build-" + build[0], "log.build_toc")] if build else [])
@@ -1389,7 +1411,7 @@ def intel():
   </header>
   %s
   <div class="dossier-body">
-  %s %s %s %s %s %s %s %s %s %s %s %s %s
+  %s %s %s %s %s %s %s %s %s %s %s %s %s %s
   </div>
 </article>
 </div>""" % (
@@ -1412,11 +1434,12 @@ def intel():
         isec("plans", "intel.plans", t("intel.plans_p", "p") + '<ol class="steps">%s</ol>' % tl("intel.plan") + t("intel.plans_esc", "p", "note"), "06"),
         isec("ambush", "intel.ambush", '<ul class="feat">%s</ul>' % tl("intel.ambush_s"), "07"),
         isec("air", "intel.air", '<ul class="feat">%s</ul>' % tl("intel.air_s"), "08"),
-        isec("weather", "intel.weather", '<ul class="feat">%s</ul>' % tl("intel.weather_s"), "09"),
-        isec("night", "intel.night", '<ul class="feat">%s</ul>' % tl("intel.night_s"), "10"),
-        isec("radio", "intel.radio", t("intel.radio_p", "p"), "11"),
-        isec("base", "intel.base", '<ul class="feat">%s</ul>' % tl("intel.base_s"), "12")
-        + isec("guide", "intel.guide", '<ol class="steps guide">%s</ol>' % tl("intel.guide_s"), "13"))
+        isec("heli", "intel.heli", '<ul class="feat">%s</ul>' % tl("intel.heli_s"), "09"),
+        isec("weather", "intel.weather", '<ul class="feat">%s</ul>' % tl("intel.weather_s"), "10"),
+        isec("night", "intel.night", '<ul class="feat">%s</ul>' % tl("intel.night_s"), "11"),
+        isec("radio", "intel.radio", t("intel.radio_p", "p"), "12"),
+        isec("base", "intel.base", '<ul class="feat">%s</ul>' % tl("intel.base_s"), "13")
+        + isec("guide", "intel.guide", '<ol class="steps guide">%s</ol>' % tl("intel.guide_s"), "14"))
     page("news/", "intel.title", body, "intel", cls="p-intel")
 
 

@@ -81,7 +81,7 @@
     "Les chasseurs ne viennent que sur renseignement : un drone ou une patrouille ennemie qui vous repère, vous ou votre véhicule.",
     "Avec deux rapports, l'ennemi calcule votre direction et votre vitesse : il va là où vous devriez être maintenant.",
     "Une fois repérés, changez de direction.",
-    "Les groupes de chasseurs et les parachutistes grossissent avec le nombre de joueurs proches."
+    "Les groupes de chasseurs et les équipes venues par hélicoptère grossissent avec le nombre de joueurs proches."
   ],
 
   "tips.cp-mortar.h": "Survivre aux mortiers",
@@ -115,7 +115,8 @@
   "tips.cp-shovel.h": "Abattre un arbre à la pelle",
   "tips.cp-shovel.s": [
     "La pelle coupe aussi les arbres, pas seulement les buissons.",
-    "La souche disparaît avec l'arbre."
+    "La souche disparaît avec l'arbre.",
+    "Pour construire, les petites compositions (barbelés, sacs de sable, hérissons) demandent deux coups de pelle, un seul avec la pelle dorée."
   ],
 
   "tips.cp-rank.h": "Grades et arsenal",
@@ -127,7 +128,7 @@
 
   "tips.cp-cram.h": "Se fier au C-RAM",
   "tips.cp-cram.s": [
-    "Le C-RAM de la base principale engage toutes les menaces.",
+    "Le C-RAM de la base principale engage toutes les menaces, et prend aussi les Geran pour cibles.",
     "Il est accompagné d'une sirène d'attaque."
   ],
 
@@ -143,7 +144,7 @@
   "tips.cp-wx.h": "Jouer avec la météo",
   "tips.cp-wx.s": [
     "Les drones ennemis restent au sol dès 10 m/s de vent, sous une forte pluie ou dans un brouillard épais.",
-    "Les largages et vagues d'hélicoptères s'arrêtent dès 14 m/s, les parachutistes dès 8 m/s.",
+    "Les hélicoptères ennemis, d'attaque comme de raid, ne décollent plus dès 14 m/s de vent, et les sauts en parachute s'arrêtent dès 8 m/s.",
     "Le brouillard et la pluie raccourcissent la vue des observateurs de mortier. La thermique voit à travers un brouillard léger."
   ],
 
@@ -157,10 +158,37 @@
   "tips.cp-air.h": "Esquiver les frappes",
   "tips.cp-air.s": [
     "Une bombe planante vise des joueurs à pied qu'un Mavic garde en vue : son feu rouge clignote vite.",
-    "Une sirène sur une base que vous venez de prendre annonce un missile de croisière : sortez de la base.",
-    "Les Geran partent de camions lanceurs garés sur des routes à plusieurs kilomètres : détruisez le camion ou tuez son chauffeur, et le raid s'arrête.",
+    "Une sirène sur une base que vous venez de prendre annonce un missile de croisière : sortez de la base. Il peut aussi viser un relais radio.",
+    "Les Geran frappent l'arsenal ou le dépôt de supply que vous avez construit dans une base prise, sinon sa tente, et les relais radio que vous tenez : n'y restez pas groupés.",
+    "Ils partent de camions lanceurs garés à plusieurs kilomètres : détruisez le camion ou tuez son chauffeur, et le raid s'arrête.",
     "Jamais sur la base principale d'une faction, jamais quand la météo cloue les aéronefs au sol."
   ],
+
+  "tips.cp-heli.h": "Affronter l'hélicoptère d'attaque",
+  "tips.cp-heli.s": [
+    "Un Mi-8 armé patrouille autour d'une base proche du plus gros groupe de joueurs, à environ 150 m de haut.",
+    "Mettez-vous à couvert, ou dispersez-vous : il va vers le groupe le plus nombreux.",
+    "Abattez-le : il n'y en a jamais qu'un à la fois, et le suivant attend au moins 23 minutes.",
+    "Ses mitrailleurs ne tirent pas à moins de 150 m de leurs propres soldats."
+  ],
+  "tips.cp-heli.x": "Il ne patrouille jamais autour de votre base principale, et reste au sol par gros temps.",
+
+  "tips.cp-drop.h": "Repousser un raid héliporté",
+  "tips.cp-drop.s": [
+    "L'état-major n'envoie une équipe par hélicoptère que s'il vous a situés à pied : un contact de drone, ou deux rapports de patrouille.",
+    "L'hélicoptère arrive bas par les vallées. L'équipe saute en parachute ou descend au sol à quelques centaines de mètres de vous.",
+    "Changez de place dès que vous l'entendez : l'équipe fouille votre dernière position connue, puis repart si elle perd votre trace.",
+    "Un hélicoptère abattu ou touché rend les suivants plus prudents."
+  ],
+  "tips.cp-drop.x": "Une équipe ne se pose jamais dans une base que vous tenez, et il y a 30 minutes entre deux raids.",
+
+  "tips.cp-repair.h": "Réparer un radar ou un brouilleur saboté",
+  "tips.cp-repair.s": [
+    "Le radar et le brouilleur TPN-19 que vous avez construits ne sont plus détruits, mais sabotés : ils fument et ne marchent plus.",
+    "Approchez-vous avec une clé et utilisez <b>Repair radar</b> ou <b>Repair jammer</b> (8 s).",
+    "Réparés, ils restent éteints : rallumez-les avec leur interrupteur."
+  ],
+  "tips.cp-repair.x": "Vos propres explosifs les sabotent aussi.",
 
   "tips.cp-radio.h": "Écouter les alertes radio",
   "tips.cp-radio.s": [
@@ -178,21 +206,22 @@
     "Certains soldats ennemis portent des jumelles de vision nocturne, plus souvent les tireurs d'élite et les forces spéciales.",
     "Ce qu'un soldat voit dépend de ce qu'il porte : œil nu, vision nocturne ou lunette thermique. Certains drones ennemis ont une caméra thermique."
   ],
-  "tips.cp-night.x": "La nuit ne vous cache pas de tout le monde.",
+  "tips.cp-night.x": "À travers votre vision nocturne baissée, les éclairs ne vous éblouissent plus. Mais la nuit ne vous cache pas de tout le monde.",
 
   "tips.cp-cmd.h": "Piloter le serveur au chat",
   "tips.cp-cmd.s": [
     "Tapez les commandes dans la discussion en jeu avec le rôle d'administrateur du serveur ou de session, ou envoyez-les par RCON. La réponse revient dans la discussion.",
     "<code>#setrank &lt;nom du joueur&gt; &lt;grade&gt;</code> : donne un grade, gardé après un redémarrage.",
     "<code>#aidoctrine status</code> et <code>#enemyhq status</code> : l'état de la doctrine de l'IA et de l'état-major ennemi.",
-    "<code>#aidoctrine mod &lt;nom&gt; &lt;facteur&gt; [secondes]</code> : multiplie les portées d'engagement, sans redémarrer."
+    "<code>#aidoctrine mod &lt;nom&gt; &lt;facteur&gt; [secondes]</code> : multiplie les portées d'engagement, sans redémarrer.",
+    "<code>#paradrop here</code> : demande un raid héliporté sur votre position, pour essayer. <code>#paradrop clear</code> y met fin."
   ],
 
   "tips.cp-cfg.h": "Régler Conflict PvE",
   "tips.cp-cfg.s": [
     "Nos systèmes se règlent dans les fichiers <code>$profile:INDFORGE_*/config.json</code> du profil du serveur.",
     "Un fichier absent est créé avec ses valeurs par défaut au démarrage. Un fichier existant se met à jour seul à chaque nouvelle version, en gardant vos propres valeurs.",
-    "Les systèmes tiers gardent leurs fichiers : <code>$profile:CET/CETConfig.json</code> (chasseurs), <code>$profile:MBS_AutoHeliSpawner/config.json</code> (hélicoptères), <code>$profile:EnhancedCompositions/Garrison.json</code> (garnisons).",
+    "Les systèmes tiers gardent leurs fichiers : <code>$profile:CET/CETConfig.json</code> (chasseurs), <code>$profile:EnhancedCompositions/Garrison.json</code> (garnisons).",
     "Le serveur tourne sur la version publiée sur le Workshop : une mise à jour n'arrive qu'après sa republication."
   ],
 
@@ -200,7 +229,8 @@
   "tips.cp-logs.s": [
     "Cherchez <code>INDFORGE enemy HQ:</code> pour les pistes, groupes, plans et frappes, avec un bilan toutes les 5 minutes.",
     "<code>INDFORGE AI doctrine:</code> au démarrage, à chaque changement de météo et toutes les 5 minutes.",
-    "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> et <code>INDFORGE fuel truck:</code> pour la capture des bases."
+    "<code>INDFORGE generator capture:</code>, <code>INDFORGE generator breach:</code> et <code>INDFORGE fuel truck:</code> pour la capture des bases.",
+    "<code>[INDF_AttackHeli…]</code> pour l'hélicoptère d'attaque, <code>INDFORGE para drop:</code> pour les raids héliportés."
   ],
 
   "tips.fo-same.h": "Tout Conflict PvE s'applique",
@@ -269,9 +299,17 @@
     "Avec elle, vous construisez deux fois plus vite."
   ],
 
+  "tips.ec-cases.h": "Poser les caisses INDFORGE",
+  "tips.ec-cases.s": [
+    "Dans le Game Master, 23 caisses seules et 10 piles : armes, munitions, lanceurs, explosifs, équipement, médical, gadgets de véhicule.",
+    "Elles existent pour US, USSR, FIA et les civils, et gardent les fonctions des caisses vanilla.",
+    "Le Small Ammunition Supply Point (US et USSR) arrive maintenant complet, avec son panneau, son sol et son abri."
+  ],
+  "tips.ec-cases.x": "Les compositions EC les utilisent déjà, à la place des caisses d'arsenal vanilla.",
+
   "tips.ec-gm.h": "Monter une base compacte",
   "tips.ec-gm.s": [
-    "Petites compositions Conflict : antenne, maintenance véhicules et zone de vie US et USSR, petit QG FIA, tente et cabane, avec ou sans générateur.",
+    "Petites compositions Conflict : antenne, dépôt de munitions, maintenance véhicules et zone de vie US et USSR, petit QG FIA, tente et cabane, avec ou sans générateur.",
     "La zone de vie donne la liste complète des groupes d'IA dans son menu.",
     "Pensées pour les cartes où le mode Conflict est difficile à monter."
   ],
