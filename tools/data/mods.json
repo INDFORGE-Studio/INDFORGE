@@ -7,10 +7,10 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.3.1",
-   "size": 406735553,
+   "version": "2.3.2",
+   "size": 408643869,
    "created": "2026-07-02",
-   "updated": "2026-12-19",
+   "updated": "2026-12-22",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -27,6 +27,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.3.2",
+     "2026-12-22"
+    ],
     [
      "2.3.1",
      "2026-12-19"
@@ -88,7 +92,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- New: WCS_ATV, the WCS quad bike.\n- New: ACE Wirecutters Dev replaces the old wire cutters mod (\"DEPRECATED use ACE Wirecutters\"), which is removed.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- The allied HQ now answers by radio: its commander's voice, a radio beep and the radio panel for every accepted or refused fire support call, and a warning before friendly rounds land near you.\n- Radio messages (HQ answers, drone, jet, mortar, Geran and cruise missile alerts) are easier to read: dark panel, larger text, 12 seconds on screen.\n- Every INDFORGE text of the mission is translated into the 13 languages of the game: you read it in the language of your game.\n- Enemy para drop leaders cut fences with the ACE wire cutters, the Soviet net fence of Kolguyev included.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -843,7 +847,7 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 406,
+    "downloads": 414,
     "rating": 100,
     "votes": 6
    }
@@ -2260,7 +2264,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2184,
+    "downloads": 2186,
     "rating": 100,
     "votes": 15
    }
@@ -3297,7 +3301,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 49944,
+    "downloads": 50001,
     "rating": 91,
     "votes": 70
    }
@@ -3598,7 +3602,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 6,
-    "downloads": 1022108,
+    "downloads": 1023526,
     "rating": 91,
     "votes": 23
    }
@@ -3697,7 +3701,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23904,
+    "downloads": 23919,
     "rating": 90,
     "votes": 62
    }
@@ -3854,7 +3858,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12601,
+    "downloads": 12603,
     "rating": 100,
     "votes": 18
    }
