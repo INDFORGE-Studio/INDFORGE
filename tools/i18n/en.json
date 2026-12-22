@@ -436,6 +436,9 @@
     "<b>Built radar and jammer sabotaged instead of destroyed:</b> they smoke and stop working until you repair them with a wrench (8 s).",
     "<b>Building:</b> no more lost shovel hits, and small compositions take two hits, one with the Golden Shovel. A supply point you cleared stays clear, after a server restart too.",
     "<b>Version 2.3.1:</b> WCS_ATV, the WCS quad bike, in the US garage; ACE Wirecutters Dev replaces Wirecutters 2.",
+    "<b>Version 2.3.2, the mod in French:</b> radio alerts, answers of the allied HQ, actions and names follow the language of your game, English or French. Other languages still read English; place names and admin commands stay in English.",
+    "<b>Enemy paratroopers and fences:</b> their leader cuts chain-link fences and barbed wire again, in 7 to 10 seconds, instead of being stopped by them.",
+    "<b>Texts of the radio alerts (server admins):</b> a text starting with # follows the language of each player. Your own words still work, the same for everybody.",
     "<b>Server admins:</b> the mod list changed, take the full block below. Enhanced Compositions 1.2.0 is required."
   ],
   "m.conflict-pve.admin": [

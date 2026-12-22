@@ -436,6 +436,9 @@
     "<b>Radar et brouilleur construits, sabotés au lieu d'être détruits :</b> ils fument et ne fonctionnent plus tant que vous ne les réparez pas à la clé (8 s).",
     "<b>Construction :</b> plus de coups de pelle perdus, et les petites compositions se montent en deux coups, un seul avec la Pelle dorée. Un point de supply que vous avez nettoyé reste vide, même après un redémarrage du serveur.",
     "<b>Version 2.3.1 :</b> WCS_ATV, le quad de WCS, au garage US ; ACE Wirecutters Dev remplace Wirecutters 2.",
+    "<b>Version 2.3.2, le mod en français :</b> alertes radio, réponses du QG allié, actions et noms suivent la langue de votre jeu, anglais ou français. Les autres langues lisent encore l'anglais ; les noms de lieux et les commandes d'admin restent en anglais.",
+    "<b>Parachutistes ennemis et clôtures :</b> leur chef coupe de nouveau les grillages et les barbelés, en 7 à 10 secondes, au lieu d'être arrêté par eux.",
+    "<b>Textes des alertes radio (admins) :</b> un texte qui commence par # suit la langue de chaque joueur. Vos propres mots marchent toujours, les mêmes pour tout le monde.",
     "<b>Admins :</b> la liste des mods a changé, prenez le bloc complet plus bas. Enhanced Compositions 1.2.0 est requis."
   ],
   "m.conflict-pve.admin": [

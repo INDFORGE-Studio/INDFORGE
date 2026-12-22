@@ -405,7 +405,7 @@
    },
    {
     "key": "Calls",
-    "value": "{\"AirStrike\": {\"Title\": \"Air strike\", \"Enabled\": true, \"Prefab\": \"{8E56F95CC9D35455}Pre…",
+    "value": "{\"AirStrike\": {\"Title\": \"#INDF_PvE-AlliedHQ_Call_AirStrike\", \"Enabled\": true, \"Prefab\":…",
     "help": null
    }
   ]
@@ -3855,12 +3855,12 @@
    },
    {
     "key": "HqName",
-    "value": "\"HQ\"",
-    "help": "Name of the HQ in the radio panel"
+    "value": "\"#INDF_PvE-RadioAlert_HqName\"",
+    "help": "Name of the HQ in the radio panel (a key of the translation table or your own words)"
    },
    {
     "key": "HqRole",
-    "value": "\"Commander\"",
+    "value": "\"#INDF_PvE-RadioAlert_HqRole\"",
     "help": "Role of the HQ in the radio panel, shown (in brackets) in the commander's orange; empty: none"
    },
    {
@@ -3875,8 +3875,8 @@
    },
    {
     "key": "Directions",
-    "value": "[\"north\", \"north-east\", \"east\", \"south-east\", \"south\", \"south-west\", \"west\", \"north-west\"]",
-    "help": "The 8 compass directions of the interception alert, from north clockwise (%1 of InterceptText)"
+    "value": "[\"#INDF_PvE-Direction_North\", \"#INDF_PvE-Direction_NorthEast\", \"#INDF_PvE-Direction_Eas…",
+    "help": "The 8 compass directions of the interception alert, from north clockwise (%1 of InterceptText); keys of the translation table or your own words, like the titles and texts. An InterceptText in your own words needs its 8 directions in the same language"
    },
    {
     "key": "DroneEnabled",
@@ -3890,12 +3890,12 @@
    },
    {
     "key": "DroneTitle",
-    "value": "\"Enemy drone overhead\"",
+    "value": "\"#INDF_PvE-RadioAlert_Drone_Title\"",
     "help": null
    },
    {
     "key": "DroneText",
-    "value": "\"Enemy drone feed intercepted: a drone is watching you. Break line of sight, get under …",
+    "value": "\"#INDF_PvE-RadioAlert_Drone_Text\"",
     "help": null
    },
    {
@@ -3925,12 +3925,12 @@
    },
    {
     "key": "InterceptTitle",
-    "value": "\"Enemy chatter intercepted\"",
+    "value": "\"#INDF_PvE-RadioAlert_Intercept_Title\"",
     "help": null
    },
    {
     "key": "InterceptText",
-    "value": "\"An enemy group is being sent to your sector, from the %1. Expect contact.\"",
+    "value": "\"#INDF_PvE-RadioAlert_Intercept_Text\"",
     "help": null
    },
    {
@@ -3960,12 +3960,12 @@
    },
    {
     "key": "MortarTitle",
-    "value": "\"Enemy mortar ranging\"",
+    "value": "\"#INDF_PvE-RadioAlert_Mortar_Title\"",
     "help": null
    },
    {
     "key": "MortarText",
-    "value": "\"Enemy fire mission intercepted: a ranging round is on its way to your position. Spread…",
+    "value": "\"#INDF_PvE-RadioAlert_Mortar_Text\"",
     "help": null
    },
    {
@@ -3995,12 +3995,12 @@
    },
    {
     "key": "GeranTitle",
-    "value": "\"Geran raid inbound\"",
+    "value": "\"#INDF_PvE-RadioAlert_Geran_Title\"",
     "help": null
    },
    {
     "key": "GeranText",
-    "value": "\"Enemy launch detected: one-way attack drones are heading for %1. Take cover.\"",
+    "value": "\"#INDF_PvE-RadioAlert_Geran_Text\"",
     "help": null
    },
    {
@@ -4030,12 +4030,12 @@
    },
    {
     "key": "MissileTitle",
-    "value": "\"Cruise missile detected\"",
+    "value": "\"#INDF_PvE-RadioAlert_Missile_Title\"",
     "help": null
    },
    {
     "key": "MissileText",
-    "value": "\"A cruise missile is heading for %1, impact in about %2 min. Clear the base.\"",
+    "value": "\"#INDF_PvE-RadioAlert_Missile_Text\"",
     "help": null
    },
    {
@@ -4060,12 +4060,12 @@
    },
    {
     "key": "FlybyTitle",
-    "value": "\"Enemy jet overhead\"",
+    "value": "\"#INDF_PvE-RadioAlert_Flyby_Title\"",
     "help": null
    },
    {
     "key": "FlybyText",
-    "value": "\"An enemy recon jet is passing over your sector. Assume they know where you are.\"",
+    "value": "\"#INDF_PvE-RadioAlert_Flyby_Text\"",
     "help": null
    },
    {
@@ -4095,12 +4095,12 @@
    },
    {
     "key": "AmbushTitle",
-    "value": "\"Road ahead: enemy activity\"",
+    "value": "\"#INDF_PvE-RadioAlert_Ambush_Title\"",
     "help": null
    },
    {
     "key": "AmbushText",
-    "value": "\"Unconfirmed reports of enemy activity on the road ahead. Possible ambush, stay alert.\"",
+    "value": "\"#INDF_PvE-RadioAlert_Ambush_Text\"",
     "help": null
    },
    {
@@ -4125,12 +4125,12 @@
    },
    {
     "key": "ChaseTitle",
-    "value": "\"Friendly fighters engaged\"",
+    "value": "\"#INDF_PvE-RadioAlert_Chase_Title\"",
     "help": null
    },
    {
     "key": "ChaseText",
-    "value": "\"Friendly fighters are chasing the enemy jet over your sector. It broke off its recon r…",
+    "value": "\"#INDF_PvE-RadioAlert_Chase_Text\"",
     "help": null
    },
    {
@@ -4160,12 +4160,12 @@
    },
    {
     "key": "RadarJetTitle",
-    "value": "\"Radar contact: enemy jet\"",
+    "value": "\"#INDF_PvE-RadioAlert_RadarJet_Title\"",
     "help": null
    },
    {
     "key": "RadarJetText",
-    "value": "\"Our radar has an enemy recon jet on its scope. Friendly fighters are scrambled to inte…",
+    "value": "\"#INDF_PvE-RadioAlert_RadarJet_Text\"",
     "help": null
    },
    {
@@ -4195,12 +4195,12 @@
    },
    {
     "key": "EmitterWarningTitle",
-    "value": "\"Enemy direction finding\"",
+    "value": "\"#INDF_PvE-RadioAlert_EmitterWarning_Title\"",
     "help": null
    },
    {
     "key": "EmitterWarningText",
-    "value": "\"Your %2 has been emitting for %1 min: the enemy is triangulating it. Shut it down or r…",
+    "value": "\"#INDF_PvE-RadioAlert_EmitterWarning_Text\"",
     "help": null
    },
    {
@@ -4230,12 +4230,12 @@
    },
    {
     "key": "EmitterFixTitle",
-    "value": "\"Enemy fix on your emitter\"",
+    "value": "\"#INDF_PvE-RadioAlert_EmitterFix_Title\"",
     "help": null
    },
    {
     "key": "EmitterFixText",
-    "value": "\"The enemy has a fix on your %1. Expect incoming fire and enemy troops: clear the area.\"",
+    "value": "\"#INDF_PvE-RadioAlert_EmitterFix_Text\"",
     "help": null
    },
    {

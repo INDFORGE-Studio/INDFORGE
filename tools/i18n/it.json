@@ -436,6 +436,9 @@
     "<b>Radar e disturbatore costruiti: sabotati invece che distrutti:</b> fumano e smettono di funzionare finché non li ripari con una chiave (8 s).",
     "<b>Costruzione:</b> niente più colpi di pala persi, e le composizioni piccole richiedono due colpi, uno solo con la Pala d'Oro. Un punto di rifornimento che hai ripulito resta libero, anche dopo un riavvio del server.",
     "<b>Versione 2.3.1:</b> WCS_ATV, il quad di WCS, nel garage US; ACE Wirecutters Dev sostituisce Wirecutters 2.",
+    "<b>Versione 2.3.2, la mod in francese:</b> avvisi radio, risposte del QG alleato, azioni e nomi seguono la lingua del tuo gioco, inglese o francese. Le altre lingue leggono ancora l'inglese; i nomi dei luoghi e i comandi admin restano in inglese.",
+    "<b>Paracadutisti nemici e recinzioni:</b> il loro capo taglia di nuovo le reti metalliche e il filo spinato, in 7-10 secondi, invece di restarne bloccato.",
+    "<b>Testi degli avvisi radio (amministratori di server):</b> un testo che inizia con # segue la lingua di ogni giocatore. Le tue parole funzionano ancora, uguali per tutti.",
     "<b>Amministratori di server:</b> la lista delle mod è cambiata, prendi il blocco completo qui sotto. Enhanced Compositions 1.2.0 è obbligatoria."
   ],
   "m.conflict-pve.admin": [

@@ -436,6 +436,9 @@
     "<b>Radar e inhibidor construidos, saboteados en lugar de destruidos:</b> echan humo y dejan de funcionar hasta que los reparas con una llave (8 s).",
     "<b>Construcción:</b> no se pierden más golpes de pala, y las composiciones pequeñas necesitan dos golpes, uno con la Pala Dorada. Un punto de suministros que has despejado sigue despejado, también tras un reinicio del servidor.",
     "<b>Versión 2.3.1:</b> WCS_ATV, el quad de WCS, en el garaje US; ACE Wirecutters Dev sustituye a Wirecutters 2.",
+    "<b>Versión 2.3.2, el mod en francés:</b> las alertas de radio, las respuestas del cuartel general aliado, las acciones y los nombres siguen el idioma de tu juego, inglés o francés. Los demás idiomas siguen leyendo inglés; los nombres de lugares y los comandos de administrador se quedan en inglés.",
+    "<b>Paracaidistas enemigos y vallas:</b> su líder vuelve a cortar las vallas metálicas y las alambradas, en 7 a 10 segundos, en lugar de quedarse parado ante ellas.",
+    "<b>Textos de las alertas de radio (administradores de servidor):</b> un texto que empieza por # sigue el idioma de cada jugador. Tus propias palabras siguen funcionando, iguales para todos.",
     "<b>Administradores de servidor:</b> la lista de mods ha cambiado, toma el bloque completo de abajo. Se requiere Enhanced Compositions 1.2.0."
   ],
   "m.conflict-pve.admin": [

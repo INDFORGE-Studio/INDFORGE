@@ -436,6 +436,9 @@
     "<b>Gebautes Radar und gebauter Störsender werden sabotiert statt zerstört:</b> Sie rauchen und funktionieren nicht mehr, bis du sie mit einem Schraubenschlüssel reparierst (8 s).",
     "<b>Bauen:</b> keine verlorenen Spatenhiebe mehr, und kleine Kompositionen brauchen zwei Hiebe, mit dem Golden Shovel nur einen. Ein Vorratspunkt, den du gesäubert hast, bleibt gesäubert, auch nach einem Serverneustart.",
     "<b>Version 2.3.1:</b> WCS_ATV, das Quad von WCS, in der US-Garage; ACE Wirecutters Dev ersetzt Wirecutters 2.",
+    "<b>Version 2.3.2, die Mod auf Französisch:</b> Funkwarnungen, Antworten des verbündeten HQ, Aktionen und Namen folgen der Sprache deines Spiels, Englisch oder Französisch. Andere Sprachen lesen weiterhin Englisch; Ortsnamen und Admin-Befehle bleiben auf Englisch.",
+    "<b>Feindliche Fallschirmjäger und Zäune:</b> Ihr Anführer schneidet Maschendrahtzäune und Stacheldraht wieder durch, in 7 bis 10 Sekunden, statt davor stehen zu bleiben.",
+    "<b>Texte der Funkwarnungen (Server-Admins):</b> Ein Text, der mit # beginnt, folgt der Sprache jedes Spielers. Eigene Worte funktionieren weiterhin, dann für alle gleich.",
     "<b>Server-Admins:</b> Die Mod-Liste hat sich geändert, nimm den vollständigen Block unten. Enhanced Compositions 1.2.0 ist erforderlich."
   ],
   "m.conflict-pve.admin": [

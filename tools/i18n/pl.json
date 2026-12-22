@@ -436,6 +436,9 @@
     "<b>Zbudowany radar i zakłócacz są sabotowane zamiast niszczone:</b> dymią i przestają działać, dopóki nie naprawisz ich kluczem (8 s).",
     "<b>Budowanie:</b> koniec ze straconymi uderzeniami łopaty, a małe kompozycje wymagają dwóch uderzeń, z Golden Shovel jednego. Oczyszczony przez ciebie punkt zaopatrzenia pozostaje oczyszczony, także po restarcie serwera.",
     "<b>Wersja 2.3.1:</b> WCS_ATV, quad z WCS, w garażu US; ACE Wirecutters Dev zastępuje Wirecutters 2.",
+    "<b>Wersja 2.3.2, mod po francusku:</b> alarmy radiowe, odpowiedzi sojuszniczego dowództwa, akcje i nazwy są w języku twojej gry, angielskim lub francuskim. W innych językach nadal wyświetla się angielski; nazwy miejsc i komendy administratora pozostają po angielsku.",
+    "<b>Wrodzy spadochroniarze i ogrodzenia:</b> ich dowódca znów przecina ogrodzenia z siatki i drut kolczasty, w 7 do 10 sekund, zamiast się na nich zatrzymywać.",
+    "<b>Teksty alarmów radiowych (administratorzy serwerów):</b> tekst zaczynający się od # wyświetla się w języku każdego gracza. Własne słowa nadal działają, takie same dla wszystkich.",
     "<b>Administratorzy serwerów:</b> lista modów się zmieniła, weź cały blok poniżej. Wymagane jest Enhanced Compositions 1.2.0."
   ],
   "m.conflict-pve.admin": [
