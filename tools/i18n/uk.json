@@ -100,7 +100,7 @@
   "deps.col_author": "Автор",
   "deps.direct": "{n} вказано в проєкті напряму, разом {m} з їхніми власними вимогами.",
   "deps.order": "У порядку завантаження, точно як у списку модів сервера збірки {b}.",
-  "deps.later": "In load order: the list {m} {v} needs today. Since build {b}, added: {a}; removed: {r}.",
+  "deps.later": "У порядку завантаження: список, потрібний {m} {v} сьогодні. Після збірки {b} додано: {a}; вилучено: {r}.",
   "log.workshop_note": "Текст списку змін зі сторінки Workshop, перекладений обраною мовою.",
   "log.build_h": "Збірка {b}: повний список змін",
   "log.build_note": "Повний список змін збірки {b}, оновлення після версії {v}, разом із примітками для адміністраторів сервера. Перекладено обраною мовою.",
@@ -128,8 +128,8 @@
   "home.stat_cmds": "команд адміністратора",
   "home.latest": "Останні передачі",
   "home.latest_d": "Поточна версія кожного мода.",
-  "home.featured_t": "Conflict PvE 2.3: the enemy takes to the air",
-  "home.featured_p": "An armed Mi-8 hunts near the biggest group, the enemy headquarters sends its teams by parachute or assault landing, and Geran drones strike what you built in the bases you took. Read the declassified dossier before you deploy.",
+  "home.featured_t": "Conflict PvE 2.3: ворог піднімається в повітря",
+  "home.featured_p": "Озброєний Mi-8 полює біля найбільшої групи, ворожий штаб надсилає свої команди з парашутами або зі штурмовою посадкою, а дрони Geran б'ють по тому, що ви збудували на захоплених базах. Прочитайте розсекречене досьє перед розгортанням.",
   "home.featured_cta": "Читати досьє на ворога",
   "about.title": "Про нас",
   "about.kicker": "Особова справа",
@@ -234,7 +234,7 @@
   "intel.stamp": "Цілком таємно — розсекречено для гравців",
   "intel.ref": "Реф.",
   "intel.summary": "Резюме",
-  "intel.summary_p": "The enemy no longer knows where you are by magic. Its headquarters acts on reports: what its drones and patrols actually see. It predicts where you are going, chooses a plan, calls its mortars, sends its helicopters and adapts to weather and night. Stay unseen and it stays blind.",
+  "intel.summary_p": "Ворог більше не знає магічним чином, де ви. Його штаб діє за донесеннями: за тим, що справді бачать його дрони та патрулі. Він передбачає, куди ви йдете, обирає план, викликає міномети, надсилає гелікоптери та пристосовується до погоди й ночі. Залишайтеся непоміченими — і він залишиться сліпим.",
   "intel.hq": "Структура командування",
   "intel.hq_s": [
     "<b>Джерела.</b> Контакт ворожого дрона або ворожа група, що виявила гравця чи його техніку. Близькі донесення зливаються в <em>слід</em>: остання відома позиція, час, джерело, пішки чи на техніці.",
@@ -306,24 +306,24 @@
   "intel.air": "Авіаційні та далекобійні удари",
   "intel.air_s": [
     "<b>Планувальна бомба</b> по гравцях пішки, яких тримає в полі зору Mavic — його червоний вогник швидко блимає. Зіб'йте дрон або розірвіть його огляд.",
-    "<b>Cruise missile</b> on a base or a radio relay you just took from the enemy. The base siren sounds before impact.",
+    "<b>Крилата ракета</b> по базі або радіоретранслятору, які ви щойно відбили у ворога. Сирена бази лунає перед влучанням.",
     "<b>Розвідувальні проходи Su-57</b> можуть донести про вас штабу.",
-    "<b>Geran raids</b> from launch trucks parked kilometres away. In a base you took, they strike the arsenal or supply depot you built, else the tent; they also strike the radio relays you hold. Kill the truck or its driver and the raid stops.",
-    "<b>The Mantis C-RAM turret</b> of the main base takes Geran drones as targets.",
+    "<b>Рейди Geran</b> з пускових вантажівок, що стоять за кілька кілометрів. На захопленій вами базі вони б'ють по збудованому вами арсеналу або складу постачання, а якщо їх немає — по намету; б'ють вони й по радіоретрансляторах, які ви утримуєте. Знищте вантажівку або вбийте її водія — і рейд припиниться.",
+    "<b>Турель C-RAM Mantis</b> на головній базі бере дрони Geran за цілі.",
     "Ніколи по головній базі фракції, ніколи впритул до ворожих солдатів, ніколи коли погода приземлює авіацію."
   ],
   "intel.weather": "Погода",
   "intel.weather_s": [
     "21 правдоподібний епізод, удень і вночі, по черзі: ясно, тиха ніч, нічна імла, низька шарувата хмарність, спекотне марево, мінлива хмарність, вітряно, прояснення, хмарно, суцільна хмарність, ранкова імла, імла, сірий фронт, мжичка, зливи, дощ, суха гроза, гроза, нічна гроза, кінець грози, смуги туману — з плавними переходами.",
-    "Drones are grounded from 10 m/s of wind, heavy rain or thick fog; helicopters, attack and raids alike, from 14 m/s; parachute jumps from 8 m/s.",
+    "Дрони не злітають за вітру від 10 м/с, сильного дощу чи густого туману; гелікоптери, і ударні, і рейдові, — від 14 м/с; стрибки з парашутом скасовуються від 8 м/с.",
     "Туман і дощ скорочують огляд мінометних спостерігачів. Тепловізори бачать крізь легкий туман.",
-    "Our skies are built from the game's files: the light of the day is ours, the nights are the game's own."
+    "Наше небо створене з файлів гри: денне світло наше, а ночі — самої гри."
   ],
   "intel.night": "Ніч",
   "intel.night_s": [
     "Деякі солдати отримують прилади нічного бачення — частіше снайпери та спецпідрозділи, рідше вдень.",
     "Те, що бачить солдат, залежить від того, що він несе: неозброєне око, нічне бачення чи тепловізійний приціл. Деякі ворожі дрони несуть тепловізійну камеру.",
-    "Through lowered night vision (RHS or WCS), our lightning does not blind you: you only hear it."
+    "Крізь опущений прилад нічного бачення (RHS або WCS) наші блискавки вас не засліплюють: ви їх лише чуєте."
   ],
   "intel.radio": "Радіопопередження",
   "intel.radio_p": "Короткі радіопідказки надходять зацікавленим гравцям: дрон над головою, група перехоплення в дорозі, міномет, Geran, ракета, літак, засідка, дружні винищувачі переслідують літак, радарний контакт із літаком, ворог пеленгує ваш радар чи глушилку, випромінювач локалізовано. Ніколи не точна позиція ворога.",
@@ -332,8 +332,8 @@
     "Стояння в зоні більше не захоплює базу з генератором: відремонтуйте генератор гайковим ключем, потім залийте 18 л пального, поки лунає сирена. Потрібен радіозв'язок із вашим штабом.",
     "Приблизно через 30 с після захоплення найближчий ворожий солдат іде до генератора, щоб його саботувати (8 с). Вбийте його першим.",
     "Обгородіть генератор HESCO, і підривник закладе заряди на найближчу стіну: запал 20 с, вбийте його або знешкодьте.",
-    "The radar and the drone jammer you built are not destroyed any more, but sabotaged: they smoke and stop. Repair them with a wrench (8 s), then switch them on again.",
-    "A supply point you cleared stays clear, after a server restart too."
+    "Збудовані вами радар і глушилку дронів більше не знищують, а саботують: вони димлять і зупиняються. Відремонтуйте їх гайковим ключем (8 с), потім знову ввімкніть.",
+    "Зачищена вами точка постачання лишається чистою, навіть після перезапуску сервера."
   ],
   "intel.guide": "Польовий посібник з виживання",
   "intel.guide_s": [
@@ -341,7 +341,7 @@
     "Розірвіть лінію огляду листям, лягайте, не рухайтеся під дроном.",
     "Щойно вас помітили, змініть напрямок: вони цілять туди, де ви маєте бути, а не де ви були.",
     "Стежте за вогником Mavic. Червоний: за вами стежать. Швидке червоне блимання: рухайтеся, негайно.",
-    "Attack helicopter overhead: get under cover, or bring it down for at least 23 minutes of respite.",
+    "Ударний гелікоптер над головою: сховайтеся в укриття або збийте його, щоб мати щонайменше 23 хвилини перепочинку.",
     "Сирена на вашій базі означає наближення удару: покиньте базу.",
     "Вбийте диверсанта, поки він не дійшов до генератора."
   ],
@@ -399,19 +399,19 @@
   "m.conflict-pve.tag": "Кооперативний PvE Conflict на Everon: гравці US проти ворога, що мислить.",
   "m.conflict-pve.intro": [
     "INDFORGE - Conflict PvE перетворює режим Conflict на кооперативну PvE-кампанію на Everon. Гравці воюють за US; USSR та FIA керуються ШІ з бойовою доктриною, штабом, що діє за розвідданими, мінометами, дронами та гелікоптерами.",
-    "Built on Gramps303's ConflictPVERemixedVanilla2.0 and on the WCS, RHS and ACE suites: 100 Workshop mods, all declared dependencies, nothing repacked. For intermediate to advanced players who enjoy tactical team play. Lone wolves might shed a little tear."
+    "Побудовано на ConflictPVERemixedVanilla2.0 від Gramps303 та на наборах WCS, RHS і ACE: 100 модів Workshop, усі оголошені як залежності, нічого не перепаковано. Для гравців середнього й просунутого рівня, які люблять тактичну командну гру. Вовки-одинаки можуть пустити скупу сльозу."
   ],
   "m.conflict-pve.f": [
     "<b>Штаб ворога.</b> Групи мисливців з'являються лише за розвідданими: ворожий дрон або патруль, що помітив вас чи вашу техніку. Вони йдуть туди, де ви маєте бути вже зараз, обшукують район, марширують колоною та розгортаються в лінію при зіткненні.",
     "<b>Захоплення генератора</b> (з Enhanced Compositions). Відремонтуйте генератор штабу FIA гайковим ключем, потім залийте пальне (18 л, близько 20 с), поки лунає сирена бази. Потрібен радіозв'язок із вашим штабом.",
     "<b>Паливна економіка.</b> Працюючий генератор дає своїй базі постачання за кожен спалений літр: 15 з каністр, 22,5 від дружнього паливного складу або заправки, 30 від розгорнутої паливозаправної M1091. База з генератором вміщує щонайбільше 1500 одиниць постачання. Розгортайте паливозаправну зупиненою й порожньою: поки вона розгорнута, її кабіна замкнена.",
     "<b>Саботаж і підрив.</b> Приблизно через 30 с після захоплення найближчий ворожий солдат намагається вивести генератор з ладу. Обгородіть його HESCO, і підривник підірве найближчу стіну: вбийте його або знешкодьте заряди протягом 20 с.",
-    "<b>Built radar and drone jammer</b> that the enemy sabotages: repair them with a wrench.",
+    "<b>Збудовані радар і глушилка дронів</b>, які саботує ворог: відремонтуйте їх гайковим ключем.",
     "<b>Міцний HESCO.</b> Кулі, гранати й техніка йому нічого не роблять. Лише вибухівка: 1, 2 або 4 заряди M112 залежно від розміру.",
-    "<b>Expert AI</b> and ambient patrols, with tracer magazines and modern weapons.",
+    "<b>ШІ експертного рівня</b> та фонові патрулі, з трасерними магазинами й сучасною зброєю.",
     "<b>Доктрина ШІ.</b> Вогнева дисципліна, тактичний відхід, дальності бою залежно від пози, руху, погоди та ночі.",
-    "<b>Enemy attack helicopter:</b> an armed Mi-8 with its crew patrols near the biggest group of players, one at a time.",
-    "<b>Enemy HQ helicopter raids</b> on intelligence only: parachute jump or assault landing, then the team hunts you.",
+    "<b>Ворожий ударний гелікоптер:</b> озброєний Mi-8 з екіпажем патрулює біля найбільшої групи гравців, один за раз.",
+    "<b>Гелікоптерні рейди штабу ворога</b> лише за розвідданими: стрибок із парашутом або штурмова посадка, а потім команда полює на вас.",
     "<b>Ворожі міномети</b> з передовими спостерігачами, реальною балістикою та контрбатарейною боротьбою.",
     "<b>Overwatch</b> — снайперські команди: снайпер Spetsnaz зі спостерігачем або наодинці.",
     "<b>Дронова війна.</b> Ворожі дрони, від яких можна сховатися (поза, листя), глушники, дрони у збережених комплектах спорядження.",
@@ -428,18 +428,18 @@
     "<b>Гарнізони</b> в будівлях Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
-    "<b>Enemy attack helicopter:</b> an armed Mi-8 patrols near the biggest group of players. Our own system replaces the MBS waves: one helicopter at a time, and at least 23 minutes of respite once it is shot down.",
-    "<b>Enemy HQ helicopter raids:</b> once a drone or several reports place you on foot, a team may come by Mi-8, black Mi-8MTT or MH-6M, by parachute or by assault landing. The helicopter flies low, out of your sight and away from your radars and C-RAM.",
-    "<b>Sharper Geran raids:</b> they strike the arsenal or supply depot you built in a captured base, else its tent, and the radio relays you hold. The Mantis C-RAM turret of the main base takes them as targets.",
-    "<b>Our own skies</b>, built from the game's files alone: real game nights, and night vision works again. Through lowered night vision, our lightning leaves only its sound.",
-    "<b>Better equipped AI:</b> tracer magazines, modern RHS and WCS weapons, a minimum kit, smoke grenades for medics and leaders only. Enemy grenadiers carry the MM Vepr-12 shotgun, also in the US arsenal.",
-    "<b>Built radar and jammer sabotaged instead of destroyed:</b> they smoke and stop working until you repair them with a wrench (8 s).",
-    "<b>Building:</b> no more lost shovel hits, and small compositions take two hits, one with the Golden Shovel. A supply point you cleared stays clear, after a server restart too.",
-    "<b>Version 2.3.1:</b> WCS_ATV, the WCS quad bike, in the US garage; ACE Wirecutters Dev replaces Wirecutters 2.",
-    "<b>Server admins:</b> the mod list changed, take the full block below. Enhanced Compositions 1.2.0 is required."
+    "<b>Ворожий ударний гелікоптер:</b> озброєний Mi-8 патрулює біля найбільшої групи гравців. Наша власна система замінює хвилі MBS: один гелікоптер за раз і щонайменше 23 хвилини перепочинку після того, як його збито.",
+    "<b>Гелікоптерні рейди штабу ворога:</b> щойно дрон або кілька донесень видали ваше місцеперебування, коли ви пішки, може прибути команда на Mi-8, чорному Mi-8MTT або MH-6M, з парашутами або зі штурмовою посадкою. Гелікоптер летить низько, поза вашим полем зору та подалі від ваших радарів і C-RAM.",
+    "<b>Точніші рейди Geran:</b> вони б'ють по арсеналу або складу постачання, який ви збудували на захопленій базі, а якщо їх немає — по її намету, а також по радіоретрансляторах, які ви утримуєте. Турель C-RAM Mantis на головній базі бере їх за цілі.",
+    "<b>Наше власне небо</b>, створене лише з файлів гри: справжні ігрові ночі, і нічне бачення знову працює. Крізь опущений прилад нічного бачення від наших блискавок лишається тільки звук.",
+    "<b>Краще споряджений ШІ:</b> магазини з трасерами, сучасна зброя RHS і WCS, мінімальний набір, димові гранати лише в медиків і командирів. Ворожі гренадери носять дробовик MM Vepr-12, який є і в арсеналі US.",
+    "<b>Збудовані радар і глушилку саботують, а не знищують:</b> вони димлять і не працюють, доки ви не відремонтуєте їх гайковим ключем (8 с).",
+    "<b>Будівництво:</b> удари лопатою більше не губляться, а малі композиції потребують двох ударів, або одного з Golden Shovel. Зачищена вами точка постачання лишається чистою, навіть після перезапуску сервера.",
+    "<b>Версія 2.3.1:</b> WCS_ATV, квадроцикл WCS, у гаражі US; ACE Wirecutters Dev замінює Wirecutters 2.",
+    "<b>Адміністраторам серверів:</b> список модів змінився, візьміть повний блок нижче. Enhanced Compositions 1.2.0 є обов'язковим."
   ],
   "m.conflict-pve.admin": [
-    "Our systems are set from <code>$profile:INDFORGE_*/config.json</code> files: AI doctrine, enemy HQ, attack helicopter, helicopter raids, mortars, generator capture, hunter size, drone sight, name tags, patrol trucks, shovel, session report, and more. The admin console lists every key with its help text.",
+    "Наші системи налаштовуються у файлах <code>$profile:INDFORGE_*/config.json</code>: доктрина ШІ, штаб ворога, ударний гелікоптер, гелікоптерні рейди, міномети, захоплення генератора, чисельність мисливців, зір дронів, імена над гравцями, патрульні вантажівки, лопата, звіт про сесію тощо. Консоль адміністратора показує кожен ключ із його підказкою.",
     "Сторонні системи мають власні файли: <code>$profile:CET/CETConfig.json</code> (мисливці), <code>$profile:EnhancedCompositions/Garrison.json</code> (гарнізони, потрібно ввімкнути).",
     "Сервер запускає версію, опубліковану у Workshop: оновлення надходить лише після повторної публікації."
   ],
@@ -455,8 +455,8 @@
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): дрони у збережених комплектах спорядження",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): моделі рюкзаків-глушилок",
     "<b>AI Use Drones</b>: оператори дронів US",
-    "<b>MM Vepr-12</b> (Yumango): shotguns of the enemy grenadiers and of the US arsenal",
-    "<b>kuka Parachute</b> (kuka-): canopies of the enemy paratroopers",
+    "<b>MM Vepr-12</b> (Yumango): дробовики ворожих гренадерів та арсеналу US",
+    "<b>kuka Parachute</b> (kuka-): парашути ворожих десантників",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): пускові вантажівки Geran, вантажівка з дронами FP-1",
     "<b>Набір WCS</b>: доопрацювання арсеналу й транспорту",
     "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) та інші моди з предметами: знову в арсеналі US",
@@ -494,7 +494,7 @@
     "<b>Менше залежностей:</b> Thomoskis Modernised FIA і AWM - Summer Version більше не потрібні.",
     "<b>Список залежностей у Workshop відновлено.</b>"
   ],
-  "m.forest.new_note": "These changes come with Conflict PvE 2.1.0. Those of Conflict PvE 2.2 and 2.3 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
+  "m.forest.new_note": "Ці зміни з'являються разом із Conflict PvE 2.1.0. Зміни Conflict PvE 2.2 і 2.3 потрапляють до Forest так само, через його залежність. На Belleau Wood їх ще не перевірено в грі, зокрема погоду та штаб ворога.",
   "m.forest.admin": [
     "Ті самі файли профілю сервера, що й для Conflict PvE: налаштування та команди консолі адміністратора діють і тут.",
     "Вкажіть у <code>game.scenarioId</code> ID сценарію зверху й використовуйте повний блок модів нижче: Forest, Conflict PvE та його залежності, Belleau Wood і два залізничні моди."
@@ -528,8 +528,8 @@
     "Enhanced Compositions дає творцям місій, Game Master і гравцям простіші композиції Conflict, які легко адаптувати до місій чи мап, де мод Conflict важко налаштувати, а також новий спосіб захоплення баз і гарнізони ШІ, що охороняють будівлі."
   ],
   "m.enhanced-compositions.f": [
-    "<b>Compositions:</b> small antenna, Small Ammunition Supply Point, field hospital (WIP), vehicle maintenance and living area for US and USSR, the living area with the full list of AI groups in its menu; small FIA headquarters, tent and hut, each with or without a generator.",
-    "<b>INDFORGE military cases:</b> 23 single cases and 10 stacks for US, USSR, FIA and civilians, with the functions of the vanilla boxes. They are in every EC composition and in the Game Master.",
+    "<b>Композиції:</b> мала антена, Small Ammunition Supply Point, польовий шпиталь (WIP), обслуговування техніки та житлова зона для US і USSR, причому житлова зона має в меню повний список груп ШІ; малі штаби FIA, намет і хатина, кожен із генератором або без нього.",
+    "<b>Військові ящики INDFORGE:</b> 23 окремі ящики та 10 штабелів для US, USSR, FIA та цивільних, із функціями ванільних ящиків. Вони є в кожній композиції EC та в Game Master.",
     "<b>Генератор штабу FIA.</b> Починає несправним і порожнім, його не можна знищити. Відремонтуйте гайковим ключем (8 с, будь-яка фракція), заправте каністрою: він працює, доки бак не спорожніє. У ящику кожного штабу з генератором лежать гайковий ключ і каністра.",
     "<b>Дії командира</b> зібрано на столі штабу, поруч із панеллю будівництва: логістика, бойова підтримка та будівництво.",
     "<b>Гарнізони.</b> Казарми: 5 солдатів у патрулі плюс повний список підрозділів. Збройова, майстерні техніки та паливний склад: команда з двох осіб. Антена: розвідувальна команда з двох осіб.",
@@ -542,7 +542,7 @@
     "Усі налаштування гарнізонів містяться в <code>$profile:EnhancedCompositions/Garrison.json</code>.",
     "Файл створюється під час першого запуску з <code>\"Enabled\": false</code>: встановіть <code>true</code>, щоб увімкнути гарнізони. Мод ніколи його не перезаписує."
   ],
-  "m.enhanced-compositions.gal_h": "The INDFORGE military cases in pictures",
+  "m.enhanced-compositions.gal_h": "Військові ящики INDFORGE на зображеннях",
   "m.enhanced-compositions.gal": [
     "Штабель US із двох ящиків, етикетка «SUPPLY POINT»",
     "Ящик US для медичного спорядження",
@@ -900,12 +900,12 @@
   "cmd.enemyhq_learn": "Навчання ворожого штабу. Сама команда повідомляє, чи воно ввімкнене, скільки ваг відомо, і варіанти, що найбільше відхиляються від норми; plan або ambush показує лише плани атаки або засідки, а додана ситуація (наприклад F-D-C-1: пішки, вдень, ясна погода, один гравець) звужує показ до неї. reset стирає вивчене (усе або лише plan чи ambush) і заново записує learning.json. on і off вмикають або вимикають навчання до наступного запуску, нічого не стираючи. test навчає результату вручну (родина, вибір, ситуація та оцінка від 0 до 1), для тестів.",
   "cfg.enemyhq": "Ключі <code>Learning*</code> налаштовують навчання штабу. Його пам'ять — у <code>$profile:INDFORGE_EnemyHQ/learning.json</code>, поруч із цим файлом: ніколи не у збереженні гри, без ідентифікаторів гравців, записується кожні 5 хвилин, коли змінилася, наприкінці гри та після reset. Це не файл налаштувань. Команда адміністратора: <code>#enemyhq learning</code>.",
   "intel.heli_s": [
-    "<b>Attack helicopter.</b> An armed Mi-8 circles a base near the biggest group of players, never your main base. It appears 1.5 to 2 km away and flies at about 150 m. Its gunners hold their fire within 150 m of their own soldiers.",
-    "<b>One at a time.</b> Shoot it down and the next one waits at least 23 minutes.",
-    "<b>Helicopter raids.</b> The HQ sends them only on intelligence: a drone contact, or two reports from its patrols. Only against players on foot, never in the first 10 minutes, and 30 minutes apart.",
-    "<b>Approach.</b> Mi-8, black Mi-8MTT or MH-6M, low through the valleys, out of your sight, away from your radars and out of reach of your C-RAM.",
-    "<b>Parachute jump or assault landing.</b> A landing is more likely at night, in bad weather, near one of your radars, or against one or two players. A helicopter shot down or hit makes the next ones more careful.",
-    "<b>On the ground,</b> the team grows with the number of players nearby. It hunts you, patrols around your last known position, then walks back and leaves. It never lands in a base you hold."
+    "<b>Ударний гелікоптер.</b> Озброєний Mi-8 кружляє навколо бази біля найбільшої групи гравців, але ніколи навколо вашої головної бази. Він з'являється за 1,5–2 км і летить на висоті близько 150 м. Його стрільці не відкривають вогонь ближче ніж за 150 м від власних солдатів.",
+    "<b>Один за раз.</b> Збийте його — і наступний чекатиме щонайменше 23 хвилини.",
+    "<b>Гелікоптерні рейди.</b> Штаб надсилає їх лише за розвідданими: контакт дрона або два донесення його патрулів. Тільки проти гравців пішки, ніколи в перші 10 хвилин і з проміжком у 30 хвилин.",
+    "<b>Підхід.</b> Mi-8, чорний Mi-8MTT або MH-6M, низько долинами, поза вашим полем зору, подалі від ваших радарів і поза досяжністю вашого C-RAM.",
+    "<b>Стрибок із парашутом або штурмова посадка.</b> Посадка ймовірніша вночі, за поганої погоди, біля одного з ваших радарів або проти одного чи двох гравців. Збитий або підбитий гелікоптер робить наступні обережнішими.",
+    "<b>На землі</b> чисельність команди зростає з кількістю гравців поблизу. Вона полює на вас, патрулює навколо вашої останньої відомої позиції, потім іде назад і зникає. Вона ніколи не висаджується на базі, яку ви утримуєте."
   ],
   "m.enhanced-compositions.new": [
     "<b>Військові ящики INDFORGE:</b> 23 окремі ящики (зброя, боєприпаси, пускові установки, вибухівка, спорядження, медичні засоби, гаджети для техніки) і 10 штабелів, для US, USSR, FIA та цивільних. Кожен зберігає функції ванільного ящика, на якому він заснований. Усі доступні в Game Master.",
@@ -916,9 +916,9 @@
     "<b>Переносний польовий стіл від Bohemia</b> (нова залежність: Sample Mod - New Prop) у наметах штабу FIA та в таборах відродження US і FIA, з радіостанцією, лампою та попільничкою на ньому. Його шухляди відкриваються з анімацією та звуком (лише візуально, не синхронізується в мультиплеєрі).",
     "<b>Виправлення:</b> видалення композиції EC більше не залишає об'єктів на землі (пляшки табору відродження, флагшток і прапор, предмети штабу FIA з генератором). У Conflict на її місці все ще може з'явитися ящик постачання: це ванільне відшкодування, як і з ванільними композиціями."
   ],
-  "log.later": "This list is the one of the build. The list to use today, for {m} {v}, is in the Dependencies section. Added since: {a}; removed: {r}.",
-  "cmd.paradrop": "Helicopter raids of the enemy HQ: status (raids under way, men out, landed or lost), on, off (no new raid), clear (ends the raids under way and removes their helicopters and men at once), or here: a raid on the admin's own position, for tests. Optional: a helicopter name (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), and para (parachute jump) or land (assault landing).",
-  "cfg.attackheli": "New in Conflict PvE 2.3.0: the enemy attack helicopter, which replaces the MBS waves. When it comes, where it patrols, its crew, its flight and its wreck. Read once at each server start.",
-  "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. They replace the drops of AI Airborne. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Enemy helicopters"
+  "log.later": "Цей список відповідає збірці. Список, який слід використовувати сьогодні для {m} {v}, міститься в розділі «Залежності». Відтоді додано: {a}; вилучено: {r}.",
+  "cmd.paradrop": "Гелікоптерні рейди штабу ворога: status (поточні рейди, бійці, що вийшли, приземлилися або втрачені), on, off (жодних нових рейдів), clear (завершує поточні рейди й одразу прибирає їхні гелікоптери та бійців) або here: рейд на позицію самого адміна, для тестів. За бажанням: назва гелікоптера (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) і para (стрибок із парашутом) або land (штурмова посадка).",
+  "cfg.attackheli": "Нове в Conflict PvE 2.3.0: ворожий ударний гелікоптер, що замінює хвилі MBS. Коли він прилітає, де патрулює, його екіпаж, політ і уламки. Читається один раз під час кожного запуску сервера.",
+  "cfg.paradrop": "Нове в Conflict PvE 2.3.0: гелікоптерні рейди штабу ворога, з парашутами або зі штурмовою посадкою. Вони замінюють десантування AI Airborne. Чисельність і форма команди задаються в <code>$profile:INDFORGE_HunterSize/config.json</code>. Команда адміністратора: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "intel.heli": "Ворожі гелікоптери"
 }
