@@ -77,7 +77,7 @@
  "q.dce7613982": "Zbudowany radar i zakłócacz dronów są sabotowane zamiast niszczone: dymią i przestają działać, dopóki nie naprawisz ich kluczem (8 s). Po naprawie są wyłączone.",
  "q.c2211d530e": "Czerwone światła zbudowanego radaru nie zostają już w powietrzu, gdy radar zniknie.",
  "q.d94823dbfb": "Uderzenie łopaty, którego serwer nie policzył, jest wysyłane ponownie: koniec z budowlami, które zajmują dwa razy więcej czasu.",
- "q.295e204974": "Małe kompozycje (drut kolczasty, jeże przeciwpancerne, worki z piaskiem...) wymagają dwóch zwykłych uderzeń łopaty, z Golden Shovel jednego.",
+ "q.295e204974": "Małe kompozycje (drut kolczasty, jeże przeciwpancerne, worki z piaskiem...) wymagają dwóch zwykłych uderzeń łopaty, ze Złotą łopatą jednego.",
  "q.a703310f06": "Punkty Small Ammunition Supply Point z Enhanced Compositions są w menu budowania. Po stronie US został tylko nasz.",
  "q.8a43f2031f": "Nowe pliki, tworzone z wartościami domyślnymi, jeśli ich brakuje: INDFORGE_AttackHeli/config.json (śmigłowiec szturmowy) i INDFORGE_ParaDrop/config.json (rajdy śmigłowcowe dowództwa wroga).",
  "q.fdd073cf1a": "Nowe polecenie admina: #paradrop status | on | off | clear | here [profile] [para | land].",

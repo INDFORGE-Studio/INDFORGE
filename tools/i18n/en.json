@@ -970,6 +970,9 @@
     "<b>On the ground,</b> the team grows with the number of players nearby. It hunts you, patrols around your last known position, then walks back and leaves. It never lands in a base you hold."
   ],
   "m.enhanced-compositions.new": [
+    "<b>Version 1.2.1, in your language:</b> the golden shovel, the generator, the garrison switch, the military cases and the building names follow the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.",
+    "<b>Game Master:</b> all 33 military cases (23 single cases and 10 stacks) are now listed in the Objects tab too, instead of only one of them.",
+    "<b>Server admins:</b> nothing to do. In <code>Garrison.json</code>, the original English texts of the garrison switch are translated for each player; texts you wrote yourself are kept as they are.",
     "<b>INDFORGE military cases:</b> 23 single cases (weapons, ammunition, launchers, explosives, equipment, medical, vehicle gadgets) and 10 stacks, for US, USSR, FIA and civilians. Each one keeps the functions of the vanilla box it is based on. All are available in the Game Master.",
     "<b>Our cases in every EC composition</b> (spawn camps, arsenal shelters, command and medical tents, FIA cabins), in place of the vanilla arsenal boxes, at the same place and angle. The vanilla boxes themselves are not changed.",
     "<b>Small Ammunition Supply Point</b> US/USSR (formerly Small Ammo Storage, WIP) is now usable: placed in the Game Master or built in Conflict, it comes with its ammo sign, ground and shelter instead of appearing empty. It is listed right after the vanilla depot of the same faction.",

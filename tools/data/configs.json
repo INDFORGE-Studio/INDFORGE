@@ -5070,13 +5070,13 @@
    },
    {
     "key": "ActionNameOn",
-    "value": "\"Garrison: on (switch off)\"",
-    "help": "Text of the switch while the garrison is on."
+    "value": "\"#INDF_EC-Garrison_On\"",
+    "help": "Text of the switch while the garrison is on. #INDF_EC-Garrison_On = shown in the language of each player; any other text is shown as written."
    },
    {
     "key": "ActionNameOff",
-    "value": "\"Garrison: off (switch on)\"",
-    "help": "Text of the switch while the garrison is off."
+    "value": "\"#INDF_EC-Garrison_Off\"",
+    "help": "Text of the switch while the garrison is off. #INDF_EC-Garrison_Off = shown in the language of each player; any other text is shown as written."
    },
    {
     "key": "VehicleServiceEnabled",

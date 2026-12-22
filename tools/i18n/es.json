@@ -420,7 +420,7 @@
     "<b>IA moderna US</b> en MultiCam; enemigos con camuflaje a juego y brazaletes rojos; paracaidistas Spetsnaz de negro y A-TACS.",
     "<b>C-RAM</b> que se enfrenta a todas las amenazas, con sirena de ataque (solo en la base principal).",
     "<b>Rangos guardados</b> entre reinicios del servidor y de la misión.",
-    "<b>Arsenal US completo:</b> vuelven los objetos de nuestros mods que WCS deja fuera. Arsenal y equipamientos desbloqueados en todos los rangos, salvo la Pala Dorada (Sergeant).",
+    "<b>Arsenal US completo:</b> vuelven los objetos de nuestros mods que WCS deja fuera. Arsenal y equipamientos desbloqueados en todos los rangos, salvo la Pala de oro (Sergeant).",
     "<b>La pala corta árboles</b>, no solo arbustos, y se eliminan los tocones.",
     "<b>Marcadores de aliados:</b> iconos sobre los aliados (50 m, 300 m con ópticas), miembros de escuadra en el color del equipo, nombres de cerca.",
     "<b>Costes coherentes de garaje y helipuerto:</b> un vehículo mejor nunca cuesta menos en suministros, XP o rango.",
@@ -434,7 +434,7 @@
     "<b>Nuestros propios cielos</b>, creados solo a partir de los archivos del juego: noches de verdad, las del juego, y la visión nocturna vuelve a funcionar. Con la visión nocturna bajada, nuestros relámpagos solo dejan su sonido.",
     "<b>IA mejor equipada:</b> cargadores trazadores, armas modernas de RHS y WCS, un equipo mínimo, granadas de humo solo para médicos y líderes. Los granaderos enemigos llevan la escopeta MM Vepr-12, también en el arsenal US.",
     "<b>Radar e inhibidor construidos, saboteados en lugar de destruidos:</b> echan humo y dejan de funcionar hasta que los reparas con una llave (8 s).",
-    "<b>Construcción:</b> no se pierden más golpes de pala, y las composiciones pequeñas necesitan dos golpes, uno con la Pala Dorada. Un punto de suministros que has despejado sigue despejado, también tras un reinicio del servidor.",
+    "<b>Construcción:</b> no se pierden más golpes de pala, y las composiciones pequeñas necesitan dos golpes, uno con la Pala de oro. Un punto de suministros que has despejado sigue despejado, también tras un reinicio del servidor.",
     "<b>Versión 2.3.1:</b> WCS_ATV, el quad de WCS, en el garaje US; ACE Wirecutters Dev sustituye a Wirecutters 2.",
     "<b>Versión 2.3.2, en tu idioma:</b> todos los textos INDFORGE de la misión siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
     "<b>El cuartel general aliado responde por radio:</b> la voz de su comandante, un pitido y el panel de radio para cada llamada aceptada o rechazada, y un aviso antes de que caiga fuego aliado cerca de ti. Hace falta un AN/PRC-152 para oír la voz; la respuesta escrita llega siempre.",
@@ -465,7 +465,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): camiones lanzadores de Geran, camión de drones FP-1",
     "<b>Paquete WCS</b>: ajustes del arsenal y de los vehículos",
     "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) y otros mods de objetos: de vuelta en el arsenal US",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): captura de generador, guarniciones, Pala Dorada, construcciones más rápidas"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): captura de generador, guarniciones, Pala de oro, construcciones más rápidas"
   ],
   "m.conflict-pve.builtin_h": "Integrados (ya no necesarios)",
   "m.conflict-pve.builtin": [
@@ -538,9 +538,9 @@
     "<b>Generador del cuartel general de la FIA.</b> Empieza averiado y sin combustible, no se puede destruir. Repáralo con una llave (8 s, cualquier facción), llénalo con un bidón: funciona hasta que se vacía el depósito. Un cajón en cada cuartel general con generador contiene una llave y un bidón.",
     "<b>Acciones de comandante</b> agrupadas en la mesa del cuartel general, junto al panel de construcción: logística, apoyo de combate y construcción.",
     "<b>Guarniciones.</b> Cuartel: 5 soldados patrullando más la lista completa de unidades. Armería, talleres de vehículos y depósito de combustible: un equipo de dos personas. Antena: un equipo de reconocimiento de dos personas.",
-    "<b>Reglas de guarnición.</b> El primer grupo es gratuito. Un grupo aniquilado vuelve tras 10 minutos si los suministros lo permiten y no hay enemigos cerca. No se puede reclutar ni se guarda. Los cabos y superiores la activan con la acción <em>Garrison</em>.",
+    "<b>Reglas de guarnición.</b> El primer grupo es gratuito. Un grupo aniquilado vuelve tras 10 minutos si los suministros lo permiten y no hay enemigos cerca. No se puede reclutar ni se guarda. Los cabos y superiores la activan con la acción <em>Guarnición</em>.",
     "<b>Servicio de vehículos</b> mientras vive un guardia: el depósito de combustible reposta gratis los vehículos aliados; los talleres los reparan (helicópteros incluidos) y rearman a cambio de suministros, que solo se cobran cuando el vehículo recupera realmente salud. Un vehículo en llamas no se repara.",
-    "<b>Pala Dorada</b> en los arsenales US y USSR, desde el rango de Sergeant.",
+    "<b>Pala de oro</b> en los arsenales US y USSR, desde el rango de Sergeant.",
     "Solo con INDFORGE - Conflict PvE: captura por combustible, suministros del generador y sabotaje enemigo."
   ],
   "m.enhanced-compositions.admin": [
@@ -970,6 +970,9 @@
     "<b>En tierra,</b> el equipo crece con el número de jugadores cercanos. Te da caza, patrulla alrededor de tu última posición conocida, luego vuelve a pie y se marcha. Nunca aterriza en una base que controlas."
   ],
   "m.enhanced-compositions.new": [
+    "<b>Versión 1.2.1, en tu idioma:</b> la pala de oro, el generador, el interruptor de la guarnición, las cajas militares y los nombres de los edificios siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
+    "<b>Game Master:</b> las 33 cajas militares (23 cajas individuales y 10 pilas) aparecen ahora también en la pestaña Objetos, en lugar de solo una.",
+    "<b>Administradores de servidor:</b> nada que hacer. En <code>Garrison.json</code>, los textos ingleses originales del interruptor de la guarnición se traducen para cada jugador; los que hayas escrito tú se quedan como están.",
     "<b>Cajas militares INDFORGE:</b> 23 cajas individuales (armas, munición, lanzadores, explosivos, equipo, material médico, accesorios de vehículo) y 10 pilas, para US, USSR, FIA y civiles. Cada una conserva las funciones de la caja vanilla en la que se basa. Todas están disponibles en el Game Master.",
     "<b>Nuestras cajas en cada composición EC</b> (campamentos de aparición, refugios de arsenal, tiendas de mando y médicas, cabañas de la FIA), en lugar de las cajas de arsenal vanilla, en el mismo lugar y con el mismo ángulo. Las cajas vanilla en sí no se modifican.",
     "<b>Small Ammunition Supply Point</b> US/USSR (antes Small Ammo Storage, WIP) ya se puede usar: colocado en el Game Master o construido en Conflict, llega con su señal de munición, su suelo y su refugio en lugar de aparecer vacío. Aparece en la lista justo después del depósito vanilla de la misma facción.",

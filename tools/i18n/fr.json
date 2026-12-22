@@ -970,6 +970,9 @@
     "<b>Au sol,</b> l'équipe grossit avec le nombre de joueurs proches. Elle vous traque, patrouille autour de votre dernière position connue, puis rebrousse chemin et repart. Elle ne se pose jamais dans une base que vous tenez."
   ],
   "m.enhanced-compositions.new": [
+    "<b>Version 1.2.1, dans votre langue :</b> la pelle dorée, le générateur, l'interrupteur de la garnison, les caisses militaires et les noms des bâtiments suivent la langue de votre jeu, dans les 13 langues d'Arma Reforger : anglais, français, allemand, espagnol, italien, polonais, tchèque, russe, ukrainien, portugais du Brésil, japonais, coréen et chinois simplifié.",
+    "<b>Game Master :</b> les 33 caisses militaires (23 caisses seules et 10 piles) figurent maintenant aussi dans l'onglet Objets, au lieu d'une seule.",
+    "<b>Admins :</b> rien à faire. Dans <code>Garrison.json</code>, les textes anglais d'origine de l'interrupteur de la garnison sont traduits pour chaque joueur ; ceux que vous avez écrits vous-même restent tels quels.",
     "<b>Caisses militaires INDFORGE :</b> 23 caisses seules (armes, munitions, lanceurs, explosifs, équipement, matériel médical, gadgets de véhicule) et 10 piles, pour US, USSR, FIA et les civils. Chacune garde les fonctions de la caisse vanilla dont elle est tirée. Toutes sont disponibles dans le Game Master.",
     "<b>Nos caisses dans chaque composition EC</b> (camps d'apparition, abris d'arsenal, tentes de commandement et médicales, cabanes FIA), à la place des caisses d'arsenal vanilla, au même endroit et sous le même angle. Les caisses vanilla elles-mêmes ne sont pas modifiées.",
     "<b>Small Ammunition Supply Point</b> US/USSR (anciennement Small Ammo Storage, WIP) est désormais utilisable : posé dans le Game Master ou construit dans Conflict, il arrive avec son panneau de munitions, son sol et son abri au lieu d'apparaître vide. Il figure juste après le dépôt vanilla de la même faction.",

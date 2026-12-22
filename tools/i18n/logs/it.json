@@ -77,7 +77,7 @@
  "q.dce7613982": "Il radar costruito e il disturbatore di droni vengono sabotati invece che distrutti: fumano e smettono di funzionare finché non li ripari con una chiave (8 s). Tornano spenti.",
  "q.c2211d530e": "Le luci rosse del radar costruito non restano più sospese in aria quando il radar non c'è più.",
  "q.d94823dbfb": "Un colpo di pala non conteggiato dal server viene inviato di nuovo: niente più edifici che richiedono il doppio del tempo.",
- "q.295e204974": "Le composizioni piccole (filo spinato, cavalli di frisia, sacchi di sabbia...) richiedono due colpi di pala normali, uno solo con la Pala d'Oro.",
+ "q.295e204974": "Le composizioni piccole (filo spinato, cavalli di frisia, sacchi di sabbia...) richiedono due colpi di pala normali, uno solo con la Pala d'oro.",
  "q.a703310f06": "Gli Small Ammunition Supply Point di Enhanced Compositions sono nei menu di costruzione. Dal lato US resta solo il nostro.",
  "q.8a43f2031f": "Nuovi file, creati con i valori predefiniti se mancano: INDFORGE_AttackHeli/config.json (elicottero d'attacco) e INDFORGE_ParaDrop/config.json (raid in elicottero del QG nemico).",
  "q.fdd073cf1a": "Nuovo comando admin: #paradrop status | on | off | clear | here [profile] [para | land].",

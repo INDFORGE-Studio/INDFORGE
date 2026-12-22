@@ -927,8 +927,6 @@
  "c.ac591a7aad": "Metry. Obszar utrzymywany przez garnizon typu Fixed wokół jego budynku.",
  "c.f2f3022db2": "Najniższy stopień uprawniony do włączania i wyłączania garnizonu: PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR, COLONEL, GENERAL.",
  "c.0ff84c8470": "Metry. Gracz dalej niż ta odległość od budynku nie może użyć przełącznika.",
- "c.c92073bd95": "Tekst przełącznika, gdy garnizon jest włączony.",
- "c.81f1ff0ec5": "Tekst przełącznika, gdy garnizon jest wyłączony.",
  "c.d0968f022d": "true = strażnicy składu paliwa tankują, a strażnicy warsztatów pojazdów naprawiają i uzupełniają amunicję przyjaznego pojazdu zatrzymanego obok nich.",
  "c.280eea47c8": "Metry od środka budynku, w których pojazd jest obsługiwany.",
  "c.65262caf01": "Sekundy między dwoma krokami obsługi.",
@@ -1044,5 +1042,7 @@
  "c.44162a5d46": "Przyjęte wezwanie, którego nie udało się wykonać, zaopatrzenie zwrócone (prośba anulowana)",
  "c.876f6ba19e": "Przyjaźni gracze w pobliżu celu, przed pierwszym uderzeniem (atak na pozycję celu potwierdzony)",
  "c.43f7d696ff": "Dla każdego wezwania z menu kołowego. Title: nazwa w komunikatach (zaczynająca się od #, klucz tabeli tłumaczeń moda: każdy gracz czyta ją w języku swojej gry; albo własne słowa, takie same dla wszystkich). Enabled: false odrzuca wezwanie. Prefab: wezwanie RHS (Aircraft true) lub moduł efektu Game Mastera. Aircraft: true, uziemiony przez pogodę, a jego nalot nadchodzi od strony dowództwa; false, pocisk nadlatujący od strony dowództwa. ImpactSeconds: od pojawienia się prefabu do uderzenia (dla ostrzeżenia). SupplyCost: płaci baza dowództwa frakcji wzywającego. CooldownSeconds: między dwoma takimi wezwaniami tego samego oddziału i tego samego gracza. DelaySecondsMin|Max: przed pierwszym strzałem. Dispersion: każdy pocisk spada w promieniu tylu metrów od punktu. Rounds, RoundIntervalSeconds: salwa. DangerCloseDistance: brak wezwania, gdy żywy sojuszniczy żołnierz jest tak blisko celu, 0 oznacza brak limitu (i brak ostrzeżenia). Radar, MobileHQ: false, tego wezwania nigdy nie przekazuje ciężarówka radarowa ani mobilne dowództwo",
- "c.f7450b2490": "Sekundy, przez które tekst komunikatu radiowego pozostaje na ekranie, alarmy i odpowiedzi sojuszniczego dowództwa (od 2 do 30; 6, gdy czeka kolejny komunikat)"
+ "c.f7450b2490": "Sekundy, przez które tekst komunikatu radiowego pozostaje na ekranie, alarmy i odpowiedzi sojuszniczego dowództwa (od 2 do 30; 6, gdy czeka kolejny komunikat)",
+ "c.3fba5b58ac": "Tekst przełącznika, gdy garnizon jest włączony. #INDF_EC-Garrison_On = wyświetlany w języku każdego gracza; każdy inny tekst jest wyświetlany tak, jak został napisany.",
+ "c.9a85d0b5ec": "Tekst przełącznika, gdy garnizon jest wyłączony. #INDF_EC-Garrison_Off = wyświetlany w języku każdego gracza; każdy inny tekst jest wyświetlany tak, jak został napisany."
 }

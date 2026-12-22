@@ -927,8 +927,6 @@
  "c.ac591a7aad": "Mètres. Zone tenue par une garnison Fixed autour de son bâtiment.",
  "c.f2f3022db2": "Grade minimal autorisé à activer ou désactiver une garnison : PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR, COLONEL, GENERAL.",
  "c.0ff84c8470": "Mètres. Un joueur plus éloigné que cette distance du bâtiment ne peut pas utiliser l'interrupteur.",
- "c.c92073bd95": "Texte de l'interrupteur quand la garnison est activée.",
- "c.81f1ff0ec5": "Texte de l'interrupteur quand la garnison est désactivée.",
  "c.d0968f022d": "true = les gardes du dépôt de carburant ravitaillent, les gardes des ateliers de véhicules réparent et réarment un véhicule allié arrêté à côté d'eux.",
  "c.280eea47c8": "Mètres du centre du bâtiment où un véhicule est pris en charge.",
  "c.65262caf01": "Secondes entre deux étapes de service.",
@@ -1044,5 +1042,7 @@
  "c.44162a5d46": "Un appel accepté qui n'a pas pu être exécuté, supply rendu (demande annulée)",
  "c.876f6ba19e": "Joueurs alliés près de la cible, avant le premier impact (attaque sur la position de la cible confirmée)",
  "c.43f7d696ff": "Pour chaque appel du menu radial. Title : nom dans les messages (commençant par #, une clé de la table de traduction du mod : chaque joueur le lit dans la langue de son jeu ; ou vos propres mots, les mêmes pour tout le monde). Enabled : false refuse l'appel. Prefab : un appel RHS (Aircraft true) ou un module d'effet du Game Master. Aircraft : true, cloué au sol par la météo et son passage vient du QG ; false, un obus qui vient du côté du QG. ImpactSeconds : de l'apparition du prefab à son impact (pour l'avertissement). SupplyCost : payé par la base QG de la faction de l'appelant. CooldownSeconds : entre deux de ces appels de la même escouade et du même joueur. DelaySecondsMin|Max : avant le premier coup. Dispersion : chaque coup tombe à moins de ce nombre de mètres du point. Rounds, RoundIntervalSeconds : la salve. DangerCloseDistance : aucun appel si un soldat allié vivant est aussi près de la cible, 0 pour aucune limite (et aucun avertissement). Radar, MobileHQ : false, cet appel n'est jamais relayé par un camion radar ou le QG mobile",
- "c.f7450b2490": "Secondes pendant lesquelles le texte d'un appel radio reste à l'écran, alertes et réponses du QG allié (2 à 30 ; 6 quand un autre message radio attend)"
+ "c.f7450b2490": "Secondes pendant lesquelles le texte d'un appel radio reste à l'écran, alertes et réponses du QG allié (2 à 30 ; 6 quand un autre message radio attend)",
+ "c.3fba5b58ac": "Texte de l'interrupteur quand la garnison est activée. #INDF_EC-Garrison_On = affiché dans la langue de chaque joueur ; tout autre texte est affiché tel quel.",
+ "c.9a85d0b5ec": "Texte de l'interrupteur quand la garnison est désactivée. #INDF_EC-Garrison_Off = affiché dans la langue de chaque joueur ; tout autre texte est affiché tel quel."
 }

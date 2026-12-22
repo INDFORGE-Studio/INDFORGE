@@ -927,8 +927,6 @@
  "c.ac591a7aad": "Metros. Zona que mantiene una guarnición Fixed alrededor de su edificio.",
  "c.f2f3022db2": "Rango mínimo autorizado para activar o desactivar una guarnición: PRIVATE, CORPORAL, SERGEANT, LIEUTENANT, CAPTAIN, MAJOR, COLONEL, GENERAL.",
  "c.0ff84c8470": "Metros. Un jugador más lejos de esta distancia del edificio no puede usar el interruptor.",
- "c.c92073bd95": "Texto del interruptor mientras la guarnición está activada.",
- "c.81f1ff0ec5": "Texto del interruptor mientras la guarnición está desactivada.",
  "c.d0968f022d": "true = los guardias del depósito de combustible reabastecen, y los de los talleres de vehículos reparan y rearman un vehículo aliado detenido a su lado.",
  "c.280eea47c8": "Metros desde el centro del edificio en los que se atiende a un vehículo.",
  "c.65262caf01": "Segundos entre dos pasos de servicio.",
@@ -1044,5 +1042,7 @@
  "c.44162a5d46": "Una llamada aceptada que no se pudo ejecutar, suministros devueltos (petición cancelada)",
  "c.876f6ba19e": "Jugadores aliados cerca del objetivo, antes del primer impacto (ataque sobre la posición del objetivo confirmado)",
  "c.43f7d696ff": "Para cada llamada del menú radial. Title: nombre en los mensajes (si empieza por #, una clave de la tabla de traducción del mod: cada jugador lo lee en el idioma de su juego; o tus propias palabras, iguales para todos). Enabled: false rechaza la llamada. Prefab: una llamada de RHS (Aircraft true) o un módulo de efecto del Game Master. Aircraft: true, en tierra por la meteorología y su pasada viene del cuartel general; false, un proyectil que viene del lado del cuartel general. ImpactSeconds: desde la aparición del prefab hasta su impacto (para el aviso). SupplyCost: lo paga la base del cuartel general de la facción de quien llama. CooldownSeconds: entre dos de estas llamadas de la misma escuadra y del mismo jugador. DelaySecondsMin|Max: antes del primer disparo. Dispersion: cada disparo cae a menos de estos metros del punto. Rounds, RoundIntervalSeconds: la salva. DangerCloseDistance: ninguna llamada con un soldado aliado vivo tan cerca del objetivo, 0 para ningún límite (y ningún aviso). Radar, MobileHQ: false, esta llamada nunca la retransmite un camión radar o el cuartel general móvil",
- "c.f7450b2490": "Segundos que el texto de un mensaje de radio permanece en pantalla, alertas y respuestas del cuartel general aliado (2 a 30; 6 si espera otro mensaje de radio)"
+ "c.f7450b2490": "Segundos que el texto de un mensaje de radio permanece en pantalla, alertas y respuestas del cuartel general aliado (2 a 30; 6 si espera otro mensaje de radio)",
+ "c.3fba5b58ac": "Texto del interruptor mientras la guarnición está activada. #INDF_EC-Garrison_On = se muestra en el idioma de cada jugador; cualquier otro texto se muestra tal cual.",
+ "c.9a85d0b5ec": "Texto del interruptor mientras la guarnición está desactivada. #INDF_EC-Garrison_Off = se muestra en el idioma de cada jugador; cualquier otro texto se muestra tal cual."
 }

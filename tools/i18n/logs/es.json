@@ -77,7 +77,7 @@
  "q.dce7613982": "El radar y el inhibidor de drones construidos se sabotean en lugar de destruirse: echan humo y dejan de funcionar hasta que los reparas con una llave (8 s). Vuelven apagados.",
  "q.c2211d530e": "Las luces rojas del radar construido ya no se quedan en el aire cuando este desaparece.",
  "q.d94823dbfb": "Un golpe de pala que el servidor no contó se vuelve a enviar: se acabaron las construcciones que tardan el doble.",
- "q.295e204974": "Las composiciones pequeñas (alambre de espino, erizos, sacos de arena...) necesitan dos golpes de pala normal, uno con la Pala Dorada.",
+ "q.295e204974": "Las composiciones pequeñas (alambre de espino, erizos, sacos de arena...) necesitan dos golpes de pala normal, uno con la Pala de oro.",
  "q.a703310f06": "Los Small Ammunition Supply Points de Enhanced Compositions están en los menús de construcción. En el lado US solo queda el nuestro.",
  "q.8a43f2031f": "Archivos nuevos, creados con sus valores por defecto si faltan: INDFORGE_AttackHeli/config.json (helicóptero de ataque) e INDFORGE_ParaDrop/config.json (incursiones en helicóptero del cuartel general enemigo).",
  "q.fdd073cf1a": "Nuevo comando de administración: #paradrop status | on | off | clear | here [profile] [para | land].",

@@ -77,7 +77,7 @@
  "q.dce7613982": "Das gebaute Radar und der Drohnen-Störsender werden sabotiert statt zerstört: Sie rauchen und funktionieren nicht mehr, bis du sie mit einem Schraubenschlüssel reparierst (8 s). Danach sind sie zunächst ausgeschaltet.",
  "q.c2211d530e": "Die roten Lichter des gebauten Radars bleiben nicht mehr in der Luft stehen, wenn es weg ist.",
  "q.d94823dbfb": "Ein Spatenhieb, den der Server nicht gezählt hat, wird erneut gesendet: keine Gebäude mehr, die doppelt so lange brauchen.",
- "q.295e204974": "Kleine Kompositionen (Stacheldraht, Panzersperren, Sandsäcke...) brauchen zwei normale Spatenhiebe, mit dem Golden Shovel nur einen.",
+ "q.295e204974": "Kleine Kompositionen (Stacheldraht, Panzersperren, Sandsäcke...) brauchen zwei normale Spatenhiebe, mit der Goldenen Schaufel nur einen.",
  "q.a703310f06": "Die Small Ammunition Supply Points von Enhanced Compositions sind in den Baumenüs. Auf US-Seite bleibt nur unserer übrig.",
  "q.8a43f2031f": "Neue Dateien, die mit ihren Standardwerten angelegt werden, wenn sie fehlen: INDFORGE_AttackHeli/config.json (Kampfhubschrauber) und INDFORGE_ParaDrop/config.json (Luftlandeangriffe des feindlichen HQ per Hubschrauber).",
  "q.fdd073cf1a": "Neuer Admin-Befehl: #paradrop status | on | off | clear | here [profile] [para | land].",

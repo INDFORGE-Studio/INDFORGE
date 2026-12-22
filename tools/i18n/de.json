@@ -420,7 +420,7 @@
     "<b>Moderne US-KI</b> in MultiCam; Feinde mit passender Tarnung und roten Armbinden; Spetsnaz-Fallschirmjäger in Schwarz und A-TACS.",
     "<b>C-RAM</b>, das alle Bedrohungen bekämpft, mit Angriffssirene (nur Hauptbasis).",
     "<b>Ränge gespeichert</b> über Server- und Missionsneustarts hinweg.",
-    "<b>Komplettes US-Arsenal:</b> Gegenstände aus unseren Mods, die WCS weglässt, sind zurück. Arsenal und Loadouts bei jedem Rang freigeschaltet, außer dem Golden Shovel (Sergeant).",
+    "<b>Komplettes US-Arsenal:</b> Gegenstände aus unseren Mods, die WCS weglässt, sind zurück. Arsenal und Loadouts bei jedem Rang freigeschaltet, außer der Goldenen Schaufel (Sergeant).",
     "<b>Der Spaten fällt Bäume</b>, nicht nur Büsche, und Stümpfe werden entfernt.",
     "<b>Verbündeten-Markierungen:</b> Symbole über Verbündeten (50 m, 300 m durch Optiken), Squad-Mitglieder in Teamfarbe, Namen aus der Nähe.",
     "<b>Stimmige Garagen- und Helipad-Kosten:</b> Ein besseres Fahrzeug kostet nie weniger Vorräte, XP oder Rang.",
@@ -434,7 +434,7 @@
     "<b>Unsere eigenen Himmel</b>, allein aus den Dateien des Spiels gebaut: echte Spielnächte, und die Nachtsicht funktioniert wieder. Durch heruntergeklappte Nachtsicht bleibt von unseren Blitzen nur der Ton.",
     "<b>Besser ausgerüstete KI:</b> Leuchtspurmagazine, moderne RHS- und WCS-Waffen, eine Mindestausrüstung, Rauchgranaten nur für Sanitäter und Anführer. Feindliche Grenadiere tragen die Schrotflinte MM Vepr-12, die es auch im US-Arsenal gibt.",
     "<b>Gebautes Radar und gebauter Störsender werden sabotiert statt zerstört:</b> Sie rauchen und funktionieren nicht mehr, bis du sie mit einem Schraubenschlüssel reparierst (8 s).",
-    "<b>Bauen:</b> keine verlorenen Spatenhiebe mehr, und kleine Kompositionen brauchen zwei Hiebe, mit dem Golden Shovel nur einen. Ein Vorratspunkt, den du gesäubert hast, bleibt gesäubert, auch nach einem Serverneustart.",
+    "<b>Bauen:</b> keine verlorenen Spatenhiebe mehr, und kleine Kompositionen brauchen zwei Hiebe, mit der Goldenen Schaufel nur einen. Ein Vorratspunkt, den du gesäubert hast, bleibt gesäubert, auch nach einem Serverneustart.",
     "<b>Version 2.3.1:</b> WCS_ATV, das Quad von WCS, in der US-Garage; ACE Wirecutters Dev ersetzt Wirecutters 2.",
     "<b>Version 2.3.2, in deiner Sprache:</b> Alle INDFORGE-Texte der Mission folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
     "<b>Das verbündete HQ antwortet per Funk:</b> die Stimme seines Kommandanten, ein Funkton und das Funkfeld bei jeder angenommenen oder abgelehnten Anforderung, dazu eine Warnung, bevor eigenes Feuer in deiner Nähe einschlägt. Um die Stimme zu hören, brauchst du ein AN/PRC-152; die schriftliche Antwort kommt immer.",
@@ -465,7 +465,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran-Starttrucks, FP-1-Drohnen-Lkw",
     "<b>WCS-Paket</b>: Anpassungen an Arsenal und Fahrzeugen",
     "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): Generator-Eroberung, Garnisonen, Golden Shovel, schnellerer Bau"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): Generator-Eroberung, Garnisonen, Goldene Schaufel, schnellerer Bau"
   ],
   "m.conflict-pve.builtin_h": "Integriert (nicht mehr erforderlich)",
   "m.conflict-pve.builtin": [
@@ -538,9 +538,9 @@
     "<b>FIA-HQ-Generator.</b> Startet defekt und leer, kann nicht zerstört werden. Repariere ihn mit einem Schraubenschlüssel (8 s, jede Fraktion), fülle ihn mit einem Kanister: Er läuft, bis der Tank leer ist. Eine Kiste in jedem Generator-HQ enthält einen Schraubenschlüssel und einen Kanister.",
     "<b>Kommandanten-Aktionen</b> gebündelt am HQ-Tisch, neben dem Bau-Panel: Logistik, Gefechtsunterstützung und Bau.",
     "<b>Garnisonen.</b> Kaserne: 5 patrouillierende Soldaten plus die vollständige Einheitenliste. Waffenkammer, Fahrzeugwerkstätten und Treibstofflager: ein Zweierteam. Antenne: ein Zweier-Aufklärungsteam.",
-    "<b>Garnisonsregeln.</b> Die erste Gruppe ist kostenlos. Eine ausgelöschte Gruppe kehrt nach 10 Minuten zurück, wenn die Vorräte reichen und kein Feind in der Nähe ist. Nicht rekrutierbar, nicht gespeichert. Corporals und höher schalten sie mit der Aktion <em>Garrison</em> um.",
+    "<b>Garnisonsregeln.</b> Die erste Gruppe ist kostenlos. Eine ausgelöschte Gruppe kehrt nach 10 Minuten zurück, wenn die Vorräte reichen und kein Feind in der Nähe ist. Nicht rekrutierbar, nicht gespeichert. Corporals und höher schalten sie mit der Aktion <em>Garnison</em> um.",
     "<b>Fahrzeugservice</b>, solange ein Wächter lebt: Das Treibstofflager betankt verbündete Fahrzeuge kostenlos; die Werkstätten reparieren (Hubschrauber eingeschlossen) und munitionieren sie gegen Vorräte auf, die nur abgezogen werden, wenn das Fahrzeug wirklich Lebenspunkte zurückgewinnt. Ein brennendes Fahrzeug wird nicht repariert.",
-    "<b>Golden Shovel</b> in den US- und USSR-Arsenalen, ab dem Rang Sergeant.",
+    "<b>Goldene Schaufel</b> in den US- und USSR-Arsenalen, ab dem Rang Sergeant.",
     "Nur mit INDFORGE - Conflict PvE: Eroberung per Treibstoff, Vorräte vom Generator und feindliche Sabotage."
   ],
   "m.enhanced-compositions.admin": [
@@ -970,6 +970,9 @@
     "<b>Am Boden</b> wächst das Team mit der Zahl der Spieler in der Nähe. Es jagt dich, patrouilliert um deine letzte bekannte Position, geht dann zurück und zieht ab. Es landet nie in einer Basis, die du hältst."
   ],
   "m.enhanced-compositions.new": [
+    "<b>Version 1.2.1, in deiner Sprache:</b> Die Goldene Schaufel, der Generator, der Garnisonsschalter, die Militärkisten und die Gebäudenamen folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
+    "<b>Game Master:</b> Alle 33 Militärkisten (23 Einzelkisten und 10 Stapel) stehen jetzt auch im Reiter Objekte, statt nur einer einzigen.",
+    "<b>Server-Admins:</b> nichts zu tun. In <code>Garrison.json</code> werden die ursprünglichen englischen Texte des Garnisonsschalters für jeden Spieler übersetzt; selbst geschriebene Texte bleiben, wie sie sind.",
     "<b>INDFORGE-Militärkisten:</b> 23 Einzelkisten (Waffen, Munition, Werfer, Sprengstoffe, Ausrüstung, Sanitätsmaterial, Fahrzeug-Gadgets) und 10 Stapel, für US, USSR, FIA und Zivilisten. Jede behält die Funktionen der Vanilla-Kiste, auf der sie basiert. Alle sind im Game Master verfügbar.",
     "<b>Unsere Kisten in jeder EC-Komposition</b> (Spawn-Camps, Arsenal-Unterstände, Kommando- und Sanitätszelte, FIA-Hütten), anstelle der Vanilla-Arsenalkisten, an derselben Stelle und im selben Winkel. Die Vanilla-Kisten selbst werden nicht verändert.",
     "<b>Small Ammunition Supply Point</b> US/USSR (früher Small Ammo Storage, WIP) ist jetzt nutzbar: Im Game Master platziert oder in Conflict gebaut, kommt es mit seinem Munitionsschild, seinem Boden und seinem Unterstand, statt leer zu erscheinen. Es steht direkt nach dem Vanilla-Depot derselben Fraktion in der Liste.",

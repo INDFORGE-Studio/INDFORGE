@@ -420,7 +420,7 @@
     "<b>Nowoczesne AI US</b> w MultiCam; wrogowie z pasującym kamuflażem i czerwonymi opaskami; spadochroniarze Spetsnaz w czerni i A-TACS.",
     "<b>C-RAM</b> zwalczający wszystkie zagrożenia, z syreną ataku (tylko Main Base).",
     "<b>Rangi zapisywane</b> między restartami serwera i misji.",
-    "<b>Pełny arsenał US:</b> wracają przedmioty z naszych modów, które WCS pomija. Arsenał i zestawy odblokowane na każdej randze, z wyjątkiem Golden Shovel (Sergeant).",
+    "<b>Pełny arsenał US:</b> wracają przedmioty z naszych modów, które WCS pomija. Arsenał i zestawy odblokowane na każdej randze, z wyjątkiem Złotej łopaty (Sergeant).",
     "<b>Łopata ścina drzewa</b>, nie tylko krzaki, a pniaki są usuwane.",
     "<b>Znaczniki sojuszników:</b> ikony nad sojusznikami (50 m, 300 m przez optykę), członkowie drużyny w kolorze zespołu, nazwy z bliska.",
     "<b>Spójne koszty garażu i lądowiska:</b> lepszy pojazd nigdy nie kosztuje mniej zaopatrzenia, XP ani rangi.",
@@ -434,7 +434,7 @@
     "<b>Nasze własne niebo</b>, zbudowane wyłącznie z plików gry: prawdziwe noce z gry, a noktowizja znów działa. Przez opuszczoną noktowizję z naszych błyskawic zostaje tylko dźwięk.",
     "<b>Lepiej wyposażone AI:</b> magazynki ze smugaczami, nowoczesna broń RHS i WCS, minimalny ekwipunek, granaty dymne tylko dla medyków i dowódców. Wrodzy grenadierzy noszą strzelbę MM Vepr-12, dostępną też w arsenale US.",
     "<b>Zbudowany radar i zakłócacz są sabotowane zamiast niszczone:</b> dymią i przestają działać, dopóki nie naprawisz ich kluczem (8 s).",
-    "<b>Budowanie:</b> koniec ze straconymi uderzeniami łopaty, a małe kompozycje wymagają dwóch uderzeń, z Golden Shovel jednego. Oczyszczony przez ciebie punkt zaopatrzenia pozostaje oczyszczony, także po restarcie serwera.",
+    "<b>Budowanie:</b> koniec ze straconymi uderzeniami łopaty, a małe kompozycje wymagają dwóch uderzeń, ze Złotą łopatą jednego. Oczyszczony przez ciebie punkt zaopatrzenia pozostaje oczyszczony, także po restarcie serwera.",
     "<b>Wersja 2.3.1:</b> WCS_ATV, quad z WCS, w garażu US; ACE Wirecutters Dev zastępuje Wirecutters 2.",
     "<b>Wersja 2.3.2, w twoim języku:</b> wszystkie teksty INDFORGE w misji są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
     "<b>Sojusznicze dowództwo odpowiada przez radio:</b> głos dowódcy, sygnał radiowy i panel radiowy przy każdym przyjętym lub odrzuconym wezwaniu oraz ostrzeżenie, zanim własny ogień spadnie blisko ciebie. Aby słyszeć głos, potrzebujesz AN/PRC-152; pisemna odpowiedź przychodzi zawsze.",
@@ -465,7 +465,7 @@
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): ciężarówki startowe Geranów, ciężarówka z dronami FP-1",
     "<b>Pakiet WCS</b>: poprawki arsenału i pojazdów",
     "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) i inne mody z przedmiotami: z powrotem w arsenale US",
-    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): przejęcie generatora, garnizony, Golden Shovel, szybsza budowa"
+    "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): przejęcie generatora, garnizony, Złota łopata, szybsza budowa"
   ],
   "m.conflict-pve.builtin_h": "Wbudowane (już niewymagane)",
   "m.conflict-pve.builtin": [
@@ -538,9 +538,9 @@
     "<b>Generator dowództwa FIA.</b> Zaczyna niesprawny i bez paliwa, nie można go zniszczyć. Napraw go kluczem (8 s, dowolna frakcja), napełnij kanistrem: działa, aż zbiornik się opróżni. Skrzynia w każdym dowództwie z generatorem zawiera klucz i kanister.",
     "<b>Akcje dowódcy</b> zgrupowane na stole dowództwa, obok panelu budowy: logistyka, wsparcie bojowe i budowa.",
     "<b>Garnizony.</b> Koszary: 5 patrolujących żołnierzy plus pełna lista jednostek. Zbrojownia, warsztaty pojazdów i skład paliwa: zespół dwuosobowy. Antena: dwuosobowy zespół rozpoznawczy.",
-    "<b>Zasady garnizonu.</b> Pierwsza grupa jest darmowa. Zniszczona grupa wraca po 10 minutach, jeśli pozwala na to zaopatrzenie i nie ma w pobliżu wroga. Nie można jej rekrutować ani zapisywać. Corporal i wyżsi włączają ją akcją <em>Garrison</em>.",
+    "<b>Zasady garnizonu.</b> Pierwsza grupa jest darmowa. Zniszczona grupa wraca po 10 minutach, jeśli pozwala na to zaopatrzenie i nie ma w pobliżu wroga. Nie można jej rekrutować ani zapisywać. Corporal i wyżsi włączają ją akcją <em>Garnizon</em>.",
     "<b>Serwis pojazdów</b>, dopóki żyje strażnik: skład paliwa tankuje sojusznicze pojazdy za darmo; warsztaty naprawiają je (także śmigłowce) i przezbrajają za zaopatrzenie, pobierane tylko wtedy, gdy pojazd naprawdę odzyskuje wytrzymałość. Płonący pojazd nie jest naprawiany.",
-    "<b>Golden Shovel</b> w arsenałach US i USSR, od rangi Sergeant.",
+    "<b>Złota łopata</b> w arsenałach US i USSR, od rangi Sergeant.",
     "Tylko z INDFORGE - Conflict PvE: przejęcie za pomocą paliwa, zaopatrzenie z generatora i sabotaż wroga."
   ],
   "m.enhanced-compositions.admin": [
@@ -970,6 +970,9 @@
     "<b>Na ziemi</b> zespół rośnie wraz z liczbą pobliskich graczy. Poluje na ciebie, patroluje wokół twojej ostatniej znanej pozycji, po czym wraca pieszo i odchodzi. Nigdy nie ląduje w bazie, którą trzymasz."
   ],
   "m.enhanced-compositions.new": [
+    "<b>Wersja 1.2.1, w twoim języku:</b> złota łopata, agregat, przełącznik garnizonu, skrzynie wojskowe i nazwy budynków są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
+    "<b>Game Master:</b> wszystkie 33 skrzynie wojskowe (23 pojedyncze i 10 stosów) są teraz także w zakładce Obiekty, a nie tylko jedna z nich.",
+    "<b>Administratorzy serwerów:</b> nic nie trzeba robić. W <code>Garrison.json</code> oryginalne angielskie teksty przełącznika garnizonu są tłumaczone dla każdego gracza; teksty napisane przez ciebie pozostają bez zmian.",
     "<b>Skrzynie wojskowe INDFORGE:</b> 23 pojedyncze skrzynie (broń, amunicja, wyrzutnie, materiały wybuchowe, wyposażenie, sprzęt medyczny, gadżety do pojazdów) i 10 stosów, dla US, USSR, FIA i cywilów. Każda zachowuje funkcje skrzyni vanilla, na której się opiera. Wszystkie są dostępne w trybie Game Master.",
     "<b>Nasze skrzynie w każdej kompozycji EC</b> (obozy odrodzenia, schrony arsenału, namioty dowodzenia i medyczne, chaty FIA), zamiast skrzyń arsenału vanilla, w tym samym miejscu i pod tym samym kątem. Same skrzynie vanilla nie są zmieniane.",
     "<b>Small Ammunition Supply Point</b> US/USSR (dawniej Small Ammo Storage, WIP) nadaje się teraz do użytku: postawiony w trybie Game Master lub zbudowany w Conflict, ma swój znak amunicji, podłoże i schron, zamiast być pusty. Na liście znajduje się zaraz po magazynie vanilla tej samej frakcji.",
