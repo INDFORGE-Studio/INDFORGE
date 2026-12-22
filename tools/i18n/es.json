@@ -685,7 +685,7 @@
   ],
   "m.rcd-wcs.f": [
     "Dron FPV-RPG (125), dron FPV (100), dron lanzador (75), dron de reconocimiento (50), baterías (2), controlador y gafas (0): Corporal.",
-    "Bolsa inhibidora (100): Private. Antena de dron de largo alcance (200): Sergeant. Estación de mando de drones (300): Lieutenant.",
+    "Mochila inhibidora (100): Private. Antena de dron de largo alcance (200): Sergeant. Estación de mando de drones (300): Lieutenant.",
     "<b>Inhibidor de radar TPN-19</b>, construible en bases Conflict por US, USSR o FIA (coste 300): inhibe los drones a menos de 250 m en cuanto se construye. Interruptor ON/OFF en la manilla de la puerta lateral, utilizable por cualquiera. Los sonidos del generador siguen su estado. También disponible para Game Masters.",
     "<b>Amigo o enemigo:</b> un inhibidor nunca corta los drones de su propio bando ni de los aliados. Llevado, portado o integrado en una base, toma ese bando; dejado en el suelo o sin su base, conserva el último bando que tuvo, o si no el de la base donde se encuentra. Un inhibidor sin ningún bando se apaga.",
     "Controlador de dron en la ranura de arma secundaria; se puede llevar una máscara con las gafas de dron."
@@ -985,5 +985,10 @@
   "cmd.paradrop": "Incursiones en helicóptero del cuartel general enemigo: status (incursiones en curso, hombres fuera, en tierra o perdidos), on, off (ninguna incursión nueva), clear (termina las incursiones en curso y retira al instante sus helicópteros y sus hombres), o here: una incursión sobre la propia posición del admin, para pruebas. Opcional: un nombre de helicóptero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), y para (salto en paracaídas) o land (aterrizaje de asalto).",
   "cfg.attackheli": "Nuevo en Conflict PvE 2.3.0: el helicóptero de ataque enemigo, que sustituye a las oleadas de MBS. Cuándo viene, dónde patrulla, su tripulación, su vuelo y sus restos. Se lee una vez en cada arranque del servidor.",
   "cfg.paradrop": "Nuevo en Conflict PvE 2.3.0: las incursiones en helicóptero del cuartel general enemigo, en paracaídas o con aterrizaje de asalto. Sustituyen a los lanzamientos de AI Airborne. El tamaño y el uniforme del equipo se ajustan en <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando de administración: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Helicópteros enemigos"
+  "intel.heli": "Helicópteros enemigos",
+  "m.rcd-wcs.new": [
+    "<b>Versión 1.0.5, en tu idioma:</b> el Inhibidor de drones (nombre y descripción), su interruptor, la mochila inhibidora y las gafas para drones siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado. Los drones, el controlador, la antena y las baterías conservan los nombres del mod original, Realistic Combat Drones.",
+    "<b>Game Master:</b> el Inhibidor de drones aparece ahora también entre las composiciones, junto a los demás edificios de base.",
+    "<b>Administradores de servidor:</b> nada que hacer. Ninguna dependencia nueva, ningún ajuste nuevo."
+  ]
 }

@@ -685,7 +685,7 @@
   ],
   "m.rcd-wcs.f": [
     "Dron FPV-RPG (125), dron FPV (100), dron zrzutowy (75), dron rozpoznawczy (50), baterie (2), kontroler i gogle (0): Corporal.",
-    "Torba zakłócacza (100): Private. Antena dronowa dalekiego zasięgu (200): Sergeant. Stacja dowodzenia dronami (300): Lieutenant.",
+    "Plecak zagłuszający (100): Private. Antena dronowa dalekiego zasięgu (200): Sergeant. Stacja dowodzenia dronami (300): Lieutenant.",
     "<b>Zakłócacz radarowy TPN-19</b>, budowalny w bazach Conflict przez US, USSR lub FIA (koszt 300): zakłóca drony w promieniu 250 m od razu po zbudowaniu. Przełącznik ON/OFF na klamce bocznych drzwi, dostępny dla każdego. Dźwięki generatora odpowiadają jego stanowi. Dostępny także dla Game Masterów.",
     "<b>Swój czy wróg:</b> zakłócacz nigdy nie odcina dronów własnej strony i sojuszników. Noszony, przenoszony lub wbudowany w bazę przyjmuje tę stronę; pozostawiony na ziemi lub bez swojej bazy zachowuje ostatnią stronę, jaką miał, a w przeciwnym razie stronę bazy, w której się znajduje. Zakłócacz bez żadnej strony wyłącza się.",
     "Kontroler drona w gnieździe broni dodatkowej; maskę można nosić razem z goglami dronowymi."
@@ -985,5 +985,10 @@
   "cmd.paradrop": "Rajdy śmigłowcowe dowództwa wroga: status (trwające rajdy, żołnierze, którzy wysiedli, wylądowali lub przepadli), on, off (żadnego nowego rajdu), clear (kończy trwające rajdy i od razu usuwa ich śmigłowce i żołnierzy) lub here: rajd na pozycję admina, do testów. Opcjonalnie: nazwa śmigłowca (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) oraz para (skok ze spadochronem) lub land (lądowanie szturmowe).",
   "cfg.attackheli": "Nowość w Conflict PvE 2.3.0: wrogi śmigłowiec szturmowy, który zastępuje fale MBS. Kiedy przylatuje, gdzie patroluje, jego załoga, lot i wrak. Odczytywany raz przy każdym starcie serwera.",
   "cfg.paradrop": "Nowość w Conflict PvE 2.3.0: rajdy śmigłowcowe dowództwa wroga, na spadochronach lub z lądowaniem szturmowym. Zastępują zrzuty AI Airborne. Wielkość i wyposażenie zespołu ustawia się w <code>$profile:INDFORGE_HunterSize/config.json</code>. Polecenie admina: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Wrogie śmigłowce"
+  "intel.heli": "Wrogie śmigłowce",
+  "m.rcd-wcs.new": [
+    "<b>Wersja 1.0.5, w twoim języku:</b> Zagłuszarka dronów (nazwa i opis), jej włącznik, plecak zagłuszający i gogle do drona są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym. Drony, kontroler, antena i baterie zachowują nazwy z oryginalnego moda Realistic Combat Drones.",
+    "<b>Game Master:</b> Zagłuszarka dronów jest teraz także na liście kompozycji, obok innych budynków bazy.",
+    "<b>Administratorzy serwerów:</b> nic nie trzeba robić. Żadnej nowej zależności, żadnego nowego ustawienia."
+  ]
 }

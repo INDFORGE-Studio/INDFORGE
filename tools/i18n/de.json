@@ -685,7 +685,7 @@
   ],
   "m.rcd-wcs.f": [
     "FPV-RPG-Drohne (125), FPV-Drohne (100), Abwurfdrohne (75), Aufklärungsdrohne (50), Akkus (2), Controller und Brille (0): Corporal.",
-    "Störsender-Tasche (100): Private. Drohnen-Langstreckenantenne (200): Sergeant. Drohnen-Kommandostation (300): Lieutenant.",
+    "Störsender-Rucksack (100): Private. Drohnen-Langstreckenantenne (200): Sergeant. Drohnen-Kommandostation (300): Lieutenant.",
     "<b>Radarstörsender TPN-19</b>, in Conflict-Basen von US, USSR oder FIA baubar (Kosten 300): stört Drohnen im Umkreis von 250 m, sobald er gebaut ist. EIN/AUS-Schalter am Türgriff an der Seite, von jedem bedienbar. Generatorgeräusche folgen seinem Zustand. Auch für Game Master verfügbar.",
     "<b>Freund oder Feind:</b> Ein Störsender kappt nie die Drohnen der eigenen Seite und der Verbündeten. Getragen, mitgeführt oder in eine Basis eingebaut, übernimmt er diese Seite; am Boden abgelegt oder ohne seine Basis behält er die letzte Seite, die er hatte, sonst die der Basis, in der er steht. Ein Störsender ganz ohne Seite schaltet sich ab.",
     "Drohnen-Controller im Slot der Sekundärwaffe; zur Drohnenbrille kann eine Maske getragen werden."
@@ -985,5 +985,10 @@
   "cmd.paradrop": "Luftlandeangriffe des feindlichen HQ per Hubschrauber: status (laufende Angriffe, ausgestiegene, gelandete oder verlorene Soldaten), on, off (kein neuer Angriff), clear (beendet die laufenden Angriffe und entfernt ihre Hubschrauber und Soldaten sofort) oder here: ein Angriff auf die Position des Admins, zum Testen. Optional: ein Hubschraubername (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) und para (Fallschirmabsprung) oder land (Sturmlandung).",
   "cfg.attackheli": "Neu in Conflict PvE 2.3.0: der feindliche Kampfhubschrauber, der die MBS-Wellen ersetzt. Wann er kommt, wo er patrouilliert, seine Besatzung, sein Flug und sein Wrack. Wird einmal bei jedem Serverstart gelesen.",
   "cfg.paradrop": "Neu in Conflict PvE 2.3.0: die Luftlandeangriffe des feindlichen HQ per Hubschrauber, mit Fallschirm oder Sturmlandung. Sie ersetzen die Absetzungen von AI Airborne. Stärke und Ausrüstung des Teams werden in <code>$profile:INDFORGE_HunterSize/config.json</code> eingestellt. Admin-Befehl: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Feindliche Hubschrauber"
+  "intel.heli": "Feindliche Hubschrauber",
+  "m.rcd-wcs.new": [
+    "<b>Version 1.0.5, in deiner Sprache:</b> Der Drohnen-Störsender (Name und Beschreibung), sein Schalter, der Störsender-Rucksack und die Drohnenbrille folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch. Drohnen, Controller, Antenne und Batterien behalten die Namen der Original-Mod Realistic Combat Drones.",
+    "<b>Game Master:</b> Der Drohnen-Störsender steht jetzt auch bei den Kompositionen, neben den anderen Basisgebäuden.",
+    "<b>Server-Admins:</b> nichts zu tun. Keine neue Abhängigkeit, keine neue Einstellung."
+  ]
 }

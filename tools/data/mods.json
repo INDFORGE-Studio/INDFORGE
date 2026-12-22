@@ -1491,10 +1491,10 @@
    "title": "Enhanced Compositions",
    "workshop": true,
    "name": "Enhanced Compositions",
-   "version": "1.2.0",
-   "size": 59979165,
+   "version": "1.2.1",
+   "size": 59997093,
    "created": "2025-08-19",
-   "updated": "2026-12-19",
+   "updated": "2026-12-22",
    "game": "1.9.0.42",
    "license": "Arma Public License (APL)",
    "author": "INDFORGE Studio",
@@ -1509,6 +1509,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "1.2.1",
+     "2026-12-22"
+    ],
     [
      "1.2.0",
      "2026-12-19"
@@ -1558,7 +1562,7 @@
      "2026-07-27"
     ]
    ],
-   "changelog": "V1.2.0 INDFORGE MILITARY CASES AND FIELD DESK\n\n- New: INDFORGE military cases. 23 single cases (weapons, ammunition, launchers, explosives, equipment, medical, vehicle gadgets) and 10 stacks, for US, USSR, FIA and civilians. Each one keeps the functions of the vanilla box it is based on. All are available in the Game Master.\n- Our cases replace the vanilla arsenal boxes in every EC composition (spawn camps, arsenal shelters, command and medical tents, FIA cabins), at the same place and angle. The vanilla boxes themselves are not changed.\n- Small Ammo Storage US/USSR is now usable: placed in the Game Master or built in Conflict, it comes with its ammo sign, ground and shelter instead of appearing empty. New name: \"Small Ammunition Supply Point\". It is listed right after the vanilla depot of the same faction.\n- Each buildable EC composition now has its own build outline, sized like Bohemia's, instead of the default 7.5 m circle.\n- Grass no longer grows through our cases and stacks.\n- New dependency: \"Sample Mod - New Prop\" by Bohemia Interactive. Its portable field desk now stands in the FIA headquarters tents and in the US and FIA spawn camps, with the radio, lamp and ashtray on top. Its drawers open with animation and sound (visual only, not shared in multiplayer).\n- Fix: deleting an EC composition no longer leaves objects on the ground (spawn camp bottles, flag pole and flag, items of the FIA headquarters with generator). In Conflict, a supply crate may still appear in its place: it is the vanilla refund, as with vanilla compositions.\n\nCredits: \"Military case\" 3D model by diaspora (https://sketchfab.com/3d-models/military-case-96d338e7664741379e7ce7fcd216b3ae), CC BY 4.0, modified by INDFORGE Studio (full list of changes on our website).",
+   "changelog": "V1.2.1 ENHANCED COMPOSITIONS SPEAKS YOUR LANGUAGE\n\n- Every text of the mod is now translated into the 13 languages of Arma Reforger: English, French, Italian, German, Spanish, Czech, Polish, Russian, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Ukrainian.\n- Translated: the golden shovel, the generator, the garrison switch, the military cases and the building names. The mod follows the language set in your game.\n- Game Master: all 33 military cases are now listed in the Objects tab too, instead of only one of them.\n- Clearer English names: \"Industrial Lamp (red light)\", \"Window Bars, Cabin (FIA)\", \"Sign - Command Post (FIA)\" and \"Repair Tool\" on the case that holds one.\n\nServer admins:\n- $profile:EnhancedCompositions/Garrison.json: nothing to do. If \"ActionNameOn\" and \"ActionNameOff\" still hold the original English texts, each player now reads them in his own language. If you wrote your own texts, they are kept as they are.\n- No new dependency, no new setting.\n\nFound a wrong word in your language? Tell us, we will fix it.",
    "scenarios": [],
    "direct": [
     {
@@ -3312,10 +3316,10 @@
    "title": "Realistic Combat Drones - WCS",
    "workshop": true,
    "name": "Realistic Combat Drones - WCS",
-   "version": "1.0.4",
-   "size": 567435,
+   "version": "1.0.5",
+   "size": 574978,
    "created": "2025-07-08",
-   "updated": "2026-11-27",
+   "updated": "2026-12-22",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -3330,6 +3334,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "1.0.5",
+     "2026-12-22"
+    ],
     [
      "1.0.4",
      "2026-11-27"
@@ -3375,7 +3383,7 @@
      "2026-04-09"
     ]
    ],
-   "changelog": "- Fixed: a built or dropped drone jammer no longer jams its own side's drones (it keeps the side of its builder or carrier, else the base it stands in).",
+   "changelog": "V1.0.5 THE DRONE JAMMER SPEAKS YOUR LANGUAGE\n\n- Our own texts are now translated into the 13 languages of Arma Reforger: English, French, Italian, German, Spanish, Czech, Polish, Russian, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Ukrainian.\n- Translated: the buildable Drone Jammer (name and description), its on/off switch, the jammer backpack and the drone goggles. The mod follows the language set in your game.\n- Game Master: the Drone Jammer is now also listed with the compositions, next to the other base buildings.\n- The drones, controller, antenna and batteries keep the names given by the original mod, Realistic Combat Drones.\n\nServer admins: nothing to do. No new dependency, no new setting.\n\nFound a wrong word in your language? Tell us, we will fix it.",
    "scenarios": [],
    "direct": [
     {
@@ -3864,5 +3872,5 @@
    }
   }
  ],
- "stats_date": "2026-12-22"
+ "stats_date": "2026-12-23"
 }

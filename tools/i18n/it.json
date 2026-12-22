@@ -685,7 +685,7 @@
   ],
   "m.rcd-wcs.f": [
     "Drone FPV-RPG (125), drone FPV (100), drone sganciatore (75), drone da ricognizione (50), batterie (2), controller e visore (0): Corporal.",
-    "Borsa jammer (100): Private. Antenna drone a lungo raggio (200): Sergeant. Stazione di comando droni (300): Lieutenant.",
+    "Zaino disturbatore (100): Private. Antenna drone a lungo raggio (200): Sergeant. Stazione di comando droni (300): Lieutenant.",
     "<b>Jammer radar TPN-19</b>, costruibile nelle basi Conflict da US, USSR o FIA (costo 300): disturba i droni entro 250 m non appena è costruito. Interruttore ON/OFF sulla maniglia della portiera laterale, utilizzabile da chiunque. I suoni del generatore seguono il suo stato. Disponibile anche per i Game Master.",
     "<b>Amico o nemico:</b> un jammer non blocca mai i droni del proprio schieramento e degli alleati. Indossato, trasportato o costruito in una base, prende quello schieramento; lasciato a terra o rimasto senza la sua base, mantiene l'ultimo schieramento che aveva, altrimenti quello della base in cui si trova. Un jammer senza alcuno schieramento si spegne.",
     "Controller drone nello slot dell'arma secondaria; si può indossare una maschera insieme al visore drone."
@@ -985,5 +985,10 @@
   "cmd.paradrop": "Raid in elicottero del QG nemico: status (raid in corso, uomini usciti, atterrati o persi), on, off (nessun nuovo raid), clear (termina i raid in corso e ne rimuove subito elicotteri e uomini), oppure here: un raid sulla posizione dell'admin, per i test. Facoltativi: un nome di elicottero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) e para (lancio con paracadute) o land (atterraggio d'assalto).",
   "cfg.attackheli": "Nuovo in Conflict PvE 2.3.0: l'elicottero d'attacco nemico, che sostituisce le ondate di MBS. Quando arriva, dove pattuglia, il suo equipaggio, il suo volo e il suo relitto. Letto una volta a ogni avvio del server.",
   "cfg.paradrop": "Nuovo in Conflict PvE 2.3.0: i raid in elicottero del QG nemico, con paracadute o con atterraggio d'assalto. Sostituiscono i lanci di AI Airborne. La dimensione e la tenuta della squadra si impostano in <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando admin: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Elicotteri nemici"
+  "intel.heli": "Elicotteri nemici",
+  "m.rcd-wcs.new": [
+    "<b>Versione 1.0.5, nella tua lingua:</b> il Disturbatore di droni (nome e descrizione), il suo interruttore, lo zaino disturbatore e il visore per droni seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato. I droni, il controller, l'antenna e le batterie mantengono i nomi della mod originale, Realistic Combat Drones.",
+    "<b>Game Master:</b> il Disturbatore di droni è ora elencato anche tra le composizioni, accanto agli altri edifici della base.",
+    "<b>Amministratori di server:</b> niente da fare. Nessuna nuova dipendenza, nessuna nuova impostazione."
+  ]
 }

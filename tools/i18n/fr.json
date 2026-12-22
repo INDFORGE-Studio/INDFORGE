@@ -985,5 +985,10 @@
   "cmd.paradrop": "Raids héliportés de l'état-major ennemi : status (raids en cours, hommes sortis, posés ou perdus), on, off (plus de nouveau raid), clear (met fin aux raids en cours et retire aussitôt leurs hélicoptères et leurs hommes), ou here : un raid sur la position de l'admin, pour les tests. En option : un nom d'hélicoptère (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), et para (saut en parachute) ou land (posé d'assaut).",
   "cfg.attackheli": "Nouveau dans Conflict PvE 2.3.0 : l'hélicoptère d'attaque ennemi, qui remplace les vagues de MBS. Quand il vient, où il patrouille, son équipage, son vol et son épave. Lu une fois à chaque démarrage du serveur.",
   "cfg.paradrop": "Nouveau dans Conflict PvE 2.3.0 : les raids héliportés de l'état-major ennemi, en parachute ou en posé d'assaut. Ils remplacent les largages d'AI Airborne. La taille et la tenue de l'équipe se règlent dans <code>$profile:INDFORGE_HunterSize/config.json</code>. Commande admin : <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Hélicoptères ennemis"
+  "intel.heli": "Hélicoptères ennemis",
+  "m.rcd-wcs.new": [
+    "<b>Version 1.0.5, dans votre langue :</b> le Brouilleur de drones (nom et description), son interrupteur, le sac brouilleur et les lunettes de drone suivent la langue de votre jeu, dans les 13 langues d'Arma Reforger : anglais, français, allemand, espagnol, italien, polonais, tchèque, russe, ukrainien, portugais du Brésil, japonais, coréen et chinois simplifié. Les drones, le contrôleur, l'antenne et les batteries gardent les noms du mod d'origine, Realistic Combat Drones.",
+    "<b>Game Master :</b> le Brouilleur de drones figure maintenant aussi parmi les compositions, à côté des autres bâtiments de base.",
+    "<b>Admins :</b> rien à faire. Aucune nouvelle dépendance, aucun nouveau réglage."
+  ]
 }

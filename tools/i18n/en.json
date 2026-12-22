@@ -685,7 +685,7 @@
   ],
   "m.rcd-wcs.f": [
     "FPV-RPG drone (125), FPV drone (100), dropper drone (75), recon drone (50), batteries (2), controller and goggles (0): Corporal.",
-    "Jammer bag (100): Private. Long-range drone antenna (200): Sergeant. Drone command station (300): Lieutenant.",
+    "Jammer backpack (100): Private. Long-range drone antenna (200): Sergeant. Drone command station (300): Lieutenant.",
     "<b>TPN-19 radar jammer</b>, buildable in Conflict bases by US, USSR or FIA (cost 300): jams drones within 250 m as soon as it is built. ON/OFF switch on the side door handle, usable by anyone. Generator sounds follow its state. Also available to Game Masters.",
     "<b>Friend or foe:</b> a jammer never cuts the drones of its own side and allies. Worn, carried or built into a base, it takes that side; dropped on the ground or left without its base, it keeps the last side it had, else the side of the base it stands in. A jammer with no side at all switches off.",
     "Drone controller in the secondary weapon slot; a mask can be worn with drone goggles."
@@ -985,5 +985,10 @@
   "cmd.paradrop": "Helicopter raids of the enemy HQ: status (raids under way, men out, landed or lost), on, off (no new raid), clear (ends the raids under way and removes their helicopters and men at once), or here: a raid on the admin's own position, for tests. Optional: a helicopter name (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), and para (parachute jump) or land (assault landing).",
   "cfg.attackheli": "New in Conflict PvE 2.3.0: the enemy attack helicopter, which replaces the MBS waves. When it comes, where it patrols, its crew, its flight and its wreck. Read once at each server start.",
   "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. They replace the drops of AI Airborne. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
-  "intel.heli": "Enemy helicopters"
+  "intel.heli": "Enemy helicopters",
+  "m.rcd-wcs.new": [
+    "<b>Version 1.0.5, in your language:</b> the Drone Jammer (name and description), its on/off switch, the jammer backpack and the drone goggles follow the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese. The drones, controller, antenna and batteries keep the names of the original mod, Realistic Combat Drones.",
+    "<b>Game Master:</b> the Drone Jammer is now also listed with the compositions, next to the other base buildings.",
+    "<b>Server admins:</b> nothing to do. No new dependency, no new setting."
+  ]
 }
