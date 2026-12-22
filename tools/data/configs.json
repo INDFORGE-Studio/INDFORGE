@@ -103,6 +103,11 @@
     "key": "SleepMaxSeconds",
     "value": "900",
     "help": "Seconds, between SleepMinSeconds and 7200. A sleeping counter-attack wakes after this long even when the map is full, so an enemy recapture is delayed, never blocked"
+   },
+   {
+    "key": "ClearedSupplyPointsStayClear",
+    "value": "true",
+    "help": "true: once players have killed every soldier of the group guarding a ConflictPVERemixed supply point, that point sends no new group, after a restart too. false gives back CPR's endless new groups at supply points. Applies whatever Enabled says"
    }
   ]
  },
@@ -272,18 +277,28 @@
     "help": "Thermal sights see through light fog, hardly through thick fog: the fog level (0 to 1) is raised to this power. 1: like the eye"
    },
    {
+    "key": "ShotgunMaxRange",
+    "value": "50.0",
+    "help": "A shotgun fires only at targets within this range, in metres. Further away it takes cover under fire and closes in. 0: no limit"
+   },
+   {
+    "key": "ShotgunWords",
+    "value": "[\"vepr-12\", \"vepr12\"]",
+    "help": "Words of a weapon prefab name, in lower case, that make it a shotgun"
+   },
+   {
     "key": "DefaultLevel",
     "value": "\"Grunt\"",
     "help": null
    },
    {
     "key": "Weather",
-    "value": "[\"Clear=1\", \"Cloudy=0.95\", \"Overcast=0.85\", \"Rainy=0.8\", \"Foggy=0.85\", \"Thunder=0.8\", \"\u2026",
+    "value": "[\"Clear=1\", \"Cloudy=0.95\", \"Overcast=0.85\", \"Rainy=0.8\", \"Foggy=0.85\", \"Thunder=0.8\", \"…",
     "help": null
    },
    {
     "key": "AssignPrefab",
-    "value": "[\"Overwatch=Overwatch\", \"Spetsnaz=Operator\", \"KLMK=Operator\", \"Recon=Operator\", \"INDF_U\u2026",
+    "value": "[\"Overwatch=Overwatch\", \"Spetsnaz=Operator\", \"KLMK=Operator\", \"Recon=Operator\", \"INDF_U…",
     "help": null
    },
    {
@@ -298,7 +313,7 @@
    },
    {
     "key": "Levels",
-    "value": "{\"Boot\": {\"RangeStand\": 275, \"RangeCrouch\": 165, \"RangeProne\": 90, \"RangeMin\": 40.0, \"M\u2026",
+    "value": "{\"Boot\": {\"RangeStand\": 275, \"RangeCrouch\": 165, \"RangeProne\": 90, \"RangeMin\": 40.0, \"M…",
     "help": null
    }
   ]
@@ -390,7 +405,7 @@
    },
    {
     "key": "Calls",
-    "value": "{\"AirStrike\": {\"Title\": \"Air strike\", \"Enabled\": true, \"Prefab\": \"{8E56F95CC9D35455}Pre\u2026",
+    "value": "{\"AirStrike\": {\"Title\": \"Air strike\", \"Enabled\": true, \"Prefab\": \"{8E56F95CC9D35455}Pre…",
     "help": null
    }
   ]
@@ -407,13 +422,278 @@
    },
    {
     "key": "Points",
-    "value": "{\"StPierreHarbourVicFIA2\": {\"Factions\": [\"CIV\"], \"FollowBaseOwner\": true, \"BaseRadius\":\u2026",
+    "value": "{\"StPierreHarbourVicFIA2\": {\"Factions\": [\"CIV\"], \"FollowBaseOwner\": true, \"BaseRadius\":…",
     "help": "Per point. Factions: faction keys whose vehicle catalogs the point draws from (filtered by the labels of the point in the world layer). FollowBaseOwner: true, the point draws instead from the catalogs of the side that holds the nearest Conflict base (radio relays aside) within BaseRadius metres (OwnerCatalogs below), so a captured base changes the vehicle that comes next; a nearest base with no owner, or none that near, gives Factions (St Pierre harbour: CIV, the civilian helicopters). A vehicle already parked stays until it is gone (taken, destroyed, or despawned with the players away). Armed: none (armed vehicles never), allowed (armed and unarmed), only (armed only)"
    },
    {
     "key": "OwnerCatalogs",
     "value": "{\"US\": [\"US\"], \"USSR\": [\"USSR\"], \"FIA\": [\"USSR\"]}",
     "help": "For a point with FollowBaseOwner: faction key of the base owner -> faction keys of the vehicle catalogs it gives (an owner not listed gives its own catalog). The FIA catalog has no helicopter"
+   }
+  ]
+ },
+ {
+  "profile": "$profile:INDFORGE_AttackHeli/config.json",
+  "mod": "conflict-pve",
+  "readme": "INDFORGE attack helicopter (scripts/Game/AI/AttackHeli, from INDFORGE - AI Framework). Keys starting with '_' are help texts: the mod never reads them. Only edit the values. The file is read once per server start: restart the server (or Workbench) after a change. Without this file, or for a missing key, the code uses its defaults, which are the values below. 'Default' = that code value. A prefab reference is '{GUID}path': GUID and path must belong to the same prefab.",
+  "rows": [
+   {
+    "key": "AttackHeli",
+    "value": null,
+    "help": null,
+    "group": true
+   },
+   {
+    "key": "AttackHeli.Enabled",
+    "value": "true",
+    "help": "true = an enemy attack helicopter patrols near the biggest group of players from time to time, false = never. Default true."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics",
+    "value": null,
+    "help": "When a helicopter is spawned.",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.MinIntervalSeconds",
+    "value": "300",
+    "help": "Minimum wait (seconds) between two spawn attempts; a random delay between Min and Max is drawn after each attempt, also after an attempt the weather cancels. The first attempt comes about 10 s after the first player joins. Default 300."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.MaxIntervalSeconds",
+    "value": "600",
+    "help": "Maximum wait (seconds) between two spawn attempts. Below MinIntervalSeconds it is raised to it. Default 600."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.MinimumPlayersToActivate",
+    "value": "1",
+    "help": "No helicopter spawns while fewer players than this are connected. Default 1."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.MaxActiveHelicopters",
+    "value": "1",
+    "help": "Most helicopters alive at the same time. Keep 1: the flight has no collision avoidance between helicopters. A destroyed helicopter keeps its slot until WreckageLifetimeSeconds + SlotAvailabilityCooldownSeconds have passed. Default 1."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.HeliFaction",
+    "value": "\"USSR\"",
+    "help": "Faction key of the spawned helicopters. Only Helicopters entries whose Faction equals this key are picked; their pilot and crew groups must belong to the same faction. Default USSR."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.HeliWaitForGarrisonPopulation",
+    "value": "true",
+    "help": "true = no spawn attempt while Conflict PvE says it is not ready: the map AI budget has no room for the crew (ConflictPvE.RespectMapBudget). false = never asked. Default true."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.PlayerClusterRadiusMeters",
+    "value": "500.0",
+    "help": "Two players closer than this (meters) count as the same group. The helicopter is sent to the BIGGEST group of players. All players isolated: one of them is picked at random. Default 500."
+   },
+   {
+    "key": "AttackHeli.SpawnMechanics.MinFreeAISlots",
+    "value": "4",
+    "help": "No spawn attempt while the engine has fewer free active-AI slots than this (server aiLimit minus the active AI). A helicopter needs 4 (2 pilots, 2 gunners; the spare pilot is deleted once the first is seated): with fewer, the pilot is never admitted. Default 4."
+   },
+   {
+    "key": "AttackHeli.DetectionMechanics",
+    "value": null,
+    "help": "Where the helicopter patrols, around the players.",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.DetectionMechanics.PoiSearchRadiusMeters",
+    "value": "600.0",
+    "help": "Radius (meters) around the players' anchor in which the nearest Conflict base (never a main base of the players) is the center of the patrol loop; if none, the search is retried at twice this radius, then the loop is centered on the players. Default 600."
+   },
+   {
+    "key": "AttackHeli.DetectionMechanics.PatrolRadiusAroundPoiMeters",
+    "value": "1000.0",
+    "help": "Radius (meters) of the patrol loop around its center. The Conflict bases inside it are patrol points first (nearest first, never a main base of the players), random points fill the rest. Default 1000."
+   },
+   {
+    "key": "AttackHeli.DetectionMechanics.PatrolWaypointCount",
+    "value": "10",
+    "help": "Number of points in the patrol loop. Default 10."
+   },
+   {
+    "key": "AttackHeli.DetectionMechanics.PatrolMinGroundHeightMeters",
+    "value": "1.0",
+    "help": "A patrol point whose ground (the seabed under water) is lower than this (meters) is drawn again around the patrol center, so the loop stays over land; the helicopter may still cross water between two points. Default 1."
+   },
+   {
+    "key": "AttackHeli.SpawnPosition",
+    "value": null,
+    "help": "Spawn point around the players' anchor (the biggest group of players).",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.SpawnPosition.MinSpawnDistanceMeters",
+    "value": "1500.0",
+    "help": "Minimum horizontal distance (meters) from the players' anchor. Default 1500."
+   },
+   {
+    "key": "AttackHeli.SpawnPosition.MaxSpawnDistanceMeters",
+    "value": "2000.0",
+    "help": "Maximum horizontal distance (meters) from the players' anchor. Must be > MinSpawnDistanceMeters. Default 2000."
+   },
+   {
+    "key": "AttackHeli.SpawnPosition.MinSpawnHeightMeters",
+    "value": "250.0",
+    "help": "Minimum spawn height (meters) above the ground under the spawn point. Default 250."
+   },
+   {
+    "key": "AttackHeli.SpawnPosition.MaxSpawnHeightMeters",
+    "value": "300.0",
+    "help": "Maximum spawn height (meters) above the ground under the spawn point. Default 300."
+   },
+   {
+    "key": "AttackHeli.SpawnPosition.MapEdgeMarginMeters",
+    "value": "300.0",
+    "help": "The spawn point and every patrol point are kept at least this far (meters) inside the world bounds. 0 = no margin, the points still stay inside the world. Default 300."
+   },
+   {
+    "key": "AttackHeli.AIMechanics",
+    "value": null,
+    "help": "Helicopter crew.",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.AIMechanics.AISkillLevel",
+    "value": "\"Expert\"",
+    "help": "Skill of the pilot and crew: Noob, Rookie, Regular, Veteran or Expert (case-sensitive). Unknown value = Regular with a warning. Default Expert."
+   },
+   {
+    "key": "AttackHeli.AIMechanics.EngineStartDelaySeconds",
+    "value": "5",
+    "help": "Seconds between starting the engine and handing the helicopter to the scripted flight, so the rotor spins up before the airframe moves. Default 5."
+   },
+   {
+    "key": "AttackHeli.AIMechanics.PilotAgentTimeoutSeconds",
+    "value": "30",
+    "help": "How long to wait for the pilot group to be fully spawned before the spawn is aborted. Raise it if the engine AI spawn queue is busy. Default 30."
+   },
+   {
+    "key": "AttackHeli.AIMechanics.EmbarkTimeoutSeconds",
+    "value": "30",
+    "help": "How long to wait for the pilot to be seated before giving up on the crew and the patrol (the helicopter is then destroyed after 10 minutes). Default 30."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup",
+    "value": null,
+    "help": "What happens once the helicopter is shot down, loses its pilot or a rotor, lands or falls in water.",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.ForceDestroyIfGroundedSeconds",
+    "value": "10",
+    "help": "Safety net: this many seconds after the pilot dies, a rotor is destroyed or the helicopter is destroyed, it is forced into a wreck and the cleanup starts. Default 10."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.WreckageLifetimeSeconds",
+    "value": "180",
+    "help": "Time (seconds) the wreck stays before it is deleted with its pilot and crew groups. Default 180."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.WreckageDespawnRadiusMeters",
+    "value": "1200.0",
+    "help": "When the wreck is due for deletion, it waits (checked every 5 s, at most 5 minutes) while a player is within this distance (meters), then it is deleted anyway. 0 = deleted at once. Default 1200."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.SlotAvailabilityCooldownSeconds",
+    "value": "1200",
+    "help": "Extra wait (seconds) after the wreck is deleted before a new helicopter may spawn. Destruction to next helicopter = WreckageLifetimeSeconds (+ the wait for players nearby) + this value (180 + 1200 = 23 min). Lower it for tests. Default 1200."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.GroundedAltitudeMeters",
+    "value": "3.0",
+    "help": "Height above ground (meters) under which the helicopter counts as landed. A helicopter that has flown and lands, or falls in water, destroys itself. Default 3."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.GroundedMaxSpeedMetersPerSecond",
+    "value": "1.5",
+    "help": "Speed (m/s) under which the helicopter counts as landed (together with GroundedAltitudeMeters). Default 1.5."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.GroundedConfirmSeconds",
+    "value": "2",
+    "help": "The landed condition must hold this long (seconds) before the self-destruction. Water triggers it at once. Default 2."
+   },
+   {
+    "key": "AttackHeli.CrashCleanup.FailedDestroyDeleteSeconds",
+    "value": "30",
+    "help": "If the scripted destruction fails, the helicopter is deleted after this delay (seconds). Default 30."
+   },
+   {
+    "key": "AttackHeli.FlightConfig",
+    "value": null,
+    "help": "Scripted flight (not the Bohemia AI flight). Values interact: change one at a time and test.",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.FlightConfig.CruiseSpeed",
+    "value": "25.0",
+    "help": "Forward speed (m/s). 25 m/s = 90 km/h. Default 25."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.WaypointReachRadius",
+    "value": "200.0",
+    "help": "Horizontal distance (meters) at which a patrol point counts as reached. Default 200."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.MaxTurnRatePerTick",
+    "value": "0.15",
+    "help": "Maximum turn and roll rate (radians per second). Higher = sharper turns. Default 0.15."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.MaxClimbRatePerTick",
+    "value": "5.0",
+    "help": "Maximum vertical speed (m/s), up or down. Default 5."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.AltitudeCorrectionGain",
+    "value": "0.3",
+    "help": "How strongly an altitude error is corrected (vertical m/s per meter of error). Too high = the helicopter bounces up and down. Default 0.3."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.GravityCompensationSpeed",
+    "value": "1.5",
+    "help": "Constant upward speed (m/s) added against residual sinking. Default 1.5."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.PatrolAltitudeMeters",
+    "value": "150.0",
+    "help": "Flight height (meters) above the ground of each patrol point. Default 150."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.DecisionIntervalSeconds",
+    "value": "0.1",
+    "help": "How often (seconds) the flight recomputes its target; the motion is applied at 60 Hz and smoothed in between. Default 0.1."
+   },
+   {
+    "key": "AttackHeli.FlightConfig.BankFactor",
+    "value": "0.15",
+    "help": "Tilt in turns: turns the turn rate into a bank angle (capped). Higher = more tilt. Default 0.15."
+   },
+   {
+    "key": "AttackHeli.Helicopters",
+    "value": "[{\"Name\": \"USSR_Mi8MT_Armed\", \"Prefab\": \"{A58AFD4B11B2DA7A}Prefabs/Vehicles/Helicopters…",
+    "help": "Helicopter types; one is picked at random by SpawnWeight. Only entries whose Faction equals SpawnMechanics.HeliFaction are used. Fields: Name = label in the logs; Prefab = helicopter, it must carry the INDF_AttackHeliFlightController component; Faction; PilotGroupPrefab = AI group put in the pilot seat; CrewGroupPrefab = AI group put in the door guns; SpawnWeight = relative chance (20 vs 40 = half as likely, 0 or less counts as 1). Missing or empty list = these three."
+   },
+   {
+    "key": "AttackHeli.ConflictPvE",
+    "value": null,
+    "help": "Settings of the Conflict PvE side of the helicopter (scripts/Game/AI/AttackHeliConflict).",
+    "group": true
+   },
+   {
+    "key": "AttackHeli.ConflictPvE.RespectMapBudget",
+    "value": "true",
+    "help": "true = no spawn attempt while the map AI budget (INDFORGE_AIBudget, MapBudget*) has no room for the 4 crew members. Default true."
+   },
+   {
+    "key": "AttackHeli.ConflictPvE.DangerCloseDistance",
+    "value": "150.0",
+    "help": "Meters. The helicopter's gunners never fire at a target (nor suppress a spot) within this horizontal distance of a living AI soldier of the enemy factions (Factions of INDFORGE_EnemyHQ, USSR and FIA), the helicopter's own crew excepted. 0 = no check. Default 150, like the enemy air strikes (AirDangerCloseDistance)."
    }
   ]
  },
@@ -511,7 +791,7 @@
    },
    {
     "key": "AttackDrones",
-    "value": "[\"{DACE636DC6AF366F}Prefabs/Drones/FPVBase/FPVRPG_AI.et\", \"{821D293AB12438A1}Prefabs/Dr\u2026",
+    "value": "[\"{DACE636DC6AF366F}Prefabs/Drones/FPVBase/FPVRPG_AI.et\", \"{821D293AB12438A1}Prefabs/Dr…",
     "help": "Attack drones an FPV operator draws from at each launch (prefabs with the NOVA_FPV component). Empty: the drone of the operator"
    }
   ]
@@ -758,12 +1038,12 @@
    },
    {
     "key": "DroneVehicleGroups",
-    "value": "[\"{7448919F1696DA41}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiVehicle_ATA\u2026",
+    "value": "[\"{7448919F1696DA41}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiVehicle_ATA…",
     "help": "Groups drawn for drone intel on a player vehicle"
    },
    {
     "key": "DroneInfantryGroups",
-    "value": "[\"{9AA4D537E88AF1AD}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiPersonnel_A\u2026",
+    "value": "[\"{9AA4D537E88AF1AD}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiPersonnel_A…",
     "help": "Groups drawn for drone intel on players on foot"
    },
    {
@@ -778,7 +1058,7 @@
    },
    {
     "key": "ZoneGroups",
-    "value": "[\"{FE8F38BF5355B150}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiPersonnel.e\u2026",
+    "value": "[\"{FE8F38BF5355B150}Prefabs/Groups/OPFOR/Hunters/INDF_Group_USSR_Hunter_AntiPersonnel.e…",
     "help": "Groups drawn for a zone patrol"
    },
    {
@@ -913,12 +1193,12 @@
    },
    {
     "key": "OverwatchGroups",
-    "value": "[\"{40DFAC0BDF2137E8}Prefabs/Groups/OPFOR/AmbientPatrols/INDF_Group_USSR_Overwatch_Team_\u2026",
+    "value": "[\"{40DFAC0BDF2137E8}Prefabs/Groups/OPFOR/AmbientPatrols/INDF_Group_USSR_Overwatch_Team_…",
     "help": "Groups drawn for the sniper team of the harassment (spawned with their own size)"
    },
    {
     "key": "DroneTeamGroups",
-    "value": "[\"{29D37EF8013B7F54}Prefabs/Groups/INDFOR/AmbientPatrols/Group_FIA_DronesReconTeam_NotS\u2026",
+    "value": "[\"{29D37EF8013B7F54}Prefabs/Groups/INDFOR/AmbientPatrols/Group_FIA_DronesReconTeam_NotS…",
     "help": "Groups drawn for the drone team of the vehicle hunt (spawned with their own size)"
    },
    {
@@ -1063,7 +1343,7 @@
    },
    {
     "key": "AmbushLongRangeVehicles",
-    "value": "[\"{E8D254FC24B032C2}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_Kornet.et\", \"{C63657059F3EF8\u2026",
+    "value": "[\"{E8D254FC24B032C2}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_Kornet.et\", \"{C63657059F3EF8…",
     "help": "Vehicles drawn for the long-range hunter, each with a weapon turret (empty: always a drone team)"
    },
    {
@@ -1138,7 +1418,7 @@
    },
    {
     "key": "BaitPrefabs",
-    "value": "[\"{712232FE13FAC5A7}Prefabs/Structures/Roadblock/Ambush_Asphalt_Roadblock_01.et\", \"{1AA\u2026",
+    "value": "[\"{712232FE13FAC5A7}Prefabs/Structures/Roadblock/Ambush_Asphalt_Roadblock_01.et\", \"{1AA…",
     "help": "Roadblock wrecks drawn for the bait; their pivot lies on the middle of the road"
    },
    {
@@ -1463,7 +1743,7 @@
    },
    {
     "key": "AirChaseOpenerPrefabs",
-    "value": "[\"{B0545C8DA80A3506}Prefabs/Vehicles/Airplanes/SU57/INDF_su57_flyby.et\", \"{6CFC622A224E\u2026",
+    "value": "[\"{B0545C8DA80A3506}Prefabs/Vehicles/Airplanes/SU57/INDF_su57_flyby.et\", \"{6CFC622A224E…",
     "help": "Prefabs of the Su-57 first pass of a chase, one drawn at random: its pilot looks at the target (ours: a 90 deg turn, a bank, a jink weaving against air defence, a pass upside down), then it comes back the other way, chased"
    },
    {
@@ -1488,7 +1768,7 @@
    },
    {
     "key": "AirChaseRadarPrefabs",
-    "value": "[\"{9BD1A2FF9C745B92}Prefabs/Structures/Military/Radar/ApproachRadar_TPN19_01/DroneRadar\u2026",
+    "value": "[\"{9BD1A2FF9C745B92}Prefabs/Structures/Military/Radar/ApproachRadar_TPN19_01/DroneRadar…",
     "help": "Prefabs of the entities that carry the radar's jammer (RCD-WCS TPN-19 built radar); only a radar switched on counts"
    },
    {
@@ -1568,8 +1848,18 @@
    },
    {
     "key": "GeranAimDispersion",
-    "value": "30",
-    "help": "Meters. Each round aims up to this far from the target"
+    "value": "0",
+    "help": "Meters. Each round aims up to this far from the structure it strikes (0: right on it)"
+   },
+   {
+    "key": "GeranPointDispersion",
+    "value": "20",
+    "help": "Meters. Each round on a base's tent (no arsenal or supply depot built there) or on a radio relay aims up to this far from it, at random (0: right on it)"
+   },
+   {
+    "key": "GeranBlastReach",
+    "value": "50",
+    "help": "Meters. A round that hits, or flies past, within this distance of its aim has its explosion played exactly on it: a relay's tall mast, a platform at sea (0: the explosion stays where the round hit)"
    },
    {
     "key": "GeranLaunchMinDistance",
@@ -1584,17 +1874,17 @@
    {
     "key": "GeranSpawnPlayerDistance",
     "value": "1200",
-    "help": "Meters. The truck comes from a base of ours with no player within this distance"
+    "help": "Meters. The truck is sent by a base of ours with no player within this distance, and appears at its launch site with no player within this distance either"
    },
    {
     "key": "GeranSitePlayerDistance",
     "value": "1000",
-    "help": "Meters. No player within this distance of the launch site"
+    "help": "Meters. No player within this distance of a launch site (the one the truck appears at: at least GeranSpawnPlayerDistance)"
    },
    {
     "key": "GeranSiteDistanceMin",
     "value": "300",
-    "help": "Meters the truck drives from its base to the launch site, at least"
+    "help": "Meters from its base to the launch site where the truck appears (it drives back to the base after the salvo), at least"
    },
    {
     "key": "GeranSiteDistanceMax",
@@ -1607,9 +1897,44 @@
     "help": "Steepest ground of the launch site (rise over run, 0.08 = about 4.6 deg; the rail refuses past 8 deg)"
    },
    {
+    "key": "GeranLaunchClearDistance",
+    "value": "600",
+    "help": "Meters. The rail fires over the back of the truck and a round climbs slowly: the launch line behind the rail must be clear of ground, trees (crowns included), bushes, buildings and power poles this far (0: no check)"
+   },
+   {
+    "key": "GeranLaunchClimbSlope",
+    "value": "0.06",
+    "help": "Climb assumed along that line (meters up per meter out, from the rail; a round climbs about 0.065): lower is safer, and finds fewer sites"
+   },
+   {
+    "key": "GeranRouteClimbSlope",
+    "value": "0.045",
+    "help": "Climb of a round on its way to the target, past its launch line (meters up per meter flown; S&D climbs about 0.045 in its turn, 0.065 straight, and follows the bare terrain only, never the rocks, trees or buildings on it). That whole way is flown in advance and a site is taken only when nothing stands on it: lower is safer, and finds fewer sites (0: the way is not checked)"
+   },
+   {
+    "key": "GeranRouteTurnRadius",
+    "value": "550",
+    "help": "Meters. Radius of the turn a round makes off its launch line onto its target (S&D: about 500 to 570)"
+   },
+   {
+    "key": "GeranRouteCorridor",
+    "value": "40",
+    "help": "Meters either side of that way kept clear of rocks, buildings, masts, tree crowns and power poles where it is still under 100 m over the ground (the launch line's corridor at first, widening up to this as the turn and the aim spread the rounds)"
+   },
+   {
+    "key": "GeranRouteClearance",
+    "value": "15",
+    "help": "Meters kept between that way and the ground (the launch line's at first, growing up to this)"
+   },
+   {
+    "key": "GeranSiteRetries",
+    "value": "3",
+    "help": "Other sites the truck may drive on to when its launch line is blocked where it stands; then it fires nothing and drives back"
+   },
+   {
     "key": "GeranDriveTimeoutSeconds",
     "value": "420",
-    "help": "Seconds of driving at most: then the truck fires from where it stopped"
+    "help": "Seconds of driving to another site at most: then the truck fires from where it stopped, if its launch line is clear"
    },
    {
     "key": "GeranRoundTimeoutSeconds",
@@ -1637,13 +1962,18 @@
     "help": "Meters. The truck and its crew are removed only with no player this close"
    },
    {
+    "key": "GeranCrewPrefab",
+    "value": "\"{9DFEB00867EA0FB3}Prefabs/Characters/Factions/OPFOR/INDFORGE/VDV_Spetsnaz/Character_IN…",
+    "help": "Soldier prefab at the wheel of the truck (empty: the truck's own default driver)"
+   },
+   {
     "key": "GeranEscortCount",
     "value": "2",
     "help": "Soldiers of the escort in the cab (0 to 2, the free seats of the Ural cab): they get out at the launch site and patrol around the truck"
    },
    {
     "key": "GeranEscortPrefabs",
-    "value": "[\"{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman\u2026",
+    "value": "[\"{9DFEB00867EA0FB3}Prefabs/Characters/Factions/OPFOR/INDFORGE/VDV_Spetsnaz/Character_I…",
     "help": "Soldier prefabs of the escort, taken in turn"
    },
    {
@@ -1663,7 +1993,7 @@
    },
    {
     "key": "EmitterPrefabs",
-    "value": "[\"{9BD1A2FF9C745B92}Prefabs/Structures/Military/Radar/ApproachRadar_TPN19_01/DroneRadar\u2026",
+    "value": "[\"{9BD1A2FF9C745B92}Prefabs/Structures/Military/Radar/ApproachRadar_TPN19_01/DroneRadar…",
     "help": "RCD jammers the direction finding hears while they are switched on (matched on the GUID): the TPN-19 radar of RCD-WCS and the players' jammer backpack. The radar/jammer truck counts on its own"
    },
    {
@@ -1774,7 +2104,7 @@
    {
     "key": "EmitterFpvPostDistance",
     "value": "500.0",
-    "help": "Metres from the emitter where the drone team of an FPV raid posts itself (DroneTeamGroups of the plans)"
+    "help": "Metres from the emitter where the drone team of an FPV raid posts itself (DroneTeamGroups of the plans), 100 to 600: AI Use Drones only launches with a player within 800 m of its operator, so a raid is only drawn with a player within 740 m minus this distance of the emitter"
    },
    {
     "key": "EmitterFpvLaunches",
@@ -1930,7 +2260,7 @@
    },
    {
     "key": "BatteryComposition",
-    "value": "\"{28D63631873AA636}Prefabs/Compositions/Slotted/SlotFlatSmall/MortarPlacement_S_USSR_01\u2026",
+    "value": "\"{28D63631873AA636}Prefabs/Compositions/Slotted/SlotFlatSmall/MortarPlacement_S_USSR_01…",
     "help": "Mortar pit placed for a battery (it holds the mortar)"
    },
    {
@@ -2166,7 +2496,7 @@
    {
     "key": "HarassLostBases",
     "value": "true",
-    "help": "true: harassing fire on a base the enemy just lost to players, then smoke for the counter-attack"
+    "help": "true: harassing fire on a base or a radio relay the enemy just lost to players, then smoke for the counter-attack"
    },
    {
     "key": "HarassDelayMin",
@@ -2663,6 +2993,698 @@
   ]
  },
  {
+  "profile": "$profile:INDFORGE_ParaDrop/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Enabled",
+    "value": "true",
+    "help": "false: no drop is ever flown, whatever asks for it"
+   },
+   {
+    "key": "HelicopterPrefab",
+    "value": "\"{BB569CB61A812CA6}Prefabs/Vehicles/Helicopters/Mi8MT/INDF_Mi8MT_ParaDrop.et\"",
+    "help": "Helicopter of a profile that names none (see Profiles). It must carry the INDF_ParaDropFlightController component (scripted flight)"
+   },
+   {
+    "key": "PilotPrefab",
+    "value": "\"{325CC965EBC91232}Prefabs/Characters/Factions/OPFOR/INDFORGE/Heli/Character_INDF_Heli_…",
+    "help": "Pilot seated at the controls. Killed in flight, the helicopter falls and the drop is called off"
+   },
+   {
+    "key": "GroupPrefab",
+    "value": "\"{C01944C1B6E2BCAA}Prefabs/Groups/OPFOR/INDF_Group_USSR_Spetsnaz_Paratroopers.et\"",
+    "help": "Group whose members jump, in order, starting again from the first when needed. The host may pick another one per drop"
+   },
+   {
+    "key": "CanopyPrefab",
+    "value": "\"{63987C6841067570}Prefabs/Vehicles/Parachutes/INDF_ParaDropCanopy.et\"",
+    "help": "Canopy a paratrooper hangs under (INDF_ParaDropCanopy entity), flown down by the server"
+   },
+   {
+    "key": "Paratroopers",
+    "value": "8",
+    "help": "Paratroopers of a drop when the host gives no count"
+   },
+   {
+    "key": "ParatroopersMax",
+    "value": "14",
+    "help": "Most paratroopers in one drop"
+   },
+   {
+    "key": "MaxActive",
+    "value": "1",
+    "help": "Drops under way at once (a drop whose helicopter is gone or down and whose paratroopers are done no longer counts, even while its leftovers wait for the players to move away)"
+   },
+   {
+    "key": "CooldownSeconds",
+    "value": "1800.0",
+    "help": "Seconds between two drops (an admin test drop ignores it)"
+   },
+   {
+    "key": "ApproachDistance",
+    "value": "2500.0",
+    "help": "Metres from the initial point (IpDistance) where the helicopter appears, roughly behind it"
+   },
+   {
+    "key": "ExitDistance",
+    "value": "2500.0",
+    "help": "Metres the helicopter flies on past the landing zone before it may be removed out of sight"
+   },
+   {
+    "key": "SpawnPlayerDistance",
+    "value": "1500.0",
+    "help": "No player within this many metres of where the helicopter appears"
+   },
+   {
+    "key": "MapEdgeMargin",
+    "value": "300.0",
+    "help": "The approach and exit points stay this many metres inside the map"
+   },
+   {
+    "key": "FlightHeight",
+    "value": "180.0",
+    "help": "Metres above the ground of the pop-up and of the drop run, the jump height (static line: the canopy opens at once)"
+   },
+   {
+    "key": "CruiseSpeed",
+    "value": "30.0",
+    "help": "Speed of the approach and of the exit"
+   },
+   {
+    "key": "DropSpeed",
+    "value": "15.0",
+    "help": "Speed over the drop line, so the stick lands close together"
+   },
+   {
+    "key": "Acceleration",
+    "value": "2.0",
+    "help": "m/s2 of the speed changes"
+   },
+   {
+    "key": "WaypointReachRadius",
+    "value": "150.0",
+    "help": "Metres. A point of the route this close is reached"
+   },
+   {
+    "key": "MaxTurnRate",
+    "value": "0.15",
+    "help": "Radians per second of turn (flight controller of the AI Framework combat helicopter)"
+   },
+   {
+    "key": "MaxClimbRate",
+    "value": "8.0",
+    "help": "Most m/s up or down to keep FlightHeight over the relief on the drop run"
+   },
+   {
+    "key": "AltitudeGain",
+    "value": "0.3",
+    "help": "Vertical speed per metre of height error"
+   },
+   {
+    "key": "GravityCompensation",
+    "value": "1.5",
+    "help": "m/s added upwards against the sink of the airframe"
+   },
+   {
+    "key": "BankFactor",
+    "value": "0.15",
+    "help": "Bank into the turns"
+   },
+   {
+    "key": "StrikeSpeed",
+    "value": "5.0",
+    "help": "m/s a blow (a crane, a building, a mast, the ground) changes the helicopter's velocity at once, beyond the steady push of its rotor and the air, for the flight to end there: it falls like with its pilot lost, as when a rotor is destroyed (0: never)"
+   },
+   {
+    "key": "TerrainLookAhead",
+    "value": "600.0",
+    "help": "Metres of route ahead looked at for the ground and its obstacles at the drop height (pop-up and drop run)"
+   },
+   {
+    "key": "HeliMaxSeconds",
+    "value": "600.0",
+    "help": "After this long the helicopter is removed as soon as no player is near, route finished or not"
+   },
+   {
+    "key": "PilotSeatGraceSeconds",
+    "value": "10.0",
+    "help": "Seconds the pilot, and each jumper under his canopy, has to take his seat after his spawn (the seat is taken a moment later). Before that, nothing counts as a lost pilot unless he was seen at the controls; a jumper still not seated after it is lost"
+   },
+   {
+    "key": "HeliDespawnPlayerDistance",
+    "value": "1500.0",
+    "help": "The helicopter is only removed with no player within this many metres"
+   },
+   {
+    "key": "WreckDespawnPlayerDistance",
+    "value": "500.0",
+    "help": "A wreck is only removed with no player within this many metres"
+   },
+   {
+    "key": "IpDistance",
+    "value": "2000.0",
+    "help": "Metres from the landing zone to the initial point, where the final run onto the drop line starts (at least the drop line and the pop-up)"
+   },
+   {
+    "key": "NoeHeight",
+    "value": "10.0",
+    "help": "Metres over the ground and what stands on it (trees, buildings, lines) on the nap of the earth legs, held between NoeHeightMin and NoeHeightMax"
+   },
+   {
+    "key": "NoeHeightMin",
+    "value": "5.0",
+    "help": "Lowest nap of the earth height, flown when hit (evasive)"
+   },
+   {
+    "key": "NoeHeightMax",
+    "value": "15.0",
+    "help": "Highest nap of the earth height"
+   },
+   {
+    "key": "NoeLookAhead",
+    "value": "400.0",
+    "help": "Metres of route ahead looked at for the ground and its obstacles on the nap of the earth legs"
+   },
+   {
+    "key": "NoeMinSpeed",
+    "value": "12.0",
+    "help": "Slowest m/s to clear an obstacle ahead that it could not climb over in time"
+   },
+   {
+    "key": "NoeClimbRate",
+    "value": "8.0",
+    "help": "m/s of climb on the nap of the earth legs"
+   },
+   {
+    "key": "NoeDescentRate",
+    "value": "6.0",
+    "help": "m/s of descent on the nap of the earth legs"
+   },
+   {
+    "key": "ObstacleTraces",
+    "value": "true",
+    "help": "true: the height is measured over trees, buildings and lines too (traces down ahead), not over the ground only"
+   },
+   {
+    "key": "PopUpDistance",
+    "value": "800.0",
+    "help": "Metres before the drop line where the pop-up starts; longer when needed so the climb to FlightHeight is over before the line"
+   },
+   {
+    "key": "PopUpClimbRate",
+    "value": "12.0",
+    "help": "m/s of climb of the pop-up"
+   },
+   {
+    "key": "EgressDiveRate",
+    "value": "10.0",
+    "help": "m/s of the dive back to nap of the earth after the last jump"
+   },
+   {
+    "key": "EgressTurnMin",
+    "value": "45.0",
+    "help": "Fewest degrees of the breaking turn after the drop, away from the players"
+   },
+   {
+    "key": "EgressTurnMax",
+    "value": "90.0",
+    "help": "Most degrees of the breaking turn after the drop"
+   },
+   {
+    "key": "EvasiveSeconds",
+    "value": "10.0",
+    "help": "Seconds of the evasive break once hit (on the approach or the egress; on the drop run it holds the line)"
+   },
+   {
+    "key": "EvasiveBreakDistance",
+    "value": "300.0",
+    "help": "Metres to the side of the break point behind the nearest relief"
+   },
+   {
+    "key": "MaskedPath",
+    "value": "true",
+    "help": "true: the approach from the spawn to the initial point follows a masked path (valleys, away from the players' eyes and ears, from roads); false: straight"
+   },
+   {
+    "key": "GridCellMeters",
+    "value": "200.0",
+    "help": "Size of the cells of the masked path grid (bigger when needed: at most 40 cells a side)"
+   },
+   {
+    "key": "GridMarginMeters",
+    "value": "800.0",
+    "help": "Metres of grid around the spawn and the initial point"
+   },
+   {
+    "key": "PathTraceStepsPerTick",
+    "value": "3000",
+    "help": "Most steps of line of sight on the relief per tick (4 ticks a second) while the masked path is costed: the work is spread, never in one frame"
+   },
+   {
+    "key": "NoeAltitudeGain",
+    "value": "1.0",
+    "help": "Vertical m/s per metre of height error near the ground (set height under 30 m), so it follows the ground without lag"
+   },
+   {
+    "key": "ClimbMargin",
+    "value": "0.75",
+    "help": "Share of the climb rate counted on to clear what is ahead (the rest is margin)"
+   },
+   {
+    "key": "NoeNearProbeSpacing",
+    "value": "10.0",
+    "help": "Metres between the close probes near the ground, so a lone tree, a hedge, a pylon or a house is not stepped over (0: none)"
+   },
+   {
+    "key": "NoeNearProbeDistance",
+    "value": "80.0",
+    "help": "Metres ahead the close probes reach, plus RotorRadius"
+   },
+   {
+    "key": "RotorRadius",
+    "value": "11.0",
+    "help": "Metres the rotor reaches ahead of the helicopter's centre (Mi-8: 10.6)"
+   },
+   {
+    "key": "ObstacleMemoryMargin",
+    "value": "10.0",
+    "help": "Metres past the rotor before an obstacle seen ahead stops holding the height up"
+   },
+   {
+    "key": "NoeTurnSlowDegrees",
+    "value": "30.0",
+    "help": "Degrees between the nose and the course beyond which a turn near the ground is flown at NoeMinSpeed"
+   },
+   {
+    "key": "TerrainEnvelopeSeconds",
+    "value": "5.0",
+    "help": "Seconds of flight ahead whose highest relief the set height keeps, so it does not dive into every small dip, like a pilot (0: none)"
+   },
+   {
+    "key": "TerrainSmoothSeconds",
+    "value": "3.0",
+    "help": "Time constant of the set height coming down (it rises at once): the higher, the gentler. It never goes under the safe height"
+   },
+   {
+    "key": "VerticalAccelUp",
+    "value": "6.0",
+    "help": "m/s2 the vertical speed may rise"
+   },
+   {
+    "key": "VerticalAccelDown",
+    "value": "1.5",
+    "help": "m/s2 the vertical speed may fall (gentle pushovers)"
+   },
+   {
+    "key": "PitchHold",
+    "value": "true",
+    "help": "true: the nose is held near PitchCruiseDegrees nose down (no pumping); false: the nose is left to the airframe"
+   },
+   {
+    "key": "PitchCruiseDegrees",
+    "value": "3.0",
+    "help": "Degrees nose down at cruise speed, less when slower"
+   },
+   {
+    "key": "PitchRateMax",
+    "value": "8.0",
+    "help": "Most degrees per second of pitch"
+   },
+   {
+    "key": "RollRateMax",
+    "value": "12.0",
+    "help": "Most degrees per second of roll into and out of the turns"
+   },
+   {
+    "key": "PathSearchPerTick",
+    "value": "150",
+    "help": "A* expansions per tick"
+   },
+   {
+    "key": "RidgeWeight",
+    "value": "3.0",
+    "help": "Extra cost of a crest, per 25 m above the ground around it"
+   },
+   {
+    "key": "ExposureWeight",
+    "value": "20.0",
+    "help": "Extra cost of a cell a player (or a radar of theirs, given by the host) sees over the relief"
+   },
+   {
+    "key": "ObserverRange",
+    "value": "2000.0",
+    "help": "Metres a player sees the helicopter from, for the masked path"
+   },
+   {
+    "key": "AudioRadius",
+    "value": "1000.0",
+    "help": "Metres a player hears the helicopter from: avoided before the pop-up when possible"
+   },
+   {
+    "key": "AudioWeight",
+    "value": "5.0",
+    "help": "Extra cost of a cell within AudioRadius of a player"
+   },
+   {
+    "key": "RoadAvoidDistance",
+    "value": "100.0",
+    "help": "Metres from a road (and the towns along it) the masked path keeps clear of when it can"
+   },
+   {
+    "key": "RoadWeight",
+    "value": "2.0",
+    "help": "Extra cost of a cell near a road"
+   },
+   {
+    "key": "AirDefenseMargin",
+    "value": "300.0",
+    "help": "Metres the route, the landing zone and the way out keep beyond the reach of an air defense of the players given by the host (C-RAM turret)"
+   },
+   {
+    "key": "AirDangerSeconds",
+    "value": "1200.0",
+    "help": "Seconds a drop helicopter hit by a weapon or lost stays in the HQ's mind: the next ones favour the assault landing (low all the way, no pop-up)"
+   },
+   {
+    "key": "AirDangerLandingFactor",
+    "value": "2.0",
+    "help": "Factor on the landing while the air is dangerous (and its inverse on the jump)"
+   },
+   {
+    "key": "LandingZoneDistanceMin",
+    "value": "400.0",
+    "help": "Fewest metres between an assault landing zone and the target: the team walks in"
+   },
+   {
+    "key": "LandingZoneDistanceMax",
+    "value": "900.0",
+    "help": "Most metres between an assault landing zone and the target"
+   },
+   {
+    "key": "LandingZonePlayerDistance",
+    "value": "300.0",
+    "help": "No player within this many metres of an assault landing zone"
+   },
+   {
+    "key": "LandingZoneMaxRelief",
+    "value": "1.5",
+    "help": "Metres of height difference across an assault landing zone (over the rotor radius plus LandingClearMargin)"
+   },
+   {
+    "key": "LandingClearMargin",
+    "value": "5.0",
+    "help": "Metres clear of trees and obstacles around the rotor of a landing helicopter"
+   },
+   {
+    "key": "LandingFinalDistance",
+    "value": "300.0",
+    "help": "Metres of the straight final leg onto an assault landing zone, at nap of the earth height (no climb)"
+   },
+   {
+    "key": "LandingFallbackParachute",
+    "value": "true",
+    "help": "An assault landing that finds no landing zone near the target drops its men by parachute instead, when its helicopter can drop paratroopers and the weather lets them jump (false: the drop is called off)"
+   },
+   {
+    "key": "FallbackOrbitRadius",
+    "value": "500.0",
+    "help": "Metres from the target of the round the helicopter flies over it, low, before a parachute drop that replaces an assault landing (0: no round)"
+   },
+   {
+    "key": "LandingApproachSpeed",
+    "value": "12.0",
+    "help": "m/s of the final leg of an assault landing"
+   },
+   {
+    "key": "LandingHoverDistance",
+    "value": "80.0",
+    "help": "Metres from the landing zone where it slows to a hover over it"
+   },
+   {
+    "key": "LandingHoverHeight",
+    "value": "6.0",
+    "help": "Metres over the ground of the hover before it sets down"
+   },
+   {
+    "key": "LandingDescentRate",
+    "value": "2.0",
+    "help": "m/s of the descent of the hover onto the ground"
+   },
+   {
+    "key": "LandingMaxGroundSeconds",
+    "value": "25.0",
+    "help": "Most seconds on the ground: then (or at once when hit) it lifts off with whoever is still aboard"
+   },
+   {
+    "key": "LandingGetOutSeconds",
+    "value": "0.6",
+    "help": "Seconds between two men getting out by the doors"
+   },
+   {
+    "key": "WreckExitSeconds",
+    "value": "20.0",
+    "help": "Seconds after a helicopter went down with men of the team aboard before they get out even if the wreck does not lie still on its wheels (on its side, on a roof, on a rock); the doors failing, they are put out beside it"
+   },
+   {
+    "key": "ProfileNames",
+    "value": "[\"Mi8MT\", \"Mi8MTT_Black\", \"MH6M_OPFOR\"]",
+    "help": "Helicopters the HQ may send, drawn at each drop with their Weight times the factors of the situation (players near the target: Few for 1 or 2, Many beyond; target on Foot or in a Vehicle; Night or Day; Threat: a radar of the players near; Escalation: groups lost near; BadWeather: fog or rain from 0.3). Then the insertion: parachute or assault landing (CanParachute, CanLand, ParachuteWeight, LandingWeight, and the HQ's factors). Admin: #paradrop here <profile> [para|land]"
+   },
+   {
+    "key": "Profiles",
+    "value": "{\"Mi8MT\": {\"Enabled\": true, \"Weight\": 2.0, \"HelicopterPrefab\": \"{BB569CB61A812CA6}Prefa…",
+    "help": "One block per name of ProfileNames. HelicopterPrefab: it must carry the INDF_ParaDropFlightController component. GroupPrefab: the group that goes (empty: drawn by the host). Seats: passenger seats. LandingTeamMax: most men of an assault landing. WindMax, RainMax: its own weather limits (0: none). FlightHeight, CruiseSpeed, DropSpeed, NoeHeight: its own flight; RotorRadius: its rotor (the landing zone and the obstacle probes); AudioRadius: how far it is heard (masked path) (0: the common settings)"
+   },
+   {
+    "key": "JumpIntervalMin",
+    "value": "0.9",
+    "help": "Fewest seconds between two jumps"
+   },
+   {
+    "key": "JumpIntervalMax",
+    "value": "1.5",
+    "help": "Most seconds between two jumps"
+   },
+   {
+    "key": "CanopySinkRate",
+    "value": "5.0",
+    "help": "m/s of descent under canopy"
+   },
+   {
+    "key": "CanopyGlideSpeed",
+    "value": "4.0",
+    "help": "m/s of glide towards the landing point of the jumper"
+   },
+   {
+    "key": "CanopyOpenSeconds",
+    "value": "2.0",
+    "help": "Seconds for the canopy to brake the speed of the helicopter down to its own"
+   },
+   {
+    "key": "CanopyLandHeight",
+    "value": "0.8",
+    "help": "Metres above the ground where the jumper lands and leaves his canopy"
+   },
+   {
+    "key": "CanopyMaxSeconds",
+    "value": "180.0",
+    "help": "A canopy still in the air after this long sets its jumper down where it is"
+   },
+   {
+    "key": "LandingDistanceMin",
+    "value": "150.0",
+    "help": "Fewest metres between the landing zone and the target"
+   },
+   {
+    "key": "LandingDistanceMax",
+    "value": "400.0",
+    "help": "Most metres between the landing zone and the target"
+   },
+   {
+    "key": "LandingPlayerDistance",
+    "value": "120.0",
+    "help": "No player within this many metres of the landing zone"
+   },
+   {
+    "key": "LandingSpread",
+    "value": "60.0",
+    "help": "Metres either side of the landing zone, along the drop line, over which the landing points of the stick are spread"
+   },
+   {
+    "key": "LandingMaxRelief",
+    "value": "3.0",
+    "help": "Metres of height difference across a landing point and around it; more is too steep"
+   },
+   {
+    "key": "LandingTreeRadius",
+    "value": "15.0",
+    "help": "Metres around a landing point where trees are counted"
+   },
+   {
+    "key": "LandingTreesMax",
+    "value": "2",
+    "help": "More trees than this around a landing point: it is a wood, not a landing zone"
+   },
+   {
+    "key": "RetaskSeconds",
+    "value": "30.0",
+    "help": "Seconds between two looks at where the target should be, once on the ground"
+   },
+   {
+    "key": "RetaskDistance",
+    "value": "60.0",
+    "help": "The search and destroy order moves when the target moved this many metres"
+   },
+   {
+    "key": "SearchSeconds",
+    "value": "300.0",
+    "help": "Seconds without news of the target the group keeps searching its last known position; then the trail is lost and it patrols (PatrolSeconds)"
+   },
+   {
+    "key": "PatrolSeconds",
+    "value": "300.0",
+    "help": "Seconds the group patrols around the last known position of its target once the trail is lost, before it walks back to where it came from (its landing zone); news of the target sends it hunting again (0: no patrol, straight back)"
+   },
+   {
+    "key": "PatrolRadius",
+    "value": "150.0",
+    "help": "Metres around the last known position of the target where the patrol goes round (30 to 1000); back where it came from, the group patrols on half this radius while players are near, until it can be removed"
+   },
+   {
+    "key": "WayBackSeconds",
+    "value": "600.0",
+    "help": "Seconds the group has to walk back to where it came from (60 at least); beyond, or with no way there, it is done where it stands"
+   },
+   {
+    "key": "RegroupMaxSeconds",
+    "value": "180.0",
+    "help": "Seconds the stick holds under cover around a member knocked out, while his comrades treat him, before it goes hunting again without him (0: never waits)"
+   },
+   {
+    "key": "WireCutterPrefab",
+    "value": "\"{42232FFE6E7AC415}Prefabs/Items/Core/Wirecutters/Wirecutters.et\"",
+    "help": "Wire cutters put in the kit of the leader of each stick: he cuts a fence the Wirecutters 2 mod can cut when it stops his group or stands across his way (empty: no cutters, no cut)"
+   },
+   {
+    "key": "CutReach",
+    "value": "5.0",
+    "help": "Metres from the leader with the wire cutters to a fence he cuts"
+   },
+   {
+    "key": "CutSeconds",
+    "value": "7.0",
+    "help": "Seconds a cut takes when Wirecutters 2 gives none for that fence; otherwise the leader takes the time the mod gives a player on it (5 to 12 s). The group waits on the spot meanwhile"
+   },
+   {
+    "key": "MaxDetour",
+    "value": "600.0",
+    "help": "Metres the leader may walk more than the straight distance to his target, going around what stands between; beyond, or with no way at all, the group holds at the nearest point it reached, facing the target, until the target moves RetaskDistance (0: no limit, any way however long)"
+   },
+   {
+    "key": "MaxLifeSeconds",
+    "value": "2400.0",
+    "help": "Seconds after the request when the paratroopers stop hunting in any case: they walk back to where they came from, and the drop no longer holds its slot (MaxActive)"
+   },
+   {
+    "key": "DespawnPlayerDistance",
+    "value": "500.0",
+    "help": "Paratroopers that are done are removed only with no player within this many metres"
+   },
+   {
+    "key": "ReportSeconds",
+    "value": "300.0",
+    "help": "Seconds between two summary lines in the server log (0: none)"
+   },
+   {
+    "key": "ReplaceAIAirborne",
+    "value": "true",
+    "help": "true: the drops of AI Airborne stay home while this para drop runs (they are replaced by it)"
+   },
+   {
+    "key": "HQDropChance",
+    "value": "0.35",
+    "help": "Chance the enemy HQ asks for a drop on a new track that qualifies (each track is looked at once)"
+   },
+   {
+    "key": "HQMinReports",
+    "value": "2",
+    "help": "Reports a patrol track needs before a drop (a drone contact is enough on its own)"
+   },
+   {
+    "key": "HQMinTrackSeconds",
+    "value": "60.0",
+    "help": "Seconds a track must have lasted, so the drop is on a target that stays"
+   },
+   {
+    "key": "HQFirstDropSeconds",
+    "value": "600.0",
+    "help": "No drop before this many seconds after the start of the mission"
+   },
+   {
+    "key": "HQFootOnly",
+    "value": "true",
+    "help": "true: only on players on foot (a vehicle is gone before the stick lands)"
+   },
+   {
+    "key": "FewPlayersMax",
+    "value": "2",
+    "help": "Players near the target up to this are few (a small team, fast), beyond many (a whole stick)"
+   },
+   {
+    "key": "BadWeatherFog",
+    "value": "0.3",
+    "help": "Fog level (0-1) from which the weather is bad for the choice of the helicopter and of the insertion"
+   },
+   {
+    "key": "BadWeatherRain",
+    "value": "0.3",
+    "help": "Rain (0-1) from which the weather is bad for that choice"
+   },
+   {
+    "key": "ThreatRange",
+    "value": "3000.0",
+    "help": "Metres around the target where a radar of the players on is a threat to the helicopter"
+   },
+   {
+    "key": "LandingThreatFactor",
+    "value": "1.5",
+    "help": "Factor on the assault landing with a threat to aircraft (it stays low, no pop-up)"
+   },
+   {
+    "key": "LandingNightFactor",
+    "value": "1.3",
+    "help": "Factor on the assault landing at night"
+   },
+   {
+    "key": "LandingFogFactor",
+    "value": "1.5",
+    "help": "Factor on the assault landing in bad weather (a stick dropped blind lands spread out)"
+   },
+   {
+    "key": "LandingFewPlayersFactor",
+    "value": "1.3",
+    "help": "Factor on the assault landing against few players (a small team, fast)"
+   },
+   {
+    "key": "LandingEscalationFactor",
+    "value": "1.3",
+    "help": "Factor on the assault landing once the HQ lost groups near the target (a careful approach on foot)"
+   },
+   {
+    "key": "ParachuteManyPlayersFactor",
+    "value": "1.3",
+    "help": "Factor on the jump against many players (a whole stick, spread wide)"
+   },
+   {
+    "key": "DoctrineLevel",
+    "value": "\"Operator\"",
+    "help": "Doctrine level of the landed paratroopers (Boot, Grunt, Operator, Overwatch); empty: the rules of the AI doctrine"
+   }
+  ]
+ },
+ {
   "profile": "$profile:INDFORGE_PatrolTrucks/config.json",
   "mod": "conflict-pve",
   "readme": null,
@@ -2798,7 +3820,7 @@
    },
    {
     "key": "PrcBeepSound",
-    "value": "\"{EA86CA50811DB84A}Sounds/Items/Equipment/Radios/ANPRC_152/r_anprc152_operation.acp|SOU\u2026",
+    "value": "\"{EA86CA50811DB84A}Sounds/Items/Equipment/Radios/ANPRC_152/r_anprc152_operation.acp|SOU…",
     "help": "PRC-152 beep played <Name>PrcBeeps times after the opening, before the voice"
    },
    {
@@ -2868,7 +3890,7 @@
    },
    {
     "key": "DroneText",
-    "value": "\"Enemy drone feed intercepted: a drone is watching you. Break line of sight, get under \u2026",
+    "value": "\"Enemy drone feed intercepted: a drone is watching you. Break line of sight, get under …",
     "help": null
    },
    {
@@ -2918,7 +3940,7 @@
    },
    {
     "key": "InterceptIntercept",
-    "value": "[\"Sounds/INDF_RadioAlerts/RU_SearchAndDestroy_1.wav|1.88\", \"Sounds/INDF_RadioAlerts/RU_\u2026",
+    "value": "[\"Sounds/INDF_RadioAlerts/RU_SearchAndDestroy_1.wav|1.88\", \"Sounds/INDF_RadioAlerts/RU_…",
     "help": null
    },
    {
@@ -2938,7 +3960,7 @@
    },
    {
     "key": "MortarText",
-    "value": "\"Enemy fire mission intercepted: a ranging round is on its way to your position. Spread\u2026",
+    "value": "\"Enemy fire mission intercepted: a ranging round is on its way to your position. Spread…",
     "help": null
    },
    {
@@ -2953,7 +3975,7 @@
    },
    {
     "key": "MortarIntercept",
-    "value": "[\"Sounds/INDF_RadioAlerts/RU_FireGrid.wav|1.66\", \"Sounds/INDF_RadioAlerts/RU_Suppress.w\u2026",
+    "value": "[\"Sounds/INDF_RadioAlerts/RU_FireGrid.wav|1.66\", \"Sounds/INDF_RadioAlerts/RU_Suppress.w…",
     "help": null
    },
    {
@@ -3088,7 +4110,7 @@
    },
    {
     "key": "AmbushIntercept",
-    "value": "[\"Sounds/INDF_RadioAlerts/RU_CeaseFire_1.wav|1.44\", \"Sounds/INDF_RadioAlerts/RU_CeaseFi\u2026",
+    "value": "[\"Sounds/INDF_RadioAlerts/RU_CeaseFire_1.wav|1.44\", \"Sounds/INDF_RadioAlerts/RU_CeaseFi…",
     "help": null
    },
    {
@@ -3103,7 +4125,7 @@
    },
    {
     "key": "ChaseText",
-    "value": "\"Friendly fighters are chasing the enemy jet over your sector. It broke off its recon r\u2026",
+    "value": "\"Friendly fighters are chasing the enemy jet over your sector. It broke off its recon r…",
     "help": null
    },
    {
@@ -3138,7 +4160,7 @@
    },
    {
     "key": "RadarJetText",
-    "value": "\"Our radar has an enemy recon jet on its scope. Friendly fighters are scrambled to inte\u2026",
+    "value": "\"Our radar has an enemy recon jet on its scope. Friendly fighters are scrambled to inte…",
     "help": null
    },
    {
@@ -3173,7 +4195,7 @@
    },
    {
     "key": "EmitterWarningText",
-    "value": "\"Your %2 has been emitting for %1 min: the enemy is triangulating it. Shut it down or r\u2026",
+    "value": "\"Your %2 has been emitting for %1 min: the enemy is triangulating it. Shut it down or r…",
     "help": null
    },
    {
@@ -3536,7 +4558,7 @@
    },
    {
     "key": "CycleEpisodes",
-    "value": "[\"Clear\", \"StillNight\", \"HotHaze\", \"Fair\", \"Breezy\", \"Clearing\", \"Cloudy\", \"Overcast\", \u2026",
+    "value": "[\"Clear\", \"StillNight\", \"HotHaze\", \"Fair\", \"Breezy\", \"Clearing\", \"Cloudy\", \"Overcast\", …",
     "help": "Admin weather test '#weather cycle': these episodes in this order, from the clearest to the worst"
    },
    {
@@ -3583,6 +4605,21 @@
     "key": "LightningFarGlowMaxKm",
     "value": "6.0",
     "help": "At most this many km more past the player for a far flash (LightningFarGlowKmPerKm)"
+   },
+   {
+    "key": "NvgFlashScale",
+    "value": "0.0",
+    "help": "Our lightning seen through a lowered night vision (RHS or WCS goggles), for that player only: each pulse of its light lasts this share of its time (0 to 1; 1: as seen with the naked eye; 0: no light). The goggles darken on each flash and take long to come back (their own auto exposure, never changed); shorter pulses darken them less. To the naked eye the lightning stays exactly the same"
+   },
+   {
+    "key": "NvgFlashMaxPulses",
+    "value": "2",
+    "help": "Our lightning seen through a lowered night vision: at most this many pulses of light per flash (0: all of them, as seen with the naked eye)"
+   },
+   {
+    "key": "NvgBoltShown",
+    "value": "false",
+    "help": "Our lightning seen through a lowered night vision (RHS or WCS goggles), for that player only: true shows the game's bolt as with the naked eye, false hides it. The bolt is a bright mesh that stays about a second on screen and darkens the goggles (2026-12-10, test with RHS goggles). To the naked eye the bolt is always shown"
    },
    {
     "key": "LightningStylesNear",
@@ -3861,7 +4898,7 @@
    },
    {
     "key": "ReleaseRatio",
-    "value": "0.800000011920929",
+    "value": "0.8",
     "help": "A grounded asset flies again once wind, rain and fog level are all below this share of their limits"
    },
    {
@@ -3886,12 +4923,12 @@
    },
    {
     "key": "AirRainMax",
-    "value": "0.8500000238418579",
+    "value": "0.85",
     "help": "Rain intensity from which enemy helicopters do not take off"
    },
    {
     "key": "AirFogMax",
-    "value": "0.699999988079071",
+    "value": "0.7",
     "help": "Fog level from which enemy helicopters do not take off"
    },
    {
@@ -3901,23 +4938,23 @@
    },
    {
     "key": "ObserverFogFactor",
-    "value": "0.20000000298023224",
+    "value": "0.2",
     "help": "Range of an enemy mortar observer in the thickest fog, as a share of his clear range"
    },
    {
     "key": "ObserverRainFactor",
-    "value": "0.699999988079071",
+    "value": "0.7",
     "help": "And in the heaviest rain"
    },
    {
     "key": "EpisodeNames",
-    "value": "[\"Clear\", \"StillNight\", \"NightMist\", \"LowStratus\", \"HotHaze\", \"Fair\", \"Breezy\", \"Cleari\u2026",
+    "value": "[\"Clear\", \"StillNight\", \"NightMist\", \"LowStratus\", \"HotHaze\", \"Fair\", \"Breezy\", \"Cleari…",
     "help": "Episodes, each described under Episodes with the same name"
    },
    {
     "key": "Episodes",
-    "value": "{\"Clear\": {\"StartWeight\": 2.0, \"DayWeight\": 1.0, \"NightWeight\": 1.0, \"MinMinutes\": 25.0\u2026",
-    "help": "StartWeight: chance to be the first episode. DayWeight/NightWeight: its start and Next weights are multiplied by one of these, by day or after sunset (0: never then; 1: unchanged). Min/MaxMinutes: real minutes it lasts. RampMinutes: real minutes to reach its values from the previous ones (short only where real weather changes fast). VariationMinutes: its values drift inside their ranges this often. Fog/FogHeight (0-1; the height density makes the fog: 0.2 valley mist, 0.5 about 400 m of sight, 1 about 120 m; the amount only thickens it up to about 0.03), Rain (0-1), Wind (m/s): ranges drawn from. WindShiftMin/Max: degrees the wind turns as it starts. Severe: capped by MaxMinutes and SevereCooldownMinutes. DawnOnly: starts only around sunrise, ends BurnOffHours game hours after sunrise. LightningPerMinute: average strikes per minute (0: none), harmless, between LightningMinMeters and LightningMaxMeters from every player, coming closer until the middle of the episode. Sky: the map weather states to show, first one the map has (the server log lists them at start, and says when an episode shows a later one): the game's own are Clear, Cloudy, Overcast and Rainy, and this mod adds Foggy, Thunder, Clear Cold and Cloudy cold (skies adapted from Lighting and Weather Overhaul); the later names are kept for a map or a mod with others (AWM - Summer Version: Clear, Light Cloud, Medium Cloud, Heavy Cloud). Next: episodes that may follow, Name=weight. Icon: image of its button in the Game Master's weather list (a .edds of the game or a mod; empty: the icon of its map sky). Group: Day, Night or Ambiance (empty or anything else: Ambiance); the list shows the Day episodes, then the Night ones, then the Ambiance ones. A Day or Night button replaces the episode under way and any ambiance; an Ambiance button lays its episode over it (its sky, rain and lightning, the stronger fog and wind) for its own length, then it fades back over its RampMinutes. The director's own draws take every episode, whatever its Group"
+    "value": "{\"Clear\": {\"StartWeight\": 2.0, \"DayWeight\": 1.0, \"NightWeight\": 1.0, \"MinMinutes\": 25.0…",
+    "help": "StartWeight: chance to be the first episode. DayWeight/NightWeight: its start and Next weights are multiplied by one of these, by day or after sunset (0: never then; 1: unchanged). Min/MaxMinutes: real minutes it lasts. RampMinutes: real minutes to reach its values from the previous ones (short only where real weather changes fast). VariationMinutes: its values drift inside their ranges this often. Fog/FogHeight (0-1; the height density makes the fog: 0.2 valley mist, 0.5 about 400 m of sight, 1 about 120 m; the amount only thickens it up to about 0.03), Rain (0-1), Wind (m/s): ranges drawn from. WindShiftMin/Max: degrees the wind turns as it starts. Severe: capped by MaxMinutes and SevereCooldownMinutes. DawnOnly: starts only around sunrise, ends BurnOffHours game hours after sunrise. LightningPerMinute: average strikes per minute (0: none), harmless, between LightningMinMeters and LightningMaxMeters from every player, coming closer until the middle of the episode. Sky: the map weather states to show, first one the map has (the server log lists them at start, and says when an episode shows a later one): the game's own are Clear, Cloudy, Overcast and Rainy, and this mod adds Foggy, Thunder, Clear Cold and Cloudy cold (our own skies, Tools/generators/weather_skies.py); the later names are kept for a map or a mod with others (AWM - Summer Version: Clear, Light Cloud, Medium Cloud, Heavy Cloud). Next: episodes that may follow, Name=weight. Icon: image of its button in the Game Master's weather list (a .edds of the game or a mod; empty: the icon of its map sky). Group: Day, Night or Ambiance (empty or anything else: Ambiance); the list shows the Day episodes, then the Night ones, then the Ambiance ones. A Day or Night button replaces the episode under way and any ambiance; an Ambiance button lays its episode over it (its sky, rain and lightning, the stronger fog and wind) for its own length, then it fades back over its RampMinutes. The director's own draws take every episode, whatever its Group"
    }
   ]
  },
@@ -4063,7 +5100,7 @@
    },
    {
     "key": "Buildings",
-    "value": "{\"Barracks\": {\"Enabled\": true, \"Posture\": \"Patrol\", \"SupplyCost\": 200, \"MaxMembers\": 5,\u2026",
+    "value": "{\"Barracks\": {\"Enabled\": true, \"Posture\": \"Patrol\", \"SupplyCost\": 200, \"MaxMembers\": 5,…",
     "help": "Per building: Enabled, Posture (Patrol or Fixed), SupplyCost of a whole group, MaxMembers (largest number of soldiers taken from the group, 0 = all), RespawnDelaySeconds after the whole group is dead, Groups as FactionKey={GUID}path."
    }
   ]
@@ -4403,12 +5440,12 @@
    },
    {
     "key": "CombatHeliSpawner.Helicopters",
-    "value": "[{\"Name\": \"USSR_Mi8MT_Armed\", \"Prefab\": \"{28FD3C8C89DB914E}Prefabs/Vehicles/Helicopters\u2026",
+    "value": "[{\"Name\": \"USSR_Mi8MT_Armed\", \"Prefab\": \"{28FD3C8C89DB914E}Prefabs/Vehicles/Helicopters…",
     "help": "Helicopter types; one is picked at random by SpawnWeight. Only Faction USSR entries are used. Fields: Name = label shown in the logs; Prefab = helicopter prefab, it must carry the INDF_CombatHeliFlightController component; Faction = USSR; PilotGroupPrefab = AI group put in the pilot seat; CrewGroupPrefab = AI group put in the turrets; SpawnWeight = relative chance (20 vs 40 = half as likely, 0 or less counts as 1)."
    },
    {
     "key": "CombatHeliSpawner.Factions",
-    "value": "{\"PlayableFactions\": [\"US\"], \"HostileFactions\": [\"USSR\", \"FIA\"], \"Relations\": {\"USSR\": \u2026",
+    "value": "{\"PlayableFactions\": [\"US\"], \"HostileFactions\": [\"USSR\", \"FIA\"], \"Relations\": {\"USSR\": …",
     "help": "NO EFFECT: this whole section is read but not used by the current code. Reserved for a future version."
    },
    {
@@ -4444,7 +5481,7 @@
    },
    {
     "key": "MilitaryGarrison.EligiblePoiTypes",
-    "value": "[\"MILITARY_BASE\", \"AIRPORT\", \"RADIO_TOWER\", \"PORT\", \"TOWER\", \"TOWN\", \"SETTLEMENT\", \"VIL\u2026",
+    "value": "[\"MILITARY_BASE\", \"AIRPORT\", \"RADIO_TOWER\", \"PORT\", \"TOWER\", \"TOWN\", \"SETTLEMENT\", \"VIL…",
     "help": "POI types that get a garrison, in priority order (the order matters once MaxGarrisonInstances is reached). Allowed: TOWN, SETTLEMENT, VILLAGE, HAMLET, LOCAL, MILITARY_BASE, AIRPORT, PORT, RADIO_TOWER, SPAWNPOINT, CONSTRUCTION_SITE, FUEL_STATION, HOSPITAL, FIRE_DEPARTMENT, POLICE_STATION, STORE, HOTEL, PUB, HILL, VALLEY, RIDGE, ISLAND, WATER_MAJOR, WATER_MINOR, LANDMARK, CAVE, CHURCH, TOWER. An unknown value is skipped with a warning. POIs under water or near a Conflict military base are always skipped."
    },
    {
@@ -4593,7 +5630,7 @@
    },
    {
     "key": "MilitaryGarrison.PatrolMechanics.PatrolGroups",
-    "value": "[{\"Faction\": \"USSR\", \"UnitGroupPrefab\": \"{96BAB56E6558788E}Prefabs/Groups/OPFOR/Group_U\u2026",
+    "value": "[{\"Faction\": \"USSR\", \"UnitGroupPrefab\": \"{96BAB56E6558788E}Prefabs/Groups/OPFOR/Group_U…",
     "help": "AI groups used by PATROL squads; one is picked at random by SpawnWeight. Empty list = patrols use the Garrisons group. Fields: Faction = label only; UnitGroupPrefab = group prefab, its unit slots set the headcount (Team_AT 4, RifleSquad 6, FireGroup 4, Team_LAT 4); SpawnWeight = relative chance (0 or less counts as 1)."
    },
    {
@@ -4624,12 +5661,12 @@
    },
    {
     "key": "MilitaryGarrison.BuildingPosts.Entries",
-    "value": "[{\"Name\": \"GuardHouse\", \"PrefabPathContains\": \"GuardHouse_01\", \"Faction\": \"USSR\", \"Unit\u2026",
+    "value": "[{\"Name\": \"GuardHouse\", \"PrefabPathContains\": \"GuardHouse_01\", \"Faction\": \"USSR\", \"Unit…",
     "help": "Building types that can host a post. Fields: Name = label shown in the logs; PrefabPathContains = text searched (case-insensitive) in the building prefab path, e.g. GuardTower_01; Faction = label only; UnitGroupPrefab = group placed there, its unit slots set the headcount (SentryTeam 2, MachineGunTeam 2, FireGroup 4); SpawnChance = chance from 0.0 to 1.0 that a matching building gets a post (default 1.0); PlacementMinRadiusMeters / PlacementMaxRadiusMeters = random dry-land spawn ring around the building, in meters (default 3.0 / 8.0)."
    },
    {
     "key": "MilitaryGarrison.Garrisons",
-    "value": "[{\"Faction\": \"USSR\", \"UnitGroupPrefab\": \"{3A76D9342C76A1F5}Prefabs/Groups/OPFOR/Group_U\u2026",
+    "value": "[{\"Faction\": \"USSR\", \"UnitGroupPrefab\": \"{3A76D9342C76A1F5}Prefabs/Groups/OPFOR/Group_U…",
     "help": "AI groups used by the GUARD squad of every POI (and by PATROL squads when PatrolGroups is empty); one Faction USSR entry is picked at random by SpawnWeight. Fields: Faction = USSR; UnitGroupPrefab = group prefab, its unit slots set the headcount (SearchGroup = 11); SpawnWeight = relative chance (0 or less counts as 1). To change the squad size, change the group prefab."
    }
   ]
