@@ -625,7 +625,7 @@
     doc.addEventListener("keydown", function (e) {
       var t = e.target, typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
       if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K"))) {
-        if (pal && !pal.hidden) return;
+        if ((pal && !pal.hidden) || $("dialog[open]")) return;
         e.preventDefault(); openPal();
       }
     });
@@ -1021,6 +1021,54 @@
     upd();
   }
 
+  /* Coffee: the button is a plain link to the support page. Here it opens the same window as Buy Me a Coffee's own
+     website widget (their /widget/page/ address), requested at the first click only: no visitor data leaves before. */
+  function initCoffee() {
+    var a = $("a.cafe"), w, down = null; if (!a || !window.HTMLDialogElement) return;
+    function el(tag, cls, box) { var x = doc.createElement(tag); if (cls) x.className = cls; box.appendChild(x); return x; }
+    function build() {
+      w = el("dialog", "cafe-w", doc.body); w.setAttribute("aria-labelledby", "cafe-h");
+      var top = el("div", "cafe-t", w), h = el("h2", "", top), x = el("button", "cafe-x", top);
+      h.id = "cafe-h"; x.type = "button"; x.textContent = "×"; x.addEventListener("click", function () { w.close(); });
+      el("p", "cafe-p", top);
+      var box = el("div", "cafe-f", w); el("p", "cafe-ld", box);
+      var f = doc.createElement("iframe");
+      f.title = "Buy Me a Coffee"; f.allow = "publickey-credentials-get *; payment *";
+      f.addEventListener("load", function () { f.classList.add("on"); });
+      f.src = "https://www.buymeacoffee.com/widget/page/" + a.href.split("/").pop() + "?description=" + encodeURIComponent("Support me on Buy me a coffee!") + "&color=" + encodeURIComponent("#ffb000");
+      box.appendChild(f);
+      var b = el("p", "cafe-b", w); el("span", "", b); b.appendChild(doc.createTextNode(" "));
+      var l = el("a", "", b); l.href = a.href; l.target = "_blank"; l.rel = "noopener noreferrer";
+      // a click that starts and ends on the backdrop closes the window (the dialog itself is fully covered by its content)
+      w.addEventListener("pointerdown", function (e) { down = e.target; });
+      w.addEventListener("click", function (e) { if (e.target === w && down === w) w.close(); });
+    }
+    function say() {
+      $("#cafe-h", w).textContent = plain(tr("cafe.h", "Coffee resupply"));
+      $(".cafe-p", w).textContent = plain(tr("cafe.p", ""));
+      $(".cafe-ld", w).textContent = plain(tr("cafe.load", "…"));
+      $(".cafe-b span", w).textContent = plain(tr("cafe.by", ""));
+      $(".cafe-b a", w).textContent = plain(tr("cafe.ext", "Buy Me a Coffee"));
+      $(".cafe-x", w).setAttribute("aria-label", plain(tr("cafe.close", "Close")));
+    }
+    a.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // the visitor asked for a new tab or window
+      e.preventDefault();
+      if (!w) build();
+      hush(); say(); w.showModal();
+    });
+    /* the thank-you note opens by itself once a day, for ten seconds; a click or tap closes it */
+    var note = null;
+    function hush() { if (note) { note.remove(); note = null; } }
+    var day = new Date().toDateString(), box = $(".home-top");
+    if (box && store("ifg-cafe") !== day) setTimeout(function () {
+      var m = plain(tr("cafe.p", "")); if (!m || (w && w.open)) return;
+      store("ifg-cafe", day);
+      note = el("p", "cafe-m", box); note.setAttribute("role", "status"); note.textContent = m;
+      note.addEventListener("click", hush); setTimeout(hush, 10000);
+    }, 2500); // after the boot sequence
+  }
+
   /* ------------------------------------------------ 404: signal search (VHF scanner) and the SOS call */
   function initScan() {
     var box = $(".scan"); if (!box) return;
@@ -1410,7 +1458,7 @@
 
   function init() {
     initLangMenu(); initOptics(); initMenu(); initCallsign(); initCopy(); initLive(); initSearch();
-    initCounters(); initReveal(); initModFilter(); initCfgFilter(); initSpy(); initPrefetch(); initRadar(); initHomeLists(); initTop(); initScan(); initTips();
+    initCounters(); initReveal(); initModFilter(); initCfgFilter(); initSpy(); initPrefetch(); initRadar(); initHomeLists(); initTop(); initCoffee(); initScan(); initTips();
     var lang = root.getAttribute("data-lang") || "en";
     if (lang === "en") { applyCurrent(); afterLang(); loadLang("en", function (d) { if (d) dict = d; }); }
     else setLang(lang, false);

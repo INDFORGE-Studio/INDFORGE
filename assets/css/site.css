@@ -1663,6 +1663,39 @@ html.fx-off body::before { animation: none; }
   .hfx-scene::before { background-image: url(../img/home-bg-s.webp); opacity: .32; }
 }
 @media (max-width: 1199px) { .hfx-trk, .hfx-tgt, .hfx-rec, .hfx-ch { display: none; } } /* the title reaches the HUD */
+/* coffee (home, server strip): a plain link to the support page; site.js opens its window over the site instead */
+.srv-r { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.cafe { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; white-space: nowrap; text-decoration: none;
+  font: 700 11px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-accent); background: var(--amber); border: 1px solid var(--amber); transition: background .15s, color .15s; }
+.cafe:hover, .cafe:focus-visible { color: var(--amber); background: rgba(var(--bg-rgb), .85); }
+@media (pointer: coarse) { .cafe, .srv-r .srv-copy { height: 40px; } }
+@media (min-width: 561px) and (max-width: 1099px) { .srv { grid-template-columns: auto minmax(0, 1fr); } .srv-r { grid-column: 1 / -1; } }
+/* thank-you note, shown once a day under the button */
+.home-top { position: relative; }
+.cafe-m { position: absolute; z-index: 6; right: 0; top: calc(100% + 10px); width: min(340px, 100%); padding: 12px 14px; text-align: left; cursor: pointer;
+  font-size: .92rem; line-height: 1.45; color: var(--hi); background: var(--panel2); border: 1px solid var(--amber); box-shadow: 0 18px 50px rgba(0, 0, 0, .6); animation: palin .2s var(--ease); }
+.cafe-m::before { content: ""; position: absolute; right: 60px; top: -7px; width: 12px; height: 12px; transform: rotate(45deg); background: var(--panel2); border: solid var(--amber); border-width: 1px 0 0 1px; }
+.steam { animation: steam 2.6s ease-in-out infinite; }
+@keyframes steam { 50% { opacity: .25; transform: translateY(-1px); } }
+html.fx-off .steam { animation: none; }
+.cafe-w { width: min(460px, calc(100vw - 32px)); height: min(720px, calc(100dvh - 32px)); max-width: none; max-height: none; margin: auto; padding: 0; overflow: hidden;
+  color: var(--txt); background: var(--panel2); border: 1px solid rgba(var(--amber-rgb), .55); box-shadow: 0 30px 80px rgba(0, 0, 0, .7), 0 0 40px rgba(var(--amber-rgb), .08); }
+.cafe-w[open] { display: flex; flex-direction: column; animation: palin .16s var(--ease); }
+.cafe-w::backdrop { background: rgba(2, 3, 4, .72); }
+.cafe-t { flex: none; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 12px; padding: 10px 10px 12px 16px; border-bottom: 1px solid var(--line2); }
+.cafe-t h2 { margin: 0; font-size: 1.15rem; color: var(--amber); }
+.cafe-t p { grid-column: 1 / -1; margin: 0; padding-right: 6px; font-size: .9rem; }
+.cafe-x { width: 44px; height: 44px; padding: 0; background: none; border: 1px solid var(--line2); color: var(--hi); font: 400 24px/1 var(--f-mono); cursor: pointer; }
+.cafe-x:hover, .cafe-x:focus-visible { border-color: var(--amber); color: var(--amber); }
+.cafe-f { flex: 1 1 auto; min-height: 0; display: grid; }
+.cafe-f > * { grid-area: 1 / 1; }
+.cafe-f p { place-self: center; margin: 0; font: 400 13px var(--f-mono); color: var(--mute); }
+.cafe-f iframe { width: 100%; height: 100%; border: 0; background: #fff; opacity: 0; transition: opacity .2s; }
+.cafe-f iframe.on { opacity: 1; }
+.cafe-b { flex: none; margin: 0; padding: 8px 16px 10px; border-top: 1px solid var(--line2); font-size: .8rem; color: var(--mute); }
+.cafe-b a { display: inline-block; padding: 4px 0; }
+@media (max-width: 640px) { .cafe-w { width: 100vw; height: 100dvh; border: 0; } }
+@media (max-height: 520px) { .cafe-w { width: min(640px, 100vw); height: 100dvh; } .cafe-t { padding: 4px 6px 4px 16px; } .cafe-t p { display: none; } .cafe-b { padding: 2px 16px; } .cafe-b span { display: none; } }
 @media print {
   .hfx { display: none; }
   body::after, .hud, .foot, .copy, .totop { display: none !important; }

@@ -20,6 +20,8 @@ TOOLS = os.path.join(ROOT, "tools")
 BASE = "/INDFORGE/"
 SITE = "https://indforge-studio.github.io/INDFORGE/"
 WORKSHOP = "https://reforger.armaplatform.com/workshop/"
+# Support page. site.js opens its window over the site; nothing is requested from Buy Me a Coffee before the click.
+COFFEE = "https://buymeacoffee.com/indforge.studio"
 BASE_GAME = "58D0FB3206B6F859"
 
 ALL_LANGS = [
@@ -510,6 +512,7 @@ def icon(name):
         "rating": '<path d="M7 11v9H4v-9zM7 11l4-7c1.6 0 2.4 1 2 2.6L12.4 10H19c1.2 0 2 1 1.8 2.2l-1.3 6.2c-.2 1-1 1.6-2 1.6H7"/>',
         "subs": '<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/>',
         "dl": '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+        "mug": '<path d="M5 10h11v8.5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM16 12h2a2.2 2.2 0 0 1 0 5.6h-2"/><path class="steam" d="M8 7c-1.1-1.3 1.1-2.2 0-3.8M12.5 7c-1.1-1.3 1.1-2.2 0-3.8"/>',
     }
     return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">%s</svg>' % paths[name]
 
@@ -1171,8 +1174,9 @@ def srv_strip():
     return """<div class="srv" data-live="%s">
     <span class="srv-l"><span class="srv-ping" aria-hidden="true"><i></i><i></i></span>%s</span>
     <span class="srv-mid"><span class="srv-name">%s</span>%s</span>
-    <button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>
-  </div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"))
+    <span class="srv-r"><button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>%s</span>
+  </div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
+                 ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"))
 
 
 def home():
