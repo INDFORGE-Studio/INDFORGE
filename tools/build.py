@@ -1111,10 +1111,11 @@ def mod_page(slug):
                          t("sec.incoming.d", "p", "dim", {"v": m["version"]})))
     elif has("new"):
         parts.append(sec("new", "sec.new", '<ul class="feat">%s</ul>%s' % (tl(k + "new"), gallery(slug)), "02B"))
+    at = "BC" if len(parts) == 2 else "CD"  # 02B is free when there is nothing new
     if has("guide"):
-        parts.append(sec("guide", k + "guide_h", '<ol class="steps">%s</ol>' % tl(k + "guide"), "02C"))
+        parts.append(sec("guide", k + "guide_h", '<ol class="steps">%s</ol>' % tl(k + "guide"), "02" + at[0]))
     if has("ctl_a"):
-        parts.append(sec("controls", "sec.controls", controls(slug), "02D"))
+        parts.append(sec("controls", "sec.controls", controls(slug), "02" + at[1]))
     if has("setup"):
         parts.append(sec("setup", "sec.setup", '<ol class="steps">%s</ol>' % tl(k + "setup"), "03"))
     if has("admin"):
