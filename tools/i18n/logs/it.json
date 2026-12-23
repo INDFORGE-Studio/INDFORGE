@@ -1,5 +1,4 @@
 {
- "q.6b08eb5591": "- La base Airfield North è stata spostata alla segheria (Sawmill 01), con le sue pattuglie e i suoi contrattacchi.\n- Cessna 172 civile all'aeroporto; elicottero russo disarmato alla segheria.",
  "q.f8d579b195": "- Aggiornamento per la v1.9",
  "q.7c192be8d5": "Semplice aggiornamento alla versione 1.6",
  "q.b990fa3c60": "- Sempre di più, sempre di più... Non va bene, la droga fa male.",
@@ -113,6 +112,16 @@
  "q.837695d17d": "Tutti i nuovi testi sono nelle 13 lingue del gioco.",
  "q.ed85f24952": "$profile:INDFORGE_AlliedHQ/config.json: due nuove chiamate, SupplyDrop e VehicleDrop, con le stesse impostazioni delle altre (SupplyCost, CooldownSeconds 600, Dispersion 10, Enabled...). Vengono aggiunte automaticamente al tuo file, i tuoi valori restano. I file di impostazioni vengono letti all'avvio del server.",
  "q.066eebef8e": "Lista delle mod: le stesse della 2.3.2, in un nuovo ordine di caricamento (sotto).",
- "q.957350e6e6": "- Due nuove chiamate sul tablet del QG alleato: una cassa di rifornimenti (materiale medico, lanciarazzi e fucili pesanti con le loro munizioni) e un MRZR, entrambi lanciati con il paracadute vicino al punto che scegli.\n- Ogni chiamata del tablet è pagata con i rifornimenti del tuo QG: la cassa costa 400, l'MRZR 150. Il QG ora ti dice quanto gli resta dopo ogni chiamata.\n- I lanci sono impossibili con il maltempo, come l'attacco aereo, e rifiutati vicino all'acqua. Il vento li sposta: scegli un terreno aperto.\n- Game Master: il radar di sorveglianza aerea è ora elencato tra le composizioni US.\n- Tutti i nuovi testi sono nelle 13 lingue del gioco.\n\nChangelog completo, note per gli amministratori del server e lista completa delle mod:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
- "q.cae08af630": "V1.0.6 IL DISTURBATORE DI DRONI PORTA L'AQUILA US\n\n- Game Master: il Disturbatore di droni costruibile mostra ora l'emblema della fazione US sulla sua scheda, come gli altri edifici della base US.\n\nAmministratori di server: niente da fare. Nessuna nuova dipendenza, nessuna nuova impostazione."
+ "q.cae08af630": "V1.0.6 IL DISTURBATORE DI DRONI PORTA L'AQUILA US\n\n- Game Master: il Disturbatore di droni costruibile mostra ora l'emblema della fazione US sulla sua scheda, come gli altri edifici della base US.\n\nAmministratori di server: niente da fare. Nessuna nuova dipendenza, nessuna nuova impostazione.",
+ "q.ab53372dc7": "La mappa di Everon mostra ora ciò che la missione aggiunge all'isola: foreste, i due ponti, castelli, bastioni, la piattaforma petrolifera e altri edifici, disegnati nello stile della mappa originale.",
+ "q.35a19b79b8": "Le basi, i relè e i luoghi di Everon hanno ora il loro nome nelle 13 lingue del gioco.",
+ "q.5fd4565046": "I testi lunghi in giapponese e cinese vanno ora a capo correttamente.",
+ "q.3573a567c1": "Niente da fare: nessuna nuova impostazione, nessuna nuova dipendenza, stessa lista delle mod della 2.4.0.",
+ "q.8bafd59ca1": "Le basi e i relè di Belleau Wood hanno ora il loro nome nelle 13 lingue del gioco.",
+ "q.6545179f0f": "La torre dell'aeroporto nord diventa la Torre della segheria, e il suo relè si trova accanto alla segheria con due antenne FIA.",
+ "q.84cbfe3f4a": "Rimosso il gestore di percezione dell'IA doppio della missione.",
+ "q.04d01cda11": "Tutte le novità di INDFORGE - Conflict PvE 2.5.0 sono incluse.",
+ "q.14266d1af3": "Niente da fare: nessuna nuova impostazione, nessuna nuova dipendenza.",
+ "q.14baf3949f": "- La mappa di Everon mostra ora ciò che la missione aggiunge all'isola: foreste, i due ponti, castelli, bastioni, la piattaforma petrolifera e altri edifici, disegnati nello stile della mappa originale.\n- Le basi, i relè e i luoghi di Everon hanno ora il loro nome nelle 13 lingue del gioco.\n- I testi lunghi in giapponese e cinese vanno ora a capo correttamente.\n\nChangelog completo, note per gli amministratori del server e lista completa delle mod:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+ "q.83897db938": "- Una piccola cosa dimenticata nella v0.0.5: l'immagine della mod è cambiata\n\nChangelog completo, note per gli amministratori del server e lista completa delle mod:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/"
 }

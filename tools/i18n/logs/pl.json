@@ -1,5 +1,4 @@
 {
- "q.6b08eb5591": "- Baza Airfield North przeniesiona do tartaku (Sawmill 01), razem z patrolami i kontratakami.\n- Cywilna Cessna 172 na lotnisku; nieuzbrojony rosyjski śmigłowiec przy tartaku.",
  "q.f8d579b195": "- Aktualizacja do v1.9",
  "q.7c192be8d5": "Prosta aktualizacja do wersji 1.6",
  "q.b990fa3c60": "- Zawsze więcej, zawsze więcej... To nie jest dobre, narkotyki są złe.",
@@ -113,6 +112,16 @@
  "q.837695d17d": "Wszystkie nowe teksty są w 13 językach gry.",
  "q.ed85f24952": "$profile:INDFORGE_AlliedHQ/config.json: dwa nowe wezwania, SupplyDrop i VehicleDrop, z tymi samymi ustawieniami co pozostałe (SupplyCost, CooldownSeconds 600, Dispersion 10, Enabled...). Są dodawane do twojego pliku automatycznie, twoje własne wartości zostają zachowane. Pliki ustawień są odczytywane przy starcie serwera.",
  "q.066eebef8e": "Lista modów: te same mody co w 2.3.2, w nowej kolejności ładowania (poniżej).",
- "q.957350e6e6": "- Dwa nowe wezwania na tablecie sojuszniczego dowództwa: skrzynia zaopatrzenia (sprzęt medyczny, wyrzutnie i ciężkie karabiny z amunicją) i MRZR, oba zrzucane na spadochronie blisko wybranego punktu.\n- Każde wezwanie z tabletu jest opłacane z zaopatrzenia twojego dowództwa: skrzynia kosztuje 400, MRZR 150. Dowództwo podaje teraz po każdym wezwaniu, ile mu zostało.\n- Zrzuty są niemożliwe przy złej pogodzie, tak jak nalot, i odrzucane blisko wody. Wiatr je znosi: wybierz otwarty teren.\n- Game Master: radar dozoru powietrznego jest teraz na liście kompozycji US.\n- Wszystkie nowe teksty są w 13 językach gry.\n\nPełny changelog, uwagi dla administratorów serwera i kompletna lista modów:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
- "q.cae08af630": "V1.0.6 ZAGŁUSZARKA DRONÓW NOSI ORŁA US\n\n- Game Master: Zagłuszarka dronów do zbudowania ma teraz na swojej karcie emblemat frakcji US, tak jak inne budynki bazy US.\n\nAdministratorzy serwerów: nic nie trzeba robić. Żadnej nowej zależności, żadnego nowego ustawienia."
+ "q.cae08af630": "V1.0.6 ZAGŁUSZARKA DRONÓW NOSI ORŁA US\n\n- Game Master: Zagłuszarka dronów do zbudowania ma teraz na swojej karcie emblemat frakcji US, tak jak inne budynki bazy US.\n\nAdministratorzy serwerów: nic nie trzeba robić. Żadnej nowej zależności, żadnego nowego ustawienia.",
+ "q.ab53372dc7": "Mapa Everonu pokazuje teraz to, co misja dodaje do wyspy: lasy, dwa mosty, zamki, wały, platformę wiertniczą i inne budynki, narysowane w stylu oryginalnej mapy.",
+ "q.35a19b79b8": "Bazy, przekaźniki i miejsca Everonu mają teraz nazwy w 13 językach gry.",
+ "q.5fd4565046": "Długie teksty japońskie i chińskie są teraz poprawnie dzielone na końcu wiersza.",
+ "q.3573a567c1": "Nic nie trzeba robić: żadnego nowego ustawienia, żadnej nowej zależności, ta sama lista modów co w 2.4.0.",
+ "q.8bafd59ca1": "Bazy i przekaźniki Belleau Wood mają teraz nazwy w 13 językach gry.",
+ "q.6545179f0f": "Wieża na lotnisku północnym to teraz Wieża przy tartaku, a jej przekaźnik stoi obok tartaku z dwiema antenami FIA.",
+ "q.84cbfe3f4a": "Usunięto zdublowany menedżer percepcji SI w misji.",
+ "q.04d01cda11": "Zawiera wszystkie nowości z INDFORGE - Conflict PvE 2.5.0.",
+ "q.14266d1af3": "Nic nie trzeba robić: żadnego nowego ustawienia, żadnej nowej zależności.",
+ "q.14baf3949f": "- Mapa Everonu pokazuje teraz to, co misja dodaje do wyspy: lasy, dwa mosty, zamki, wały, platformę wiertniczą i inne budynki, narysowane w stylu oryginalnej mapy.\n- Bazy, przekaźniki i miejsca Everonu mają teraz nazwy w 13 językach gry.\n- Długie teksty japońskie i chińskie są teraz poprawnie dzielone na końcu wiersza.\n\nPełny changelog, uwagi dla administratorów serwera i kompletna lista modów:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+ "q.83897db938": "- Drobiazg, o którym zapomniałem w v0.0.5: zmienił się obraz moda\n\nPełny changelog, uwagi dla administratorów serwera i kompletna lista modów:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/"
 }

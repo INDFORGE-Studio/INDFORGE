@@ -433,6 +433,9 @@
     "<b>Garrisons</b> in Enhanced Compositions buildings."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.5.0, a complete map of Everon:</b> the 2D map now shows what the mission adds to the island: forests, the two bridges, castles, ramparts, the oil rig and other buildings, drawn in the style of the original map. The RHS GPS watch and one drone screen keep their own picture of the island, without these additions.",
+    "<b>Place names in your language:</b> the bases, relays and places of Everon now have their names in the 13 languages of Arma Reforger. Long Japanese and Chinese texts also break properly at the end of a line.",
+    "<b>Server admins, 2.5.0:</b> nothing to do. No new setting, no new dependency, same mod list as 2.4.0.",
     "<b>Version 2.4.0, airdrops from the allied HQ tablet:</b> a supply crate (medical gear, launchers and heavy rifles with their ammunition, 400 supplies) or an MRZR (150 supplies) falls under a parachute near the point you choose. 10 minutes between two calls of the same kind, grounded by bad weather, refused next to water. The wind carries them: choose open ground.",
     "<b>What your HQ has left:</b> every tablet call is paid from the supplies of your HQ, which now tells you what remains after each call.",
     "<b>Game Master:</b> the air search radar is now listed with the US compositions.",
@@ -501,6 +504,11 @@
     "Random weapon caches: switched off on this map for now, coming soon."
   ],
   "m.forest.new": [
+    "<b>Version 0.0.6:</b> new picture for the mod. Its content is that of version 0.0.5, below.",
+    "<b>Version 0.0.5, place names in your language:</b> the bases and relays of Belleau Wood now have their names in the 13 languages of Arma Reforger.",
+    "<b>Sawmill Tower - 01:</b> the north airfield tower takes this name, and its relay now stands next to the sawmill, with two FIA antennas.",
+    "<b>AI:</b> the duplicate perception manager of the mission is removed.",
+    "<b>Server admins:</b> nothing to do. No new setting, no new dependency.",
     "<b>Up to date with INDFORGE - Conflict PvE 2.1.0:</b> everything new in Conflict PvE now comes to Belleau Wood.",
     "<b>Server freezes fixed:</b> AI spawn within a budget around each player.",
     "<b>Enemy HQ:</b> attack plans, road ambushes, roadblocks, mortar recon-strikes, air strikes, Geran raids.",
@@ -508,7 +516,7 @@
     "<b>Fewer dependencies:</b> Thomoskis Modernised FIA and AWM - Summer Version are no longer required.",
     "<b>Workshop dependency list restored.</b>"
   ],
-  "m.forest.new_note": "These changes come with Conflict PvE 2.1.0. Those of Conflict PvE 2.2 and 2.3 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
+  "m.forest.new_note": "The Conflict PvE changes in this list came with its version 2.1.0. Those of Conflict PvE 2.2 to 2.5 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
   "m.forest.admin": [
     "Same server profile files as Conflict PvE: the settings and commands of the admin console apply here too.",
     "Set <code>game.scenarioId</code> to the scenario ID above and use the full mods block below: Forest, Conflict PvE and its dependencies, Belleau Wood and the two railway mods."

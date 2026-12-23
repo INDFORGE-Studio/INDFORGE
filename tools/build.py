@@ -429,11 +429,17 @@ CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # Every build of a slug keeps its section and anchor on the mod page (newest first); only the latest
 # one must match the dependency list shown on the page.
 BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0"), ("bdb895f", "2.2.1", "2.3.0"),
-                           ("4199544", "2.3.1", "2.3.2"), ("d03d649", "2.3.2", "2.4.0")],
-          "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
+                           ("4199544", "2.3.1", "2.3.2"), ("d03d649", "2.3.2", "2.4.0"), ("8cb344d", "2.4.0", "2.5.0")],
+          "forest": [("b2e7e63", "0.0.2", "0.0.3"), ("0a79f51", "0.0.4", "0.0.5")]}
 # Latest builds whose server mod list is no longer the page's dependency list, because a later version changed it:
 # (slug, build) -> (slug of the mod that changed the list, its version). The mods added and removed are worked out.
-LATER_LIST = {("forest", "b2e7e63"): ("conflict-pve", "2.4.0")}
+LATER_LIST = {}
+# Pictures that already carry their own corner frame and a logo at the bottom left: the site adds neither its frame nor
+# its caption, which would sit on the logo on phones.
+OWN_FRAME = {"conflict-pve", "forest"}
+HUD_CAPTION = """      <span class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <figcaption class="mono" aria-hidden="true">IMG // %s // %s</figcaption>
+"""
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
 # Images shown under a mod's "What's new" list: slug -> (folder in assets/img, names, wide ones).
@@ -1097,14 +1103,12 @@ def mod_page(slug):
     </div>
     <figure class="hero-img">
       <img src="%sassets/img/mods/%s.webp" width="960" height="%d" alt="%s" fetchpriority="high" decoding="async">
-      <span class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <figcaption class="mono" aria-hidden="true">IMG // %s // %s</figcaption>
-    </figure>
+%s    </figure>
   </div>
 </section>""" % (url(), t("nav.home"), BASE, t("nav.mods"), t("cat." + cat), i + 1, t("cat." + cat), H(name(m)),
                  t(k + "tag", "p", "lead"), chips(slug), H("v" + m["version"]) if m["version"] else "",
                  ws_btn, t("sec.deps"), BASE, slug, 540, H(name(m)),
-                 slug.upper(), m["guid"] or "████████████████")
+                 "" if slug in OWN_FRAME else HUD_CAPTION % (slug.upper(), m["guid"] or "████████████████"))
 
     parts = []
     ov = tl(k + "intro", "p")

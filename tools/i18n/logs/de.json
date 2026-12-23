@@ -1,5 +1,4 @@
 {
- "q.6b08eb5591": "- Die Basis Airfield North wurde ins Sägewerk (Sawmill 01) verlegt, mit ihren Patrouillen und Gegenangriffen.\n- Ziviles Cessna 172 auf dem Flugplatz; unbewaffneter russischer Hubschrauber am Sägewerk.",
  "q.f8d579b195": "- Update für v1.9",
  "q.7c192be8d5": "Einfaches Update auf Version 1.6",
  "q.b990fa3c60": "- Immer mehr, immer mehr... Das ist nicht gut, Drogen sind schlecht.",
@@ -113,6 +112,16 @@
  "q.837695d17d": "Alle neuen Texte gibt es in den 13 Sprachen des Spiels.",
  "q.ed85f24952": "$profile:INDFORGE_AlliedHQ/config.json: zwei neue Anforderungen, SupplyDrop und VehicleDrop, mit denselben Einstellungen wie die anderen (SupplyCost, CooldownSeconds 600, Dispersion 10, Enabled...). Sie werden automatisch in deine Datei eingetragen, deine eigenen Werte bleiben erhalten. Die Einstellungsdateien werden beim Serverstart gelesen.",
  "q.066eebef8e": "Mod-Liste: dieselben Mods wie 2.3.2, in neuer Ladereihenfolge (unten).",
- "q.957350e6e6": "- Zwei neue Anforderungen auf dem Tablet des verbündeten HQ: eine Nachschubkiste (Sanitätsmaterial, Raketenwerfer und schwere Gewehre mit Munition) und ein MRZR, beide am Fallschirm nahe dem gewählten Punkt abgeworfen.\n- Jede Anforderung über das Tablet wird aus den Vorräten deines HQ bezahlt: Die Kiste kostet 400, der MRZR 150. Das HQ sagt dir jetzt nach jeder Anforderung, was übrig ist.\n- Abwürfe sind bei schlechtem Wetter nicht möglich, wie der Luftschlag, und werden in Wassernähe abgelehnt. Der Wind trägt sie davon: Wähle offenes Gelände.\n- Game Master: Das Luftraumüberwachungsradar steht jetzt bei den US-Kompositionen.\n- Alle neuen Texte gibt es in den 13 Sprachen des Spiels.\n\nVollständiges Changelog, Hinweise für Server-Admins und die komplette Mod-Liste:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
- "q.cae08af630": "V1.0.6 DER DROHNEN-STÖRSENDER TRÄGT DEN US-ADLER\n\n- Game Master: Der baubare Drohnen-Störsender zeigt jetzt das Emblem der US-Fraktion auf seiner Karte, wie die anderen US-Basisgebäude.\n\nServer-Admins: nichts zu tun. Keine neue Abhängigkeit, keine neue Einstellung."
+ "q.cae08af630": "V1.0.6 DER DROHNEN-STÖRSENDER TRÄGT DEN US-ADLER\n\n- Game Master: Der baubare Drohnen-Störsender zeigt jetzt das Emblem der US-Fraktion auf seiner Karte, wie die anderen US-Basisgebäude.\n\nServer-Admins: nichts zu tun. Keine neue Abhängigkeit, keine neue Einstellung.",
+ "q.ab53372dc7": "Die Karte von Everon zeigt jetzt, was die Mission der Insel hinzufügt: Wälder, die beiden Brücken, Burgen, Wälle, die Bohrinsel und weitere Gebäude, gezeichnet im Stil der Originalkarte.",
+ "q.35a19b79b8": "Die Basen, Relaisstationen und Orte von Everon haben jetzt Namen in den 13 Sprachen des Spiels.",
+ "q.5fd4565046": "Lange japanische und chinesische Texte werden jetzt am Zeilenende richtig umbrochen.",
+ "q.3573a567c1": "Nichts zu tun: keine neue Einstellung, keine neue Abhängigkeit, dieselbe Mod-Liste wie 2.4.0.",
+ "q.8bafd59ca1": "Die Basen und Relaisstationen von Belleau Wood haben jetzt Namen in den 13 Sprachen des Spiels.",
+ "q.6545179f0f": "Der Turm am Nordflugplatz heißt jetzt Turm Sägewerk, und seine Relaisstation steht mit zwei FIA-Antennen neben dem Sägewerk.",
+ "q.84cbfe3f4a": "Der doppelte KI-Wahrnehmungsmanager der Mission ist entfernt.",
+ "q.04d01cda11": "Alles Neue aus INDFORGE - Conflict PvE 2.5.0 ist mit dabei.",
+ "q.14266d1af3": "Nichts zu tun: keine neue Einstellung, keine neue Abhängigkeit.",
+ "q.14baf3949f": "- Die Karte von Everon zeigt jetzt, was die Mission der Insel hinzufügt: Wälder, die beiden Brücken, Burgen, Wälle, die Bohrinsel und weitere Gebäude, gezeichnet im Stil der Originalkarte.\n- Die Basen, Relaisstationen und Orte von Everon haben jetzt Namen in den 13 Sprachen des Spiels.\n- Lange japanische und chinesische Texte werden jetzt am Zeilenende richtig umbrochen.\n\nVollständiges Changelog, Hinweise für Server-Admins und die komplette Mod-Liste:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+ "q.83897db938": "- Eine Kleinigkeit, die ich bei v0.0.5 vergessen habe: Das Bild der Mod ist neu\n\nVollständiges Changelog, Hinweise für Server-Admins und die komplette Mod-Liste:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/"
 }

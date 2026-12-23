@@ -42,7 +42,7 @@ def over(base, top):
 
 def scene():
     """Conflict PvE battle still (helicopters, smoke, impact; its badge left out), in an amber/black duotone."""
-    src = Image.open(os.path.join(ROOT, "assets", "img", "mods", "conflict-pve.webp")).convert("RGB")
+    src = Image.open(os.path.join(ROOT, "tools", "src", "scene.webp")).convert("RGB")
     src = src.crop((612, 30, 960, 291)).resize((840, 630), Image.LANCZOS)
     canvas = Image.new("RGB", (W, H), BG)
     canvas.paste(src, (W - 840, 0))
