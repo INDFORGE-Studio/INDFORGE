@@ -546,7 +546,7 @@
     if (idx) return Promise.resolve(idx);
     return fetch(BASE + "assets/search.json?v=" + VER).then(function (r) { return r.json(); }).then(function (d) { idx = d; return d; });
   }
-  function norm(s) { return plain(String(s || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function norm(s) { return plain(String(s || "")).replace(/\u00a0/g, " ").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function buildPal() {
     pal = doc.createElement("div"); pal.className = "pal"; pal.hidden = true;
     pal.setAttribute("role", "dialog"); pal.setAttribute("aria-modal", "true"); pal.setAttribute("aria-label", plain(tr("nav.search", "Search")));

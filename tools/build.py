@@ -201,6 +201,22 @@ def flatten(d):
 
 
 # ---------------------------------------------------------------- i18n
+_NOT_PROSE = re.compile(r"(<(code|pre)\b.*?</\2>|<[^>]+>)", re.S)
+_UNIT = re.compile(r"(?<=\d) (?=(?:m/s|km|kg|m|s|%|м/с|км|кг|м|с)(?!\w))")
+_KEYS = re.compile(r"(?<!\w)([A-ZА-Я]{1,2}) / (?=[A-ZА-Я]{1,2}(?!\w))")
+
+
+def tie(s, french):
+    """No-break spaces where a line must not break: numbers and units, pairs of keys, French punctuation. Code and tags untouched."""
+    out = _NOT_PROSE.split(s)
+    for i in range(0, len(out), 3):  # 3 parts per match: prose, tag or code, tag name
+        x = _KEYS.sub("\\1\u00a0/\u00a0", _UNIT.sub("\u00a0", out[i]))
+        out[i] = re.sub(r" (?=[:;!?»])", "\u00a0", x).replace("« ", "«\u00a0") if french else x
+        if i + 2 < len(out):
+            out[i + 2] = ""
+    return "".join(out)
+
+
 SRC = {l: load(os.path.join(TOOLS, "i18n", l + ".json")) for l, _ in LANGS}
 # Tips texts live apart: written in French first, the other languages get the French text
 # until their own tools/i18n/tips/<lang>.json exists.
@@ -263,7 +279,7 @@ for _l in SRC:
     if _extra:
         print("log i18n %s: %d stale entries ignored" % (_l, len(_extra)))
     SRC[_l].update({k: H(_d.get(k) or LOG_EN[k]) for k in LOG_EN})
-FLAT = {l: flatten(SRC[l]) for l in SRC}
+FLAT = {l: {k: tie(v, l == "fr" or TIPS_FR_ONLY and k.startswith("tips.") and v == SRC["fr"].get(k)) for k, v in flatten(SRC[l]).items()} for l in SRC}
 E = FLAT["en"]
 for l, d in FLAT.items():
     miss = set(E) - set(d)
@@ -375,7 +391,7 @@ for _l, _ in LANGS[1:]:
     _extra = set(_d) - set(CFG_EN)
     if _extra:
         print("cfg i18n %s: %d stale entries ignored" % (_l, len(_extra)))
-    CFG_TR[_l] = {k: _d.get(k) or CFG_EN[k] for k in CFG_EN}
+    CFG_TR[_l] = {k: tie(_d.get(k) or CFG_EN[k], _l == "fr") for k in CFG_EN}
 CFG_VER = hashlib.sha1(json.dumps(CFG_TR, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:10]
 _FLOAT = re.compile(r"-?\d+\.\d{7,}")
 
