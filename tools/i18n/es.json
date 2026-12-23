@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "Nuevo en Conflict PvE 2.1.0. Se lee al inicio de cada sesión. Comando de administración: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nuevo en Conflict PvE 2.1.0: ajustes del camión Radar/Inhibidor Bigfoot.",
-  "cfg.alliedhq": "Nuevo en Conflict PvE 2.2.0: la tableta del cuartel general aliado. Contacto por radio, alcance, retransmisión por camión radar y cuartel general móvil, aviso a los jugadores aliados cerca del objetivo y, para cada llamada (ataque aéreo, 155 mm, mortero de 81 mm), su coste en suministros, su tiempo de espera y su retardo. Desde la 2.3.2, también lo que dice el comandante del cuartel general por radio en cada respuesta.",
+  "cfg.alliedhq": "Nuevo en Conflict PvE 2.2.0: la tableta del cuartel general aliado. Contacto por radio, alcance, retransmisión por camión radar y cuartel general móvil, aviso a los jugadores aliados cerca del objetivo y, para cada llamada (ataque aéreo, 155 mm, mortero de 81 mm), su coste en suministros, su tiempo de espera y su retardo. Desde la 2.3.2, también lo que dice el comandante del cuartel general por radio en cada respuesta. Desde la 2.4.0, también los lanzamientos de la caja de suministros y del MRZR (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "Nuevo en Conflict PvE 2.2.0: lo que hacen aparecer algunos puntos de vehículos ambientales de Everon. El aeródromo: civil (Cessna 172). El puerto de St Pierre: un helicóptero del bando que tiene la base más cercana, civil cuando no se puede saber el bando, nunca armado.",
   "cfg.vehicleunstuck": "Nuevo en Conflict PvE 2.2.0: las patrullas de vehículos IA que dejan de circular vuelven a ponerse en marcha. Primero un relanzamiento (vehículo y waypoint devueltos), luego un traslado fuera de la vista de los jugadores y, por último, la tripulación sigue a pie. Nunca se borra nada. Se lee al inicio de cada sesión. Comando de administración: <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "Cuartel",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>Cuartel general enemigo.</b> Los grupos de cazadores solo actúan con inteligencia: un dron enemigo o una patrulla que te detecta a ti o a tu vehículo. Van adonde deberías estar ya, rastrean la zona, marchan en columna y se despliegan en línea al contacto.",
+    "<b>Tableta del cuartel general aliado</b> (arsenal US, 25 suministros). Un líder de escuadra que la lleve abre el mapa y pide, en contacto por radio con el cuartel general: ataque aéreo, artillería de 155 mm, mortero de 81 mm, caja de suministros o MRZR en paracaídas. Cada llamada se paga con los suministros de tu cuartel general.",
     "<b>Captura de generador</b> (con Enhanced Compositions). Repara el generador del cuartel general de la FIA con una llave y llénalo de combustible (18 L, unos 20 s) mientras suena la sirena de la base. Se requiere contacto por radio con tu cuartel general.",
     "<b>Economía de combustible.</b> Un generador en marcha da a su base suministros por cada litro que quema: 15 con bidones, 22,5 con un depósito o una estación de combustible aliados, 30 con el camión cisterna M1091 desplegado. Una base con generador guarda como máximo 1500 suministros. Despliega el camión cisterna parado y vacío: su cabina queda bloqueada mientras está desplegado.",
     "<b>Sabotaje y brecha.</b> Unos 30 s después de una captura, el soldado enemigo más cercano intenta inutilizar el generador. Rodéalo de muros HESCO y un zapador vuela el muro más cercano: mátalo o desactiva las cargas en 20 s.",
@@ -428,6 +429,10 @@
     "<b>Guarniciones</b> en los edificios de Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versión 2.4.0, lanzamientos desde la tableta del cuartel general aliado:</b> una caja de suministros (material médico, lanzacohetes y fusiles pesados con su munición, 400 suministros) o un MRZR (150 suministros) cae en paracaídas cerca del punto que elijas. 10 minutos entre dos llamadas del mismo tipo, imposible con mal tiempo, rechazado junto al agua. El viento los arrastra: elige un terreno despejado.",
+    "<b>Lo que le queda a tu cuartel general:</b> cada llamada de la tableta se paga con los suministros de tu cuartel general, que ahora te dice cuánto le queda después de cada llamada.",
+    "<b>Game Master:</b> el radar de vigilancia aérea aparece ahora entre las composiciones US.",
+    "<b>Administradores de servidor, 2.4.0:</b> los mismos mods que en 2.3.2, en un nuevo orden de carga. Los dos lanzamientos se añaden automáticamente a tu <code>INDFORGE_AlliedHQ/config.json</code> y se conservan tus propios valores.",
     "<b>Versión 2.3.2, en tu idioma:</b> todos los textos INDFORGE de la misión siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
     "<b>El cuartel general aliado responde por radio:</b> la voz de su comandante, un pitido y el panel de radio para cada llamada aceptada o rechazada, y un aviso antes de que caiga fuego aliado cerca de ti. Hace falta un AN/PRC-152 para oír la voz; la respuesta escrita llega siempre.",
     "<b>Mensajes de radio más legibles:</b> panel oscuro, texto más grande, 12 segundos en pantalla, tanto para el cuartel general como para las alertas de dron, caza, mortero, Geran y misil de crucero.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "Nuevo en Conflict PvE 2.3.0: las incursiones en helicóptero del cuartel general enemigo, en paracaídas o con aterrizaje de asalto. Sustituyen a los lanzamientos de AI Airborne. El tamaño y el uniforme del equipo se ajustan en <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando de administración: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Helicópteros enemigos",
   "m.rcd-wcs.new": [
+    "<b>Versión 1.0.6, Game Master:</b> el Inhibidor de drones construible muestra ahora el emblema de la facción US en su ficha, como los demás edificios de base US.",
     "<b>Versión 1.0.5, en tu idioma:</b> el Inhibidor de drones (nombre y descripción), su interruptor, la mochila inhibidora y las gafas para drones siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado. Los drones, el controlador, la antena y las baterías conservan los nombres del mod original, Realistic Combat Drones.",
     "<b>Game Master:</b> el Inhibidor de drones aparece ahora también entre las composiciones, junto a los demás edificios de base.",
     "<b>Administradores de servidor:</b> nada que hacer. Ninguna dependencia nueva, ningún ajuste nuevo."

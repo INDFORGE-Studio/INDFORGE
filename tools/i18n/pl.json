@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "Nowość w Conflict PvE 2.1.0. Odczytywany na początku każdej sesji. Polecenie admina: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nowość w Conflict PvE 2.1.0: ustawienia ciężarówki Radar/Zagłuszarka Bigfoot.",
-  "cfg.alliedhq": "Nowość w Conflict PvE 2.2.0: tablet sojuszniczego dowództwa. Łączność radiowa, zasięg, przekazywanie przez ciężarówkę radarową i mobilne dowództwo, ostrzeżenie przyjaznych graczy przy celu oraz dla każdego wezwania (nalot, 155 mm, moździerz 81 mm) jego koszt w zaopatrzeniu, czas odnowienia i opóźnienie. Od wersji 2.3.2 także to, co dowódca mówi przez radio przy każdej odpowiedzi.",
+  "cfg.alliedhq": "Nowość w Conflict PvE 2.2.0: tablet sojuszniczego dowództwa. Łączność radiowa, zasięg, przekazywanie przez ciężarówkę radarową i mobilne dowództwo, ostrzeżenie przyjaznych graczy przy celu oraz dla każdego wezwania (nalot, 155 mm, moździerz 81 mm) jego koszt w zaopatrzeniu, czas odnowienia i opóźnienie. Od wersji 2.3.2 także to, co dowódca mówi przez radio przy każdej odpowiedzi. Od wersji 2.4.0 także zrzuty skrzyni zaopatrzenia i MRZR (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "Nowość w Conflict PvE 2.2.0: co pojawia się w niektórych punktach pojazdów otoczenia na Everon. Lotnisko: cywilny (Cessna 172). Port St Pierre: śmigłowiec strony, która trzyma najbliższą bazę, cywilny, gdy nie da się ustalić strony, nigdy nie jest uzbrojony.",
   "cfg.vehicleunstuck": "Nowość w Conflict PvE 2.2.0: patrole AI w pojazdach, które przestały jechać, znów ruszają. Najpierw ponowne wydanie rozkazu (pojazd i punkt trasy oddane), potem przeniesienie poza wzrok graczy, na końcu załoga idzie dalej pieszo. Nic nigdy nie jest usuwane. Odczytywany na początku każdej sesji. Polecenie admina: <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "Sztab",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>Dowództwo wroga.</b> Grupy łowców ruszają tylko na podstawie wywiadu: drona wroga lub patrolu, który zauważy ciebie albo twój pojazd. Zmierzają tam, gdzie powinieneś już być, przeszukują teren, maszerują w kolumnie i rozwijają się w linię w kontakcie.",
+    "<b>Tablet sojuszniczego dowództwa</b> (arsenał US, 25 zaopatrzenia). Dowódca drużyny, który go nosi, otwiera mapę i przy łączności radiowej z dowództwem wzywa: nalot, artylerię 155 mm, moździerz 81 mm, skrzynię zaopatrzenia lub MRZR na spadochronie. Każde wezwanie jest opłacane z zaopatrzenia twojego dowództwa.",
     "<b>Przejęcie generatora</b> (z Enhanced Compositions). Napraw generator dowództwa FIA kluczem, potem wlej paliwo (18 L, około 20 s), gdy wyje syrena bazy. Wymagana jest łączność radiowa z twoim dowództwem.",
     "<b>Ekonomia paliwa.</b> Działający generator daje swojej bazie zaopatrzenie za każdy spalony litr: 15 z kanistrów, 22,5 z przyjaznego składu paliwa lub stacji, 30 z rozstawionej cysterny M1091. Baza z generatorem mieści najwyżej 1500 zaopatrzenia. Rozstawiaj cysternę zatrzymaną i pustą: po rozstawieniu jej kabina jest zamknięta.",
     "<b>Sabotaż i wyłamanie.</b> Około 30 s po przejęciu najbliższy żołnierz wroga próbuje wyłączyć generator. Otocz go HESCO, a saper wysadzi najbliższą ścianę: zabij go lub rozbrój ładunki w ciągu 20 s.",
@@ -428,6 +429,10 @@
     "<b>Garnizony</b> w budynkach Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Wersja 2.4.0, zrzuty z tabletu sojuszniczego dowództwa:</b> skrzynia zaopatrzenia (sprzęt medyczny, wyrzutnie i ciężkie karabiny z amunicją, 400 zaopatrzenia) lub MRZR (150 zaopatrzenia) opada na spadochronie blisko wybranego punktu. 10 minut między dwoma takimi samymi wezwaniami, niemożliwe przy złej pogodzie, odrzucane blisko wody. Wiatr je znosi: wybierz otwarty teren.",
+    "<b>Ile zostało twojemu dowództwu:</b> każde wezwanie z tabletu jest opłacane z zaopatrzenia twojego dowództwa, które teraz po każdym wezwaniu podaje, ile mu zostało.",
+    "<b>Game Master:</b> radar dozoru powietrznego jest teraz na liście kompozycji US.",
+    "<b>Administratorzy serwerów, 2.4.0:</b> te same mody co w 2.3.2, w nowej kolejności ładowania. Oba zrzuty są dodawane automatycznie do twojego <code>INDFORGE_AlliedHQ/config.json</code>, twoje własne wartości zostają zachowane.",
     "<b>Wersja 2.3.2, w twoim języku:</b> wszystkie teksty INDFORGE w misji są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
     "<b>Sojusznicze dowództwo odpowiada przez radio:</b> głos dowódcy, sygnał radiowy i panel radiowy przy każdym przyjętym lub odrzuconym wezwaniu oraz ostrzeżenie, zanim własny ogień spadnie blisko ciebie. Aby słyszeć głos, potrzebujesz AN/PRC-152; pisemna odpowiedź przychodzi zawsze.",
     "<b>Czytelniejsze komunikaty radiowe:</b> ciemny panel, większy tekst, 12 sekund na ekranie, dla dowództwa oraz alarmów o dronach, odrzutowcach, moździerzach, Geranach i pociskach manewrujących.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "Nowość w Conflict PvE 2.3.0: rajdy śmigłowcowe dowództwa wroga, na spadochronach lub z lądowaniem szturmowym. Zastępują zrzuty AI Airborne. Wielkość i wyposażenie zespołu ustawia się w <code>$profile:INDFORGE_HunterSize/config.json</code>. Polecenie admina: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Wrogie śmigłowce",
   "m.rcd-wcs.new": [
+    "<b>Wersja 1.0.6, Game Master:</b> Zagłuszarka dronów do zbudowania ma teraz na swojej karcie emblemat frakcji US, tak jak inne budynki bazy US.",
     "<b>Wersja 1.0.5, w twoim języku:</b> Zagłuszarka dronów (nazwa i opis), jej włącznik, plecak zagłuszający i gogle do drona są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym. Drony, kontroler, antena i baterie zachowują nazwy z oryginalnego moda Realistic Combat Drones.",
     "<b>Game Master:</b> Zagłuszarka dronów jest teraz także na liście kompozycji, obok innych budynków bazy.",
     "<b>Administratorzy serwerów:</b> nic nie trzeba robić. Żadnej nowej zależności, żadnego nowego ustawienia."

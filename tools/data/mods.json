@@ -7,10 +7,10 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.3.2",
-   "size": 408643869,
+   "version": "2.4.0",
+   "size": 408646953,
    "created": "2026-07-02",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -27,6 +27,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.4.0",
+     "2026-12-23"
+    ],
     [
      "2.3.2",
      "2026-12-22"
@@ -92,7 +96,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- The allied HQ now answers by radio: its commander's voice, a radio beep and the radio panel for every accepted or refused fire support call, and a warning before friendly rounds land near you.\n- Radio messages (HQ answers, drone, jet, mortar, Geran and cruise missile alerts) are easier to read: dark panel, larger text, 12 seconds on screen.\n- Every INDFORGE text of the mission is translated into the 13 languages of the game: you read it in the language of your game.\n- Enemy para drop leaders cut fences with the ACE wire cutters, the Soviet net fence of Kolguyev included.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- Two new calls on the allied HQ tablet: a supply crate (medical gear, launchers and heavy rifles with their ammunition) and an MRZR, both dropped under a parachute near the point you choose.\n- Every tablet call is paid from the supplies of your HQ: the crate costs 400, the MRZR 150. The HQ now tells you what it has left after each call.\n- Airdrops are grounded by bad weather, like the air strike, and refused next to water. The wind carries them: choose open ground.\n- Game Master: the air search radar is now listed with the US compositions.\n- All the new texts are in the 13 languages of the game.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -318,10 +322,6 @@
      "name": "Cessna 172"
     },
     {
-     "id": "615CC2D870A39838",
-     "name": "WCS_Arsenal"
-    },
-    {
      "id": "69AF6B47AD1FF6F0",
      "name": "MM Vepr-12"
     },
@@ -455,6 +455,111 @@
      "author": "Punkster"
     },
     {
+     "id": "631C3C1AEE9C90BC",
+     "name": "WCS_Sounds",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "6AAE2A3269AD5C39",
+     "name": "WCS_RHS_Sounds",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "64610AFB74AA9842",
+     "name": "WCS_Core",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615806DC6C57AF02",
+     "name": "WCS_NATO",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "68F006D910E7546F",
+     "name": "WCS_Weapon_Scripts",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615818DA7C0343FD",
+     "name": "WCS_RU",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "62A668F513428630",
+     "name": "WCS_Scopes",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "61C74A8B647617DA",
+     "name": "WCS_Attachments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6A717EEA63A35E67",
+     "name": "WCS_RHS_Attachments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "3B8081D9CAD979D2",
+     "name": "WCS_RHS_Scopes",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6602C1EC7E5A4A87",
+     "name": "WCS_Clothing_Assets",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "61E42AE6714A3CC2",
+     "name": "WCS_Armbands",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "65CF7AE8574E06D2",
+     "name": "WCS_Weapons",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "65F929DF622BAD50",
+     "name": "WCS_RHS_Weapons",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6152CB0BD0684837",
+     "name": "WCS_Clothing",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6AAEEB19367529A1",
+     "name": "WCS_RHS_Clothing",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615CC2D870A39838",
+     "name": "WCS_Arsenal",
+     "author": "Worst Case Scenario"
+    },
+    {
      "id": "65D10E606F9A0B25",
      "name": "Realistic Combat Drones - WCS",
      "author": "INDFORGE Studio"
@@ -490,11 +595,6 @@
      "author": "acemod"
     },
     {
-     "id": "64610AFB74AA9842",
-     "name": "WCS_Core",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "65AD7CB89F219E38",
      "name": "ACE Tactical Ladder Dev",
      "author": "acemod"
@@ -510,34 +610,14 @@
      "author": "Worst Case Scenario"
     },
     {
-     "id": "629B2BA37EFFD577",
-     "name": "WCS_Armaments",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "64CB39E57377C861",
      "name": "WCS_AH-1S",
      "author": "Worst Case Scenario"
     },
     {
-     "id": "1337C0DE5DABBEEF",
-     "name": "RHS - Content Pack 01",
-     "author": "Red Hammer Studios"
-    },
-    {
      "id": "62CCD69DD17E4F2F",
      "name": "AKI_Core",
      "author": "AkiraSeki"
-    },
-    {
-     "id": "BADC0DEDABBEDA5E",
-     "name": "RHS - Content Pack 02",
-     "author": "Red Hammer Studios"
-    },
-    {
-     "id": "595F2BF2F44836FB",
-     "name": "RHS - Status Quo",
-     "author": "Red Hammer Studios"
     },
     {
      "id": "662EB83AB3F8CAE3",
@@ -625,43 +705,8 @@
      "author": "Worst Case Scenario"
     },
     {
-     "id": "631C3C1AEE9C90BC",
-     "name": "WCS_Sounds",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615818DA7C0343FD",
-     "name": "WCS_RU",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615806DC6C57AF02",
-     "name": "WCS_NATO",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "68F006D910E7546F",
-     "name": "WCS_Weapon_Scripts",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "62A668F513428630",
-     "name": "WCS_Scopes",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "61BA4EB5C886D396",
      "name": "WCS_VehicleLock",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "61C74A8B647617DA",
-     "name": "WCS_Attachments",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "65CF7AE8574E06D2",
-     "name": "WCS_Weapons",
      "author": "Worst Case Scenario"
     },
     {
@@ -773,51 +818,6 @@
      "id": "69BAEE0D439966FE",
      "name": "Cessna 172",
      "author": "zboq0"
-    },
-    {
-     "id": "6AAE2A3269AD5C39",
-     "name": "WCS_RHS_Sounds",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6A717EEA63A35E67",
-     "name": "WCS_RHS_Attachments",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "3B8081D9CAD979D2",
-     "name": "WCS_RHS_Scopes",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6602C1EC7E5A4A87",
-     "name": "WCS_Clothing_Assets",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "61E42AE6714A3CC2",
-     "name": "WCS_Armbands",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "65F929DF622BAD50",
-     "name": "WCS_RHS_Weapons",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6152CB0BD0684837",
-     "name": "WCS_Clothing",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6AAEEB19367529A1",
-     "name": "WCS_RHS_Clothing",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615CC2D870A39838",
-     "name": "WCS_Arsenal",
-     "author": "Worst Case Scenario"
     },
     {
      "id": "69AF6B47AD1FF6F0",
@@ -1053,6 +1053,111 @@
      "author": "Punkster"
     },
     {
+     "id": "631C3C1AEE9C90BC",
+     "name": "WCS_Sounds",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "author": "Red Hammer Studios"
+    },
+    {
+     "id": "6AAE2A3269AD5C39",
+     "name": "WCS_RHS_Sounds",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "64610AFB74AA9842",
+     "name": "WCS_Core",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615806DC6C57AF02",
+     "name": "WCS_NATO",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "68F006D910E7546F",
+     "name": "WCS_Weapon_Scripts",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615818DA7C0343FD",
+     "name": "WCS_RU",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "62A668F513428630",
+     "name": "WCS_Scopes",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "61C74A8B647617DA",
+     "name": "WCS_Attachments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6A717EEA63A35E67",
+     "name": "WCS_RHS_Attachments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "3B8081D9CAD979D2",
+     "name": "WCS_RHS_Scopes",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6602C1EC7E5A4A87",
+     "name": "WCS_Clothing_Assets",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "61E42AE6714A3CC2",
+     "name": "WCS_Armbands",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "65CF7AE8574E06D2",
+     "name": "WCS_Weapons",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "65F929DF622BAD50",
+     "name": "WCS_RHS_Weapons",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6152CB0BD0684837",
+     "name": "WCS_Clothing",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "6AAEEB19367529A1",
+     "name": "WCS_RHS_Clothing",
+     "author": "Worst Case Scenario"
+    },
+    {
+     "id": "615CC2D870A39838",
+     "name": "WCS_Arsenal",
+     "author": "Worst Case Scenario"
+    },
+    {
      "id": "65D10E606F9A0B25",
      "name": "Realistic Combat Drones - WCS",
      "author": "INDFORGE Studio"
@@ -1088,11 +1193,6 @@
      "author": "acemod"
     },
     {
-     "id": "64610AFB74AA9842",
-     "name": "WCS_Core",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "65AD7CB89F219E38",
      "name": "ACE Tactical Ladder Dev",
      "author": "acemod"
@@ -1108,34 +1208,14 @@
      "author": "Worst Case Scenario"
     },
     {
-     "id": "629B2BA37EFFD577",
-     "name": "WCS_Armaments",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "64CB39E57377C861",
      "name": "WCS_AH-1S",
      "author": "Worst Case Scenario"
     },
     {
-     "id": "1337C0DE5DABBEEF",
-     "name": "RHS - Content Pack 01",
-     "author": "Red Hammer Studios"
-    },
-    {
      "id": "62CCD69DD17E4F2F",
      "name": "AKI_Core",
      "author": "AkiraSeki"
-    },
-    {
-     "id": "BADC0DEDABBEDA5E",
-     "name": "RHS - Content Pack 02",
-     "author": "Red Hammer Studios"
-    },
-    {
-     "id": "595F2BF2F44836FB",
-     "name": "RHS - Status Quo",
-     "author": "Red Hammer Studios"
     },
     {
      "id": "662EB83AB3F8CAE3",
@@ -1223,43 +1303,8 @@
      "author": "Worst Case Scenario"
     },
     {
-     "id": "631C3C1AEE9C90BC",
-     "name": "WCS_Sounds",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615818DA7C0343FD",
-     "name": "WCS_RU",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615806DC6C57AF02",
-     "name": "WCS_NATO",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "68F006D910E7546F",
-     "name": "WCS_Weapon_Scripts",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "62A668F513428630",
-     "name": "WCS_Scopes",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "61BA4EB5C886D396",
      "name": "WCS_VehicleLock",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "61C74A8B647617DA",
-     "name": "WCS_Attachments",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "65CF7AE8574E06D2",
-     "name": "WCS_Weapons",
      "author": "Worst Case Scenario"
     },
     {
@@ -1373,51 +1418,6 @@
      "author": "zboq0"
     },
     {
-     "id": "6AAE2A3269AD5C39",
-     "name": "WCS_RHS_Sounds",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6A717EEA63A35E67",
-     "name": "WCS_RHS_Attachments",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "3B8081D9CAD979D2",
-     "name": "WCS_RHS_Scopes",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6602C1EC7E5A4A87",
-     "name": "WCS_Clothing_Assets",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "61E42AE6714A3CC2",
-     "name": "WCS_Armbands",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "65F929DF622BAD50",
-     "name": "WCS_RHS_Weapons",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6152CB0BD0684837",
-     "name": "WCS_Clothing",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "6AAEEB19367529A1",
-     "name": "WCS_RHS_Clothing",
-     "author": "Worst Case Scenario"
-    },
-    {
-     "id": "615CC2D870A39838",
-     "name": "WCS_Arsenal",
-     "author": "Worst Case Scenario"
-    },
-    {
      "id": "69AF6B47AD1FF6F0",
      "name": "MM Vepr-12",
      "author": "Yumango"
@@ -1445,7 +1445,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 519,
+    "downloads": 520,
     "rating": 100,
     "votes": 2
    }
@@ -1582,7 +1582,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 5034,
+    "downloads": 5053,
     "rating": 91,
     "votes": 23
    }
@@ -1805,7 +1805,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4591,
+    "downloads": 4598,
     "rating": 93,
     "votes": 56
    }
@@ -2370,7 +2370,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 968,
+    "downloads": 969,
     "rating": 95,
     "votes": 21
    }
@@ -3080,7 +3080,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 5121,
+    "downloads": 5122,
     "rating": 96,
     "votes": 24
    }
@@ -3188,9 +3188,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 6608,
+    "downloads": 6612,
     "rating": 96,
-    "votes": 45
+    "votes": 46
    }
   },
   {
@@ -3316,10 +3316,10 @@
    "title": "Realistic Combat Drones - WCS",
    "workshop": true,
    "name": "Realistic Combat Drones - WCS",
-   "version": "1.0.5",
-   "size": 574978,
+   "version": "1.0.6",
+   "size": 574999,
    "created": "2025-07-08",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -3334,6 +3334,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "1.0.6",
+     "2026-12-23"
+    ],
     [
      "1.0.5",
      "2026-12-22"
@@ -3383,7 +3387,7 @@
      "2026-04-09"
     ]
    ],
-   "changelog": "V1.0.5 THE DRONE JAMMER SPEAKS YOUR LANGUAGE\n\n- Our own texts are now translated into the 13 languages of Arma Reforger: English, French, Italian, German, Spanish, Czech, Polish, Russian, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Ukrainian.\n- Translated: the buildable Drone Jammer (name and description), its on/off switch, the jammer backpack and the drone goggles. The mod follows the language set in your game.\n- Game Master: the Drone Jammer is now also listed with the compositions, next to the other base buildings.\n- The drones, controller, antenna and batteries keep the names given by the original mod, Realistic Combat Drones.\n\nServer admins: nothing to do. No new dependency, no new setting.\n\nFound a wrong word in your language? Tell us, we will fix it.",
+   "changelog": "V1.0.6 THE DRONE JAMMER WEARS THE US EAGLE\n\n- Game Master: the buildable Drone Jammer now shows the US faction emblem on its card, like the other US base buildings.\n\nServer admins: nothing to do. No new dependency, no new setting.",
    "scenarios": [],
    "direct": [
     {
@@ -3532,7 +3536,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 60491,
+    "downloads": 60552,
     "rating": 91,
     "votes": 47
    }

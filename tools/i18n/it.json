@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "Nuovo in Conflict PvE 2.1.0. Letto a ogni inizio di sessione. Comando admin: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nuovo in Conflict PvE 2.1.0: impostazioni del camion Radar/Disturbatore Bigfoot.",
-  "cfg.alliedhq": "Nuovo in Conflict PvE 2.2.0: il tablet del QG alleato. Contatto radio, portata, ritrasmissione tramite camion radar e QG mobile, avviso ai giocatori alleati vicini al bersaglio e, per ogni chiamata (attacco aereo, 155 mm, mortaio da 81 mm), il suo costo in rifornimenti, la sua attesa tra due chiamate e il suo ritardo. Dalla 2.3.2, anche ciò che il comandante del QG dice via radio per ogni risposta.",
+  "cfg.alliedhq": "Nuovo in Conflict PvE 2.2.0: il tablet del QG alleato. Contatto radio, portata, ritrasmissione tramite camion radar e QG mobile, avviso ai giocatori alleati vicini al bersaglio e, per ogni chiamata (attacco aereo, 155 mm, mortaio da 81 mm), il suo costo in rifornimenti, la sua attesa tra due chiamate e il suo ritardo. Dalla 2.3.2, anche ciò che il comandante del QG dice via radio per ogni risposta. Dalla 2.4.0, anche i lanci della cassa di rifornimenti e dell'MRZR (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "Nuovo in Conflict PvE 2.2.0: cosa fanno apparire alcuni punti di veicoli ambientali di Everon. L'aeroporto: civile (Cessna 172). Il porto di St Pierre: un elicottero della fazione che tiene la base più vicina, civile quando non si può stabilire la fazione, mai armato.",
   "cfg.vehicleunstuck": "Nuovo in Conflict PvE 2.2.0: le pattuglie IA su veicolo che non si muovono più ripartono. Prima un rilancio (veicolo e waypoint restituiti), poi uno spostamento fuori dalla vista dei giocatori, poi l'equipaggio prosegue a piedi. Non viene mai cancellato nulla. Letto a ogni inizio di sessione. Comando admin: <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "QG",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>Quartier generale nemico.</b> I gruppi di cacciatori arrivano solo su informazioni: un drone nemico o una pattuglia che avvista te o il tuo veicolo. Vanno dove dovresti essere ormai, battono la zona, marciano in colonna e si schierano in linea al contatto.",
+    "<b>Tablet del QG alleato</b> (arsenale US, 25 rifornimenti). Un caposquadra che lo porta apre la mappa e chiede, in contatto radio con il QG: attacco aereo, artiglieria da 155 mm, mortaio da 81 mm, cassa di rifornimenti o MRZR con il paracadute. Ogni chiamata è pagata con i rifornimenti del tuo QG.",
     "<b>Cattura del generatore</b> (con Enhanced Compositions). Ripara il generatore del QG FIA con una chiave, poi riempilo di carburante (18 L, circa 20 s) mentre suona la sirena della base. Serve il contatto radio con il tuo QG.",
     "<b>Economia del carburante.</b> Un generatore acceso dà alla sua base rifornimenti per ogni litro bruciato: 15 dalle taniche, 22,5 da un deposito o una stazione di carburante alleati, 30 dal camion cisterna M1091 schierato. Una base con generatore tiene al massimo 1500 rifornimenti. Schiera il camion cisterna fermo e vuoto: la sua cabina resta bloccata finché è schierato.",
     "<b>Sabotaggio e breccia.</b> Circa 30 s dopo una cattura, il soldato nemico più vicino tenta di mettere fuori uso il generatore. Circondalo di HESCO e un artificiere fa saltare il muro più vicino: uccidilo o disinnesca le cariche entro 20 s.",
@@ -428,6 +429,10 @@
     "<b>Guarnigioni</b> negli edifici di Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versione 2.4.0, lanci dal tablet del QG alleato:</b> una cassa di rifornimenti (materiale medico, lanciarazzi e fucili pesanti con le loro munizioni, 400 rifornimenti) o un MRZR (150 rifornimenti) scende con il paracadute vicino al punto che scegli. 10 minuti tra due chiamate dello stesso tipo, impossibile con il maltempo, rifiutato vicino all'acqua. Il vento li sposta: scegli un terreno aperto.",
+    "<b>Quanto resta al tuo QG:</b> ogni chiamata del tablet è pagata con i rifornimenti del tuo QG, che ora ti dice quanto gli resta dopo ogni chiamata.",
+    "<b>Game Master:</b> il radar di sorveglianza aerea è ora elencato tra le composizioni US.",
+    "<b>Amministratori di server, 2.4.0:</b> le stesse mod della 2.3.2, in un nuovo ordine di caricamento. I due lanci vengono aggiunti automaticamente al tuo <code>INDFORGE_AlliedHQ/config.json</code>, i tuoi valori restano.",
     "<b>Versione 2.3.2, nella tua lingua:</b> tutti i testi INDFORGE della missione seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato.",
     "<b>Il QG alleato risponde via radio:</b> la voce del suo comandante, un segnale acustico e il pannello radio per ogni chiamata accettata o rifiutata, e un avviso prima che il fuoco amico cada vicino a te. Serve un AN/PRC-152 per sentire la voce; la risposta scritta arriva sempre.",
     "<b>Messaggi radio più leggibili:</b> pannello scuro, testo più grande, 12 secondi a schermo, per il QG e per gli avvisi di droni, jet, mortai, Geran e missili da crociera.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "Nuovo in Conflict PvE 2.3.0: i raid in elicottero del QG nemico, con paracadute o con atterraggio d'assalto. Sostituiscono i lanci di AI Airborne. La dimensione e la tenuta della squadra si impostano in <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando admin: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Elicotteri nemici",
   "m.rcd-wcs.new": [
+    "<b>Versione 1.0.6, Game Master:</b> il Disturbatore di droni costruibile mostra ora l'emblema della fazione US sulla sua scheda, come gli altri edifici della base US.",
     "<b>Versione 1.0.5, nella tua lingua:</b> il Disturbatore di droni (nome e descrizione), il suo interruttore, lo zaino disturbatore e il visore per droni seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato. I droni, il controller, l'antenna e le batterie mantengono i nomi della mod originale, Realistic Combat Drones.",
     "<b>Game Master:</b> il Disturbatore di droni è ora elencato anche tra le composizioni, accanto agli altri edifici della base.",
     "<b>Amministratori di server:</b> niente da fare. Nessuna nuova dipendenza, nessuna nuova impostazione."

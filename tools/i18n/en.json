@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "New in Conflict PvE 2.1.0. Read at each session start. Admin command: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "New in Conflict PvE 2.1.0: settings of the Radar/Jammer Bigfoot truck.",
-  "cfg.alliedhq": "New in Conflict PvE 2.2.0: the allied HQ tablet. Radio contact, range, radar truck and mobile HQ relays, warning to friendly players near the target, and for each call (air strike, 155 mm, 81 mm mortar) its supply cost, cooldown and delay. Since 2.3.2, also what the HQ commander says on the radio for each answer.",
+  "cfg.alliedhq": "New in Conflict PvE 2.2.0: the allied HQ tablet. Radio contact, range, radar truck and mobile HQ relays, warning to friendly players near the target, and for each call (air strike, 155 mm, 81 mm mortar) its supply cost, cooldown and delay. Since 2.3.2, also what the HQ commander says on the radio for each answer. Since 2.4.0, also the supply crate and MRZR airdrops (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "New in Conflict PvE 2.2.0: what some ambient vehicle spawn points of Everon spawn. The airfield: civilian (Cessna 172). St Pierre harbour: a helicopter of the side holding the nearest base, civilian when no side can be told, never armed.",
   "cfg.vehicleunstuck": "New in Conflict PvE 2.2.0: AI vehicle patrols that stop driving get going again. First a re-kick (vehicle and waypoint given back), then a move out of players' sight, then the crew goes on foot. Nothing is ever deleted. Read at each session start. Admin command: <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "HQ",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>Enemy headquarters.</b> Hunter groups only come on intelligence: an enemy drone or a patrol that spots you or your vehicle. They head where you should be by now, search the area, march in column and spread into a line on contact.",
+    "<b>Allied HQ tablet</b> (US arsenal, 25 supplies). A squad leader who carries it opens the map and calls, within radio contact of the HQ: air strike, 155 mm artillery, 81 mm mortar, supply crate or MRZR under a parachute. Every call is paid from the supplies of your HQ.",
     "<b>Generator capture</b> (with Enhanced Compositions). Repair the FIA HQ generator with a wrench, then fill it with fuel (18 L, about 20 s) while the base siren sounds. Radio contact with your HQ is required.",
     "<b>Fuel economy.</b> A running generator gives its base supplies for each litre it burns: 15 from jerrycans, 22.5 from a friendly fuel depot or station, 30 from the deployed M1091 fuel truck. A generator base holds at most 1500 supplies. Deploy the fuel truck stopped and empty: its cab stays locked while it is deployed.",
     "<b>Sabotage and breaching.</b> About 30 s after a capture, the nearest enemy soldier tries to disable the generator. Wall it in with HESCO and a breacher blows the closest wall: kill him or defuse the charges within 20 s.",
@@ -428,6 +429,10 @@
     "<b>Garrisons</b> in Enhanced Compositions buildings."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.4.0, airdrops from the allied HQ tablet:</b> a supply crate (medical gear, launchers and heavy rifles with their ammunition, 400 supplies) or an MRZR (150 supplies) falls under a parachute near the point you choose. 10 minutes between two calls of the same kind, grounded by bad weather, refused next to water. The wind carries them: choose open ground.",
+    "<b>What your HQ has left:</b> every tablet call is paid from the supplies of your HQ, which now tells you what remains after each call.",
+    "<b>Game Master:</b> the air search radar is now listed with the US compositions.",
+    "<b>Server admins, 2.4.0:</b> same mods as 2.3.2, in a new load order. The two airdrops are added to your <code>INDFORGE_AlliedHQ/config.json</code> automatically, your own values are kept.",
     "<b>Version 2.3.2, in your language:</b> every INDFORGE text of the mission follows the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.",
     "<b>The allied HQ answers by radio:</b> its commander's voice, a radio beep and the radio panel for every accepted or refused call, and a warning before friendly rounds land near you. An AN/PRC-152 is needed to hear the voice; the written answer always comes.",
     "<b>Radio messages easier to read:</b> dark panel, larger text, 12 seconds on screen, for the HQ and for the drone, jet, mortar, Geran and cruise missile alerts.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. They replace the drops of AI Airborne. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Enemy helicopters",
   "m.rcd-wcs.new": [
+    "<b>Version 1.0.6, Game Master:</b> the buildable Drone Jammer now shows the US faction emblem on its card, like the other US base buildings.",
     "<b>Version 1.0.5, in your language:</b> the Drone Jammer (name and description), its on/off switch, the jammer backpack and the drone goggles follow the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese. The drones, controller, antenna and batteries keep the names of the original mod, Realistic Combat Drones.",
     "<b>Game Master:</b> the Drone Jammer is now also listed with the compositions, next to the other base buildings.",
     "<b>Server admins:</b> nothing to do. No new dependency, no new setting."

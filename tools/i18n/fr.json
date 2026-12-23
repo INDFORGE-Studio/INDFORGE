@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "Nouveau dans Conflict PvE 2.1.0. Lu à chaque début de session. Commande admin : <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Nouveau dans Conflict PvE 2.1.0 : réglages du camion Radar/Brouilleur Bigfoot.",
-  "cfg.alliedhq": "Nouveau dans Conflict PvE 2.2.0 : la tablette du QG allié. Contact radio, portée, relais par camion radar et QG mobile, alerte des joueurs amis près de la cible, et pour chaque appel (frappe aérienne, 155 mm, mortier de 81 mm) son coût en supply, son délai entre deux appels et son temps d'arrivée. Depuis la 2.3.2, aussi ce que dit le commandant du QG à la radio pour chaque réponse.",
+  "cfg.alliedhq": "Nouveau dans Conflict PvE 2.2.0 : la tablette du QG allié. Contact radio, portée, relais par camion radar et QG mobile, alerte des joueurs amis près de la cible, et pour chaque appel (frappe aérienne, 155 mm, mortier de 81 mm) son coût en supply, son délai entre deux appels et son temps d'arrivée. Depuis la 2.3.2, aussi ce que dit le commandant du QG à la radio pour chaque réponse. Depuis la 2.4.0, aussi les largages de la caisse de ravitaillement et du MRZR (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "Nouveau dans Conflict PvE 2.2.0 : ce que font apparaître certains points de véhicules ambiants d'Everon. L'aérodrome : civil (Cessna 172). Le port de St Pierre : un hélicoptère du camp qui tient la base la plus proche, civil quand aucun camp ne se dégage, jamais armé.",
   "cfg.vehicleunstuck": "Nouveau dans Conflict PvE 2.2.0 : les patrouilles IA en véhicule qui ne roulent plus repartent. D'abord une relance (véhicule et point de passage rendus), puis un déplacement hors de la vue des joueurs, puis l'équipage continue à pied. Rien n'est jamais supprimé. Lu à chaque début de session. Commande admin : <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "QG",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>État-major ennemi.</b> Les groupes de chasseurs ne viennent que sur renseignement : un drone ennemi ou une patrouille qui vous repère, vous ou votre véhicule. Ils vont là où vous devriez être maintenant, fouillent la zone, marchent en colonne et se déploient en ligne au contact.",
+    "<b>Tablette du QG allié</b> (arsenal US, 25 de supply). Un chef d'escouade qui la porte ouvre la carte et appelle, en liaison radio avec le QG : frappe aérienne, artillerie de 155 mm, mortier de 81 mm, caisse de ravitaillement ou MRZR sous parachute. Chaque appel est payé avec le supply de votre QG.",
     "<b>Capture par générateur</b> (avec Enhanced Compositions). Réparez le générateur du QG FIA à la clé, puis remplissez-le de carburant (18 L, environ 20 s) pendant que la sirène de la base sonne. Il faut la liaison radio avec votre QG.",
     "<b>Économie du carburant.</b> Un générateur en marche donne à sa base du supply pour chaque litre brûlé : 15 avec des jerricans, 22,5 avec un dépôt ou une station de carburant amis, 30 avec le camion-citerne M1091 déployé. Une base à générateur contient au plus 1500 de supply. Déployez le camion-citerne arrêté et vide : sa cabine reste verrouillée tant qu'il est déployé.",
     "<b>Sabotage et brèche.</b> Environ 30 s après une prise, le soldat ennemi le plus proche tente de mettre le générateur en panne. Emmurez-le avec des HESCO, et un brécheur fait sauter le mur le plus proche : tuez-le ou désamorcez les charges en moins de 20 s.",
@@ -428,6 +429,10 @@
     "<b>Garnisons</b> dans les bâtiments d'Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.4.0, largages depuis la tablette du QG allié :</b> une caisse de ravitaillement (soins, lance-roquettes et fusils lourds avec leurs munitions, 400 de supply) ou un MRZR (150 de supply) tombe sous parachute près du point que vous choisissez. 10 minutes entre deux appels du même type, impossible par mauvais temps, refusé près de l'eau. Le vent les emporte : choisissez un terrain dégagé.",
+    "<b>Ce qui reste à votre QG :</b> chaque appel de la tablette est payé avec le supply de votre QG, qui vous dit maintenant ce qu'il lui reste après chaque appel.",
+    "<b>Game Master :</b> le radar de veille aérienne figure maintenant parmi les compositions US.",
+    "<b>Admins, 2.4.0 :</b> les mêmes mods que la 2.3.2, dans un nouvel ordre de chargement. Les deux largages s'ajoutent tout seuls à votre <code>INDFORGE_AlliedHQ/config.json</code>, vos propres valeurs sont gardées.",
     "<b>Version 2.3.2, dans votre langue :</b> tous les textes INDFORGE de la mission suivent la langue de votre jeu, dans les 13 langues d'Arma Reforger : anglais, français, allemand, espagnol, italien, polonais, tchèque, russe, ukrainien, portugais du Brésil, japonais, coréen et chinois simplifié.",
     "<b>Le QG allié répond à la radio :</b> la voix de son commandant, un bip et le panneau radio pour chaque appel accepté ou refusé, et un avertissement avant que des tirs alliés tombent près de vous. Il faut un AN/PRC-152 pour entendre la voix ; la réponse écrite arrive toujours.",
     "<b>Messages radio plus lisibles :</b> panneau sombre, texte plus grand, 12 secondes à l'écran, pour le QG comme pour les alertes drone, jet, mortier, Geran et missile de croisière.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "Nouveau dans Conflict PvE 2.3.0 : les raids héliportés de l'état-major ennemi, en parachute ou en posé d'assaut. Ils remplacent les largages d'AI Airborne. La taille et la tenue de l'équipe se règlent dans <code>$profile:INDFORGE_HunterSize/config.json</code>. Commande admin : <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Hélicoptères ennemis",
   "m.rcd-wcs.new": [
+    "<b>Version 1.0.6, Game Master :</b> le Brouilleur de drones à construire porte maintenant l'emblème de la faction US sur sa carte, comme les autres bâtiments de base US.",
     "<b>Version 1.0.5, dans votre langue :</b> le Brouilleur de drones (nom et description), son interrupteur, le sac brouilleur et les lunettes de drone suivent la langue de votre jeu, dans les 13 langues d'Arma Reforger : anglais, français, allemand, espagnol, italien, polonais, tchèque, russe, ukrainien, portugais du Brésil, japonais, coréen et chinois simplifié. Les drones, le contrôleur, l'antenne et les batteries gardent les noms du mod d'origine, Realistic Combat Drones.",
     "<b>Game Master :</b> le Brouilleur de drones figure maintenant aussi parmi les compositions, à côté des autres bâtiments de base.",
     "<b>Admins :</b> rien à faire. Aucune nouvelle dépendance, aucun nouveau réglage."

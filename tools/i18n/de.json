@@ -118,7 +118,7 @@
   ],
   "cfg.aibudget": "Neu in Conflict PvE 2.1.0. Wird zu jedem Sitzungsbeginn gelesen. Admin-Befehl: <code>#aibudget status | on | off</code>.",
   "cfg.radartruck": "Neu in Conflict PvE 2.1.0: Einstellungen des Radar/Störsender-Lkw Bigfoot.",
-  "cfg.alliedhq": "Neu in Conflict PvE 2.2.0: das Tablet des alliierten HQ. Funkkontakt, Reichweite, Weiterleitung über Radar-Lkw und mobiles HQ, Warnung freundlicher Spieler nahe dem Ziel und für jeden Ruf (Luftschlag, 155 mm, 81-mm-Mörser) seine Vorratskosten, seine Abklingzeit und seine Verzögerung. Seit 2.3.2 auch, was der Kommandant des HQ bei jeder Antwort über Funk sagt.",
+  "cfg.alliedhq": "Neu in Conflict PvE 2.2.0: das Tablet des alliierten HQ. Funkkontakt, Reichweite, Weiterleitung über Radar-Lkw und mobiles HQ, Warnung freundlicher Spieler nahe dem Ziel und für jeden Ruf (Luftschlag, 155 mm, 81-mm-Mörser) seine Vorratskosten, seine Abklingzeit und seine Verzögerung. Seit 2.3.2 auch, was der Kommandant des HQ bei jeder Antwort über Funk sagt. Seit 2.4.0 auch die Abwürfe von Nachschubkiste und MRZR (<code>SupplyDrop</code>, <code>VehicleDrop</code>).",
   "cfg.ambientvehicles": "Neu in Conflict PvE 2.2.0: was manche Spawnpunkte für Umgebungsfahrzeuge auf Everon erzeugen. Der Flugplatz: zivil (Cessna 172). Der Hafen von St Pierre: ein Hubschrauber der Seite, die die nächste Basis hält, zivil, wenn sich keine Seite bestimmen lässt, nie bewaffnet.",
   "cfg.vehicleunstuck": "Neu in Conflict PvE 2.2.0: KI-Fahrzeugpatrouillen, die nicht mehr fahren, kommen wieder in Gang. Zuerst ein Neuanstoß (Fahrzeug und Wegpunkt zurückgegeben), dann eine Versetzung außer Sicht der Spieler, dann geht die Besatzung zu Fuß weiter. Nie wird etwas gelöscht. Wird zu jedem Sitzungsbeginn gelesen. Admin-Befehl: <code>#vehicleunstuck status | list | on | off | rekick | teleport | reset</code>.",
   "home.title": "HQ",
@@ -403,6 +403,7 @@
   ],
   "m.conflict-pve.f": [
     "<b>Feindliches Hauptquartier.</b> Jägergruppen rücken nur nach Aufklärung aus: einer feindlichen Drohne oder einer Patrouille, die dich oder dein Fahrzeug entdeckt. Sie gehen dorthin, wo du inzwischen sein müsstest, durchsuchen das Gebiet, marschieren in Kolonne und entfalten sich bei Feindkontakt zur Linie.",
+    "<b>Tablet des verbündeten HQ</b> (US-Arsenal, 25 Vorräte). Ein Truppführer, der es trägt, öffnet die Karte und fordert bei Funkkontakt zum HQ an: Luftschlag, 155-mm-Artillerie, 81-mm-Mörser, Nachschubkiste oder MRZR am Fallschirm. Jede Anforderung wird aus den Vorräten deines HQ bezahlt.",
     "<b>Generator-Eroberung</b> (mit Enhanced Compositions). Repariere den Generator des FIA-HQ mit einem Schraubenschlüssel und fülle ihn mit Treibstoff (18 L, etwa 20 s), während die Basissirene ertönt. Funkkontakt zu deinem HQ ist erforderlich.",
     "<b>Treibstoffwirtschaft.</b> Ein laufender Generator gibt seiner Basis Vorräte für jeden verbrannten Liter: 15 aus Kanistern, 22,5 von einem freundlichen Treibstofflager oder einer Tankstelle, 30 vom aufgestellten M1091-Tankwagen. Eine Generatorbasis hält höchstens 1500 Vorräte. Stelle den Tankwagen stehend und leer auf: Solange er aufgestellt ist, bleibt seine Kabine verschlossen.",
     "<b>Sabotage und Durchbruch.</b> Etwa 30 s nach einer Eroberung versucht der nächste feindliche Soldat, den Generator auszuschalten. Mauere ihn mit HESCO ein, und ein Sprengtrupp sprengt die nächste Wand: Töte ihn oder entschärfe die Ladungen innerhalb von 20 s.",
@@ -428,6 +429,10 @@
     "<b>Garnisonen</b> in Gebäuden von Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.4.0, Abwürfe über das Tablet des verbündeten HQ:</b> Eine Nachschubkiste (Sanitätsmaterial, Raketenwerfer und schwere Gewehre mit Munition, 400 Vorräte) oder ein MRZR (150 Vorräte) kommt am Fallschirm nahe dem gewählten Punkt herunter. 10 Minuten zwischen zwei gleichen Anforderungen, bei schlechtem Wetter nicht möglich, in Wassernähe abgelehnt. Der Wind trägt sie davon: Wähle offenes Gelände.",
+    "<b>Was deinem HQ bleibt:</b> Jede Anforderung über das Tablet wird aus den Vorräten deines HQ bezahlt, das dir jetzt nach jeder Anforderung sagt, was übrig ist.",
+    "<b>Game Master:</b> Das Luftraumüberwachungsradar steht jetzt bei den US-Kompositionen.",
+    "<b>Server-Admins, 2.4.0:</b> dieselben Mods wie 2.3.2, in neuer Ladereihenfolge. Die beiden Abwürfe werden automatisch in deine <code>INDFORGE_AlliedHQ/config.json</code> eingetragen, deine eigenen Werte bleiben erhalten.",
     "<b>Version 2.3.2, in deiner Sprache:</b> Alle INDFORGE-Texte der Mission folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
     "<b>Das verbündete HQ antwortet per Funk:</b> die Stimme seines Kommandanten, ein Funkton und das Funkfeld bei jeder angenommenen oder abgelehnten Anforderung, dazu eine Warnung, bevor eigenes Feuer in deiner Nähe einschlägt. Um die Stimme zu hören, brauchst du ein AN/PRC-152; die schriftliche Antwort kommt immer.",
     "<b>Besser lesbare Funksprüche:</b> dunkles Feld, größere Schrift, 12 Sekunden auf dem Bildschirm, für das HQ und für die Warnungen vor Drohnen, Jets, Mörsern, Geran und Marschflugkörpern.",
@@ -987,6 +992,7 @@
   "cfg.paradrop": "Neu in Conflict PvE 2.3.0: die Luftlandeangriffe des feindlichen HQ per Hubschrauber, mit Fallschirm oder Sturmlandung. Sie ersetzen die Absetzungen von AI Airborne. Stärke und Ausrüstung des Teams werden in <code>$profile:INDFORGE_HunterSize/config.json</code> eingestellt. Admin-Befehl: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Feindliche Hubschrauber",
   "m.rcd-wcs.new": [
+    "<b>Version 1.0.6, Game Master:</b> Der baubare Drohnen-Störsender zeigt jetzt das Emblem der US-Fraktion auf seiner Karte, wie die anderen US-Basisgebäude.",
     "<b>Version 1.0.5, in deiner Sprache:</b> Der Drohnen-Störsender (Name und Beschreibung), sein Schalter, der Störsender-Rucksack und die Drohnenbrille folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch. Drohnen, Controller, Antenne und Batterien behalten die Namen der Original-Mod Realistic Combat Drones.",
     "<b>Game Master:</b> Der Drohnen-Störsender steht jetzt auch bei den Kompositionen, neben den anderen Basisgebäuden.",
     "<b>Server-Admins:</b> nichts zu tun. Keine neue Abhängigkeit, keine neue Einstellung."

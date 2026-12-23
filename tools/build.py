@@ -408,11 +408,11 @@ CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # Every build of a slug keeps its section and anchor on the mod page (newest first); only the latest
 # one must match the dependency list shown on the page.
 BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0"), ("bdb895f", "2.2.1", "2.3.0"),
-                           ("4199544", "2.3.1", "2.3.2")],
+                           ("4199544", "2.3.1", "2.3.2"), ("d03d649", "2.3.2", "2.4.0")],
           "forest": [("b2e7e63", "0.0.2", "0.0.3")]}
 # Latest builds whose server mod list is no longer the page's dependency list, because a later version changed it:
 # (slug, build) -> (slug of the mod that changed the list, its version). The mods added and removed are worked out.
-LATER_LIST = {("forest", "b2e7e63"): ("conflict-pve", "2.3.2")}
+LATER_LIST = {("forest", "b2e7e63"): ("conflict-pve", "2.4.0")}
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
 # Images shown under a mod's "What's new" list: slug -> (folder in assets/img, names, wide ones).
@@ -426,7 +426,7 @@ CREDIT_LINKS = {"enhanced-compositions": {
     2: [(WORKSHOP + "5614E48153A5B50D", "Sample Mod - New Prop")],
     3: [("https://rsms.me/inter/", "Inter"), ("https://spdx.org/licenses/OFL-1.1.html", "OFL 1.1")]}}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
-CFG_TIP_BUILDS = {("conflict-pve", "4199544"), ("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
+CFG_TIP_BUILDS = {("conflict-pve", "d03d649"), ("conflict-pve", "4199544"), ("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
 RHS_EULA_MODS = ("conflict-pve", "forest")
 RHS_EULA = "https://docs.rhsmods.org/rhs-status-quo-user-documentation/arma-reforger/rhs-status-quo/eula"
