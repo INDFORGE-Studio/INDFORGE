@@ -429,6 +429,9 @@
     "<b>Garnisons</b> dans les bâtiments d'Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.5.0, la carte d'Everon au complet :</b> la carte 2D montre maintenant ce que la mission ajoute à l'île : forêts, les deux ponts, châteaux, remparts, plateforme pétrolière et autres bâtiments, dessinés dans le style de la carte d'origine. La montre GPS de RHS et un écran de drone gardent leur propre image de l'île, sans ces ajouts.",
+    "<b>Les lieux dans votre langue :</b> les bases, les relais et les lieux d'Everon ont maintenant leur nom dans les 13 langues d'Arma Reforger. Les longs textes japonais et chinois passent aussi bien à la ligne.",
+    "<b>Admins, 2.5.0 :</b> rien à faire. Aucun nouveau réglage, aucune nouvelle dépendance, même liste de mods que la 2.4.0.",
     "<b>Version 2.4.0, largages depuis la tablette du QG allié :</b> une caisse de ravitaillement (soins, lance-roquettes et fusils lourds avec leurs munitions, 400 de supply) ou un MRZR (150 de supply) tombe sous parachute près du point que vous choisissez. 10 minutes entre deux appels du même type, impossible par mauvais temps, refusé près de l'eau. Le vent les emporte : choisissez un terrain dégagé.",
     "<b>Ce qui reste à votre QG :</b> chaque appel de la tablette est payé avec le supply de votre QG, qui vous dit maintenant ce qu'il lui reste après chaque appel.",
     "<b>Game Master :</b> le radar de veille aérienne figure maintenant parmi les compositions US.",
@@ -497,6 +500,11 @@
     "Caches d'armes aléatoires : coupées sur cette carte pour l'instant, bientôt disponibles."
   ],
   "m.forest.new": [
+    "<b>Version 0.0.6 :</b> nouvelle image du mod. Son contenu est celui de la version 0.0.5, ci-dessous.",
+    "<b>Version 0.0.5, les lieux dans votre langue :</b> les bases et les relais de Belleau Wood ont maintenant leur nom dans les 13 langues d'Arma Reforger.",
+    "<b>Tour de la scierie - 01 :</b> la tour de l'aérodrome nord prend ce nom, et son relais se trouve maintenant près de la scierie, avec deux antennes FIA.",
+    "<b>IA :</b> le second gestionnaire de perception de la mission, en double, est retiré.",
+    "<b>Admins :</b> rien à faire. Aucun nouveau réglage, aucune nouvelle dépendance.",
     "<b>À jour avec INDFORGE - Conflict PvE 2.1.0 :</b> toutes les nouveautés de Conflict PvE arrivent sur Belleau Wood.",
     "<b>Fin des gels du serveur :</b> l'IA apparaît dans un budget autour de chaque joueur.",
     "<b>État-major ennemi :</b> plans d'attaque, embuscades routières, barrages routiers, frappes de mortier sur repérage, frappes aériennes, raids de Geran.",
@@ -504,7 +512,7 @@
     "<b>Moins de dépendances :</b> Thomoskis Modernised FIA et AWM - Summer Version ne sont plus nécessaires.",
     "<b>Liste des dépendances du Workshop rétablie.</b>"
   ],
-  "m.forest.new_note": "Ces changements viennent avec Conflict PvE 2.1.0. Ceux de Conflict PvE 2.2 et 2.3 arrivent dans Forest de la même façon, par sa dépendance. Sur Belleau Wood, ils n'ont pas encore été vérifiés en jeu, météo et état-major ennemi compris.",
+  "m.forest.new_note": "Les changements de Conflict PvE cités dans cette liste sont venus avec sa version 2.1.0. Ceux de Conflict PvE 2.2 à 2.5 arrivent dans Forest de la même façon, par sa dépendance. Sur Belleau Wood, ils n'ont pas encore été vérifiés en jeu, météo et état-major ennemi compris.",
   "m.forest.admin": [
     "Mêmes fichiers de profil serveur que Conflict PvE : les réglages et les commandes de la console admin valent ici aussi.",
     "Mettez <code>game.scenarioId</code> sur l'ID de scénario ci-dessus et utilisez le bloc de mods complet ci-dessous : Forest, Conflict PvE et ses dépendances, Belleau Wood et les deux mods de voie ferrée."

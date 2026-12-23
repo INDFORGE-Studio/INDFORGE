@@ -7,8 +7,8 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.4.0",
-   "size": 408646953,
+   "version": "2.5.0",
+   "size": 429058421,
    "created": "2026-07-02",
    "updated": "2026-12-23",
    "game": "1.9.0.42",
@@ -27,6 +27,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.5.0",
+     "2026-12-23"
+    ],
     [
      "2.4.0",
      "2026-12-23"
@@ -96,7 +100,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- Two new calls on the allied HQ tablet: a supply crate (medical gear, launchers and heavy rifles with their ammunition) and an MRZR, both dropped under a parachute near the point you choose.\n- Every tablet call is paid from the supplies of your HQ: the crate costs 400, the MRZR 150. The HQ now tells you what it has left after each call.\n- Airdrops are grounded by bad weather, like the air strike, and refused next to water. The wind carries them: choose open ground.\n- Game Master: the air search radar is now listed with the US compositions.\n- All the new texts are in the 13 languages of the game.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- The map of Everon now shows what the mission adds to the island: forests, the two bridges, castles, ramparts, the oil rig and other buildings, drawn in the style of the original map.\n- Bases, relays and places of Everon now have their names in the 13 languages of the game.\n- Long Japanese and Chinese texts now break properly at the end of a line.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -847,7 +851,7 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 414,
+    "downloads": 439,
     "rating": 100,
     "votes": 6
    }
@@ -858,10 +862,10 @@
    "title": "INDFORGE - Forest",
    "workshop": true,
    "name": "INDFORGE - Forest",
-   "version": "0.0.4",
-   "size": 117416,
+   "version": "0.0.6",
+   "size": 132532,
    "created": "2026-11-11",
-   "updated": "2026-11-27",
+   "updated": "2026-12-23",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -877,6 +881,14 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "0.0.6",
+     "2026-12-23"
+    ],
+    [
+     "0.0.5",
+     "2026-12-23"
+    ],
     [
      "0.0.4",
      "2026-11-27"
@@ -894,7 +906,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- Airfield North base moved to the Sawmill (Sawmill 01), with its patrols and counter-attacks.\n- Civilian Cessna 172 at the airfield; unarmed Russian helicopter at the sawmill.",
+   "changelog": "- One small thing I forgot to add to v0.0.5: the mod's image has changed\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/",
    "scenarios": [
     "INDFORGE Forest Conflict (Belleau Wood)"
    ],
@@ -2268,7 +2280,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2186,
+    "downloads": 2187,
     "rating": 100,
     "votes": 15
    }
@@ -3305,7 +3317,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 50001,
+    "downloads": 50080,
     "rating": 91,
     "votes": 70
    }
@@ -3614,7 +3626,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 6,
-    "downloads": 1023526,
+    "downloads": 1024987,
     "rating": 91,
     "votes": 23
    }
@@ -3713,7 +3725,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23919,
+    "downloads": 23920,
     "rating": 90,
     "votes": 62
    }
@@ -3793,7 +3805,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 4714,
+    "downloads": 4715,
     "rating": 93,
     "votes": 29
    }
@@ -3870,7 +3882,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12603,
+    "downloads": 12604,
     "rating": 100,
     "votes": 18
    }

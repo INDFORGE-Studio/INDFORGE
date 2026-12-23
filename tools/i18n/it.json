@@ -429,6 +429,9 @@
     "<b>Guarnigioni</b> negli edifici di Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versione 2.5.0, la mappa completa di Everon:</b> la mappa 2D mostra ora ciò che la missione aggiunge all'isola: foreste, i due ponti, castelli, bastioni, la piattaforma petrolifera e altri edifici, disegnati nello stile della mappa originale. L'orologio GPS di RHS e uno schermo di drone mantengono la propria immagine dell'isola, senza queste aggiunte.",
+    "<b>I luoghi nella tua lingua:</b> le basi, i relè e i luoghi di Everon hanno ora il loro nome nelle 13 lingue di Arma Reforger. Anche i testi lunghi in giapponese e cinese vanno a capo correttamente.",
+    "<b>Amministratori di server, 2.5.0:</b> niente da fare. Nessuna nuova impostazione, nessuna nuova dipendenza, stessa lista delle mod della 2.4.0.",
     "<b>Versione 2.4.0, lanci dal tablet del QG alleato:</b> una cassa di rifornimenti (materiale medico, lanciarazzi e fucili pesanti con le loro munizioni, 400 rifornimenti) o un MRZR (150 rifornimenti) scende con il paracadute vicino al punto che scegli. 10 minuti tra due chiamate dello stesso tipo, impossibile con il maltempo, rifiutato vicino all'acqua. Il vento li sposta: scegli un terreno aperto.",
     "<b>Quanto resta al tuo QG:</b> ogni chiamata del tablet è pagata con i rifornimenti del tuo QG, che ora ti dice quanto gli resta dopo ogni chiamata.",
     "<b>Game Master:</b> il radar di sorveglianza aerea è ora elencato tra le composizioni US.",
@@ -497,6 +500,11 @@
     "Depositi di armi casuali: disattivati su questa mappa per ora, in arrivo."
   ],
   "m.forest.new": [
+    "<b>Versione 0.0.6:</b> nuova immagine della mod. Il contenuto è quello della versione 0.0.5, qui sotto.",
+    "<b>Versione 0.0.5, i luoghi nella tua lingua:</b> le basi e i relè di Belleau Wood hanno ora il loro nome nelle 13 lingue di Arma Reforger.",
+    "<b>Torre della segheria - 01:</b> la torre dell'aeroporto nord prende questo nome e il suo relè si trova ora accanto alla segheria, con due antenne FIA.",
+    "<b>IA:</b> rimosso il gestore di percezione doppio della missione.",
+    "<b>Amministratori di server:</b> niente da fare. Nessuna nuova impostazione, nessuna nuova dipendenza.",
     "<b>Aggiornata a INDFORGE - Conflict PvE 2.1.0:</b> tutte le novità di Conflict PvE arrivano ora su Belleau Wood.",
     "<b>Blocchi del server risolti:</b> l'IA compare entro un budget attorno a ogni giocatore.",
     "<b>QG nemico:</b> piani d'attacco, imboscate stradali, posti di blocco, attacchi di mortaio su ricognizione, attacchi aerei, raid di Geran.",
@@ -504,7 +512,7 @@
     "<b>Meno dipendenze:</b> Thomoskis Modernised FIA e AWM - Summer Version non sono più necessarie.",
     "<b>Lista delle dipendenze sul Workshop ripristinata.</b>"
   ],
-  "m.forest.new_note": "Queste novità arrivano con Conflict PvE 2.1.0. Quelle di Conflict PvE 2.2 e 2.3 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
+  "m.forest.new_note": "Le novità di Conflict PvE in questa lista sono arrivate con la sua versione 2.1.0. Quelle di Conflict PvE dalla 2.2 alla 2.5 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
   "m.forest.admin": [
     "Stessi file di profilo server di Conflict PvE: le impostazioni e i comandi della console admin valgono anche qui.",
     "Imposta <code>game.scenarioId</code> sull'ID scenario indicato sopra e usa il blocco mod completo qui sotto: Forest, Conflict PvE e le sue dipendenze, Belleau Wood e le due mod ferroviarie."

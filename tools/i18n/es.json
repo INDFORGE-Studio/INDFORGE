@@ -429,6 +429,9 @@
     "<b>Guarniciones</b> en los edificios de Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versión 2.5.0, el mapa completo de Everon:</b> el mapa 2D muestra ahora lo que la misión añade a la isla: bosques, los dos puentes, castillos, murallas, la plataforma petrolífera y otros edificios, dibujados con el estilo del mapa original. El reloj GPS de RHS y una pantalla de dron conservan su propia imagen de la isla, sin estos añadidos.",
+    "<b>Los lugares en tu idioma:</b> las bases, los relés y los lugares de Everon tienen ahora su nombre en los 13 idiomas de Arma Reforger. Además, los textos largos en japonés y chino cambian bien de línea.",
+    "<b>Administradores de servidor, 2.5.0:</b> nada que hacer. Ningún ajuste nuevo, ninguna dependencia nueva, la misma lista de mods que en 2.4.0.",
     "<b>Versión 2.4.0, lanzamientos desde la tableta del cuartel general aliado:</b> una caja de suministros (material médico, lanzacohetes y fusiles pesados con su munición, 400 suministros) o un MRZR (150 suministros) cae en paracaídas cerca del punto que elijas. 10 minutos entre dos llamadas del mismo tipo, imposible con mal tiempo, rechazado junto al agua. El viento los arrastra: elige un terreno despejado.",
     "<b>Lo que le queda a tu cuartel general:</b> cada llamada de la tableta se paga con los suministros de tu cuartel general, que ahora te dice cuánto le queda después de cada llamada.",
     "<b>Game Master:</b> el radar de vigilancia aérea aparece ahora entre las composiciones US.",
@@ -497,6 +500,11 @@
     "Alijos de armas aleatorios: desactivados en este mapa por ahora, próximamente."
   ],
   "m.forest.new": [
+    "<b>Versión 0.0.6:</b> nueva imagen del mod. Su contenido es el de la versión 0.0.5, a continuación.",
+    "<b>Versión 0.0.5, los lugares en tu idioma:</b> las bases y los relés de Belleau Wood tienen ahora su nombre en los 13 idiomas de Arma Reforger.",
+    "<b>Torre del aserradero - 01:</b> la torre del aeródromo norte recibe este nombre, y su relé está ahora junto al aserradero, con dos antenas FIA.",
+    "<b>IA:</b> se retira el gestor de percepción duplicado de la misión.",
+    "<b>Administradores de servidor:</b> nada que hacer. Ningún ajuste nuevo, ninguna dependencia nueva.",
     "<b>Al día con INDFORGE - Conflict PvE 2.1.0:</b> todas las novedades de Conflict PvE llegan ahora a Belleau Wood.",
     "<b>Congelaciones del servidor corregidas:</b> la IA aparece dentro de un presupuesto alrededor de cada jugador.",
     "<b>Cuartel general enemigo:</b> planes de ataque, emboscadas en carretera, controles de carretera, ataques de mortero tras reconocimiento, ataques aéreos, incursiones de Geran.",
@@ -504,7 +512,7 @@
     "<b>Menos dependencias:</b> Thomoskis Modernised FIA y AWM - Summer Version ya no son necesarios.",
     "<b>Lista de dependencias del Workshop restablecida.</b>"
   ],
-  "m.forest.new_note": "Estos cambios llegan con Conflict PvE 2.1.0. Los de Conflict PvE 2.2 y 2.3 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
+  "m.forest.new_note": "Los cambios de Conflict PvE de esta lista llegaron con su versión 2.1.0. Los de Conflict PvE 2.2 a 2.5 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
   "m.forest.admin": [
     "Mismos archivos de perfil de servidor que Conflict PvE: los ajustes y comandos de la consola de admin se aplican también aquí.",
     "Pon en <code>game.scenarioId</code> el ID de escenario indicado arriba y usa el bloque de mods completo de abajo: Forest, Conflict PvE y sus dependencias, Belleau Wood y los dos mods de ferrocarril."

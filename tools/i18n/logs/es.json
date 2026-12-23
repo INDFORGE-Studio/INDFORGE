@@ -1,5 +1,4 @@
 {
- "q.6b08eb5591": "- La base Airfield North se traslada al aserradero (Sawmill 01), con sus patrullas y contraataques.\n- Cessna 172 civil en el aeródromo; helicóptero ruso desarmado en el aserradero.",
  "q.f8d579b195": "- Actualización para v1.9",
  "q.7c192be8d5": "Simple actualización a la versión 1.6",
  "q.b990fa3c60": "- Siempre más, siempre más... No es bueno, las drogas son malas.",
@@ -113,6 +112,16 @@
  "q.837695d17d": "Todos los textos nuevos están en los 13 idiomas del juego.",
  "q.ed85f24952": "$profile:INDFORGE_AlliedHQ/config.json: dos nuevas llamadas, SupplyDrop y VehicleDrop, con los mismos ajustes que las demás (SupplyCost, CooldownSeconds 600, Dispersion 10, Enabled...). Se añaden a tu archivo automáticamente y se conservan tus propios valores. Los archivos de ajustes se leen al arrancar el servidor.",
  "q.066eebef8e": "Lista de mods: los mismos que en 2.3.2, en un nuevo orden de carga (abajo).",
- "q.957350e6e6": "- Dos nuevas llamadas en la tableta del cuartel general aliado: una caja de suministros (material médico, lanzacohetes y fusiles pesados con su munición) y un MRZR, ambos lanzados en paracaídas cerca del punto que elijas.\n- Cada llamada de la tableta se paga con los suministros de tu cuartel general: la caja cuesta 400, el MRZR 150. El cuartel general te dice ahora cuánto le queda después de cada llamada.\n- Los lanzamientos son imposibles con mal tiempo, como el ataque aéreo, y se rechazan junto al agua. El viento los arrastra: elige un terreno despejado.\n- Game Master: el radar de vigilancia aérea aparece ahora entre las composiciones US.\n- Todos los textos nuevos están en los 13 idiomas del juego.\n\nRegistro de cambios completo, notas para administradores de servidor y lista completa de mods:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
- "q.cae08af630": "V1.0.6 EL INHIBIDOR DE DRONES LLEVA EL ÁGUILA US\n\n- Game Master: el Inhibidor de drones construible muestra ahora el emblema de la facción US en su ficha, como los demás edificios de base US.\n\nAdministradores de servidor: nada que hacer. Ninguna dependencia nueva, ningún ajuste nuevo."
+ "q.cae08af630": "V1.0.6 EL INHIBIDOR DE DRONES LLEVA EL ÁGUILA US\n\n- Game Master: el Inhibidor de drones construible muestra ahora el emblema de la facción US en su ficha, como los demás edificios de base US.\n\nAdministradores de servidor: nada que hacer. Ninguna dependencia nueva, ningún ajuste nuevo.",
+ "q.ab53372dc7": "El mapa de Everon muestra ahora lo que la misión añade a la isla: bosques, los dos puentes, castillos, murallas, la plataforma petrolífera y otros edificios, dibujados con el estilo del mapa original.",
+ "q.35a19b79b8": "Las bases, los relés y los lugares de Everon tienen ahora su nombre en los 13 idiomas del juego.",
+ "q.5fd4565046": "Los textos largos en japonés y chino cambian ahora bien de línea.",
+ "q.3573a567c1": "Nada que hacer: ningún ajuste nuevo, ninguna dependencia nueva, la misma lista de mods que en 2.4.0.",
+ "q.8bafd59ca1": "Las bases y los relés de Belleau Wood tienen ahora su nombre en los 13 idiomas del juego.",
+ "q.6545179f0f": "La torre del aeródromo norte pasa a ser la Torre del aserradero, y su relé está junto al aserradero con dos antenas FIA.",
+ "q.84cbfe3f4a": "Se retira el gestor de percepción de la IA duplicado de la misión.",
+ "q.04d01cda11": "Todas las novedades de INDFORGE - Conflict PvE 2.5.0 vienen incluidas.",
+ "q.14266d1af3": "Nada que hacer: ningún ajuste nuevo, ninguna dependencia nueva.",
+ "q.14baf3949f": "- El mapa de Everon muestra ahora lo que la misión añade a la isla: bosques, los dos puentes, castillos, murallas, la plataforma petrolífera y otros edificios, dibujados con el estilo del mapa original.\n- Las bases, los relés y los lugares de Everon tienen ahora su nombre en los 13 idiomas del juego.\n- Los textos largos en japonés y chino cambian ahora bien de línea.\n\nRegistro de cambios completo, notas para administradores de servidor y lista completa de mods:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+ "q.83897db938": "- Un pequeño olvido de la v0.0.5: la imagen del mod ha cambiado\n\nRegistro de cambios completo, notas para administradores de servidor y lista completa de mods:\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/"
 }

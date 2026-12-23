@@ -429,6 +429,9 @@
     "<b>Garnizony</b> w budynkach Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Wersja 2.5.0, pełna mapa Everonu:</b> mapa 2D pokazuje teraz to, co misja dodaje do wyspy: lasy, dwa mosty, zamki, wały, platformę wiertniczą i inne budynki, narysowane w stylu oryginalnej mapy. Zegarek GPS z RHS i jeden ekran drona zachowują własny obraz wyspy, bez tych dodatków.",
+    "<b>Nazwy miejsc w twoim języku:</b> bazy, przekaźniki i miejsca Everonu mają teraz nazwy w 13 językach Arma Reforger. Długie teksty japońskie i chińskie są też poprawnie dzielone na końcu wiersza.",
+    "<b>Administratorzy serwerów, 2.5.0:</b> nic nie trzeba robić. Żadnego nowego ustawienia, żadnej nowej zależności, ta sama lista modów co w 2.4.0.",
     "<b>Wersja 2.4.0, zrzuty z tabletu sojuszniczego dowództwa:</b> skrzynia zaopatrzenia (sprzęt medyczny, wyrzutnie i ciężkie karabiny z amunicją, 400 zaopatrzenia) lub MRZR (150 zaopatrzenia) opada na spadochronie blisko wybranego punktu. 10 minut między dwoma takimi samymi wezwaniami, niemożliwe przy złej pogodzie, odrzucane blisko wody. Wiatr je znosi: wybierz otwarty teren.",
     "<b>Ile zostało twojemu dowództwu:</b> każde wezwanie z tabletu jest opłacane z zaopatrzenia twojego dowództwa, które teraz po każdym wezwaniu podaje, ile mu zostało.",
     "<b>Game Master:</b> radar dozoru powietrznego jest teraz na liście kompozycji US.",
@@ -497,6 +500,11 @@
     "Losowe skrytki z bronią: na tej mapie na razie wyłączone, wkrótce."
   ],
   "m.forest.new": [
+    "<b>Wersja 0.0.6:</b> nowy obraz moda. Jego zawartość to zawartość wersji 0.0.5, poniżej.",
+    "<b>Wersja 0.0.5, nazwy miejsc w twoim języku:</b> bazy i przekaźniki Belleau Wood mają teraz nazwy w 13 językach Arma Reforger.",
+    "<b>Wieża przy tartaku - 01:</b> tak nazywa się teraz wieża na lotnisku północnym, a jej przekaźnik stoi obok tartaku, z dwiema antenami FIA.",
+    "<b>SI:</b> usunięto zdublowany menedżer percepcji misji.",
+    "<b>Administratorzy serwerów:</b> nic nie trzeba robić. Żadnego nowego ustawienia, żadnej nowej zależności.",
     "<b>Zgodność z INDFORGE - Conflict PvE 2.1.0:</b> wszystkie nowości z Conflict PvE trafiają teraz do Belleau Wood.",
     "<b>Koniec zawieszeń serwera:</b> AI pojawia się w ramach budżetu wokół każdego gracza.",
     "<b>Dowództwo wroga:</b> plany ataku, zasadzki drogowe, blokady dróg, uderzenia moździerzy po rozpoznaniu, naloty, ataki Geranów.",
@@ -504,7 +512,7 @@
     "<b>Mniej zależności:</b> Thomoskis Modernised FIA i AWM - Summer Version nie są już wymagane.",
     "<b>Przywrócona lista zależności w Workshop.</b>"
   ],
-  "m.forest.new_note": "Te nowości przychodzą z Conflict PvE 2.1.0. Zmiany z Conflict PvE 2.2 i 2.3 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
+  "m.forest.new_note": "Nowości Conflict PvE z tej listy przyszły z jego wersją 2.1.0. Zmiany z Conflict PvE od 2.2 do 2.5 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
   "m.forest.admin": [
     "Te same pliki profilu serwera co w Conflict PvE: ustawienia i komendy konsoli admina obowiązują także tutaj.",
     "Ustaw <code>game.scenarioId</code> na ID scenariusza podane wyżej i użyj pełnego bloku modów poniżej: Forest, Conflict PvE wraz z zależnościami, Belleau Wood i dwa mody kolejowe."

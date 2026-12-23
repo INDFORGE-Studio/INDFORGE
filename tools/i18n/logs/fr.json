@@ -1,5 +1,4 @@
 {
- "q.6b08eb5591": "- La base Airfield North déménage à la scierie (Sawmill 01), avec ses patrouilles et ses contre-attaques.\n- Cessna 172 civil sur l'aérodrome ; hélicoptère russe non armé à la scierie.",
  "q.f8d579b195": "- Mise à jour pour la v1.9",
  "q.7c192be8d5": "Simple mise à jour vers la version 1.6",
  "q.b990fa3c60": "- Toujours plus, toujours plus... Ce n'est pas bien, la drogue, c'est mal.",
@@ -113,6 +112,16 @@
  "q.837695d17d": "Tous les nouveaux textes sont dans les 13 langues du jeu.",
  "q.ed85f24952": "$profile:INDFORGE_AlliedHQ/config.json : deux nouveaux appels, SupplyDrop et VehicleDrop, avec les mêmes réglages que les autres (SupplyCost, CooldownSeconds 600, Dispersion 10, Enabled...). Ils s'ajoutent tout seuls à votre fichier, vos propres valeurs sont gardées. Les fichiers de réglages sont lus au démarrage du serveur.",
  "q.066eebef8e": "Liste des mods : les mêmes que la 2.3.2, dans un nouvel ordre de chargement (ci-dessous).",
- "q.957350e6e6": "- Deux nouveaux appels sur la tablette du QG allié : une caisse de ravitaillement (soins, lance-roquettes et fusils lourds avec leurs munitions) et un MRZR, tous deux largués sous parachute près du point que vous choisissez.\n- Chaque appel de la tablette est payé avec le supply de votre QG : la caisse coûte 400, le MRZR 150. Le QG vous dit maintenant ce qu'il lui reste après chaque appel.\n- Les largages sont impossibles par mauvais temps, comme la frappe aérienne, et refusés près de l'eau. Le vent les emporte : choisissez un terrain dégagé.\n- Game Master : le radar de veille aérienne figure maintenant parmi les compositions US.\n- Tous les nouveaux textes sont dans les 13 langues du jeu.\n\nJournal des modifications complet, notes pour les admins de serveur et liste complète des mods :\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
- "q.cae08af630": "V1.0.6 LE BROUILLEUR DE DRONES PORTE L'AIGLE US\n\n- Game Master : le Brouilleur de drones à construire porte maintenant l'emblème de la faction US sur sa carte, comme les autres bâtiments de base US.\n\nAdmins de serveur : rien à faire. Aucune nouvelle dépendance, aucun nouveau réglage."
+ "q.cae08af630": "V1.0.6 LE BROUILLEUR DE DRONES PORTE L'AIGLE US\n\n- Game Master : le Brouilleur de drones à construire porte maintenant l'emblème de la faction US sur sa carte, comme les autres bâtiments de base US.\n\nAdmins de serveur : rien à faire. Aucune nouvelle dépendance, aucun nouveau réglage.",
+ "q.ab53372dc7": "La carte d'Everon montre maintenant ce que la mission ajoute à l'île : forêts, les deux ponts, châteaux, remparts, plateforme pétrolière et autres bâtiments, dessinés dans le style de la carte d'origine.",
+ "q.35a19b79b8": "Les bases, les relais et les lieux d'Everon ont maintenant leur nom dans les 13 langues du jeu.",
+ "q.5fd4565046": "Les longs textes japonais et chinois passent maintenant bien à la ligne.",
+ "q.3573a567c1": "Rien à faire : aucun nouveau réglage, aucune nouvelle dépendance, même liste de mods que la 2.4.0.",
+ "q.8bafd59ca1": "Les bases et les relais de Belleau Wood ont maintenant leur nom dans les 13 langues du jeu.",
+ "q.6545179f0f": "La tour de l'aérodrome nord devient la Tour de la scierie, et son relais se trouve près de la scierie avec deux antennes FIA.",
+ "q.84cbfe3f4a": "Le gestionnaire de perception de l'IA en double dans la mission est retiré.",
+ "q.04d01cda11": "Toutes les nouveautés d'INDFORGE - Conflict PvE 2.5.0 viennent avec.",
+ "q.14266d1af3": "Rien à faire : aucun nouveau réglage, aucune nouvelle dépendance.",
+ "q.14baf3949f": "- La carte d'Everon montre maintenant ce que la mission ajoute à l'île : forêts, les deux ponts, châteaux, remparts, plateforme pétrolière et autres bâtiments, dessinés dans le style de la carte d'origine.\n- Les bases, les relais et les lieux d'Everon ont maintenant leur nom dans les 13 langues du jeu.\n- Les longs textes japonais et chinois passent maintenant bien à la ligne.\n\nJournal des modifications complet, notes pour les admins de serveur et liste complète des mods :\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+ "q.83897db938": "- Un petit oubli de la v0.0.5 : l'image du mod a changé\n\nJournal des modifications complet, notes pour les admins de serveur et liste complète des mods :\nhttps://indforge-studio.github.io/INDFORGE/workshop/forest/"
 }
