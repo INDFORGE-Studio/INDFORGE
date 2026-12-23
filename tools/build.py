@@ -61,7 +61,7 @@ NATIONS = [
 ]
 
 CATS = [
-    ("indforge", ["conflict-pve", "forest", "ai-framework", "enhanced-compositions"]),
+    ("indforge", ["conflict-pve", "forest", "parachute", "ai-framework", "enhanced-compositions"]),
     ("auc", ["auc-factions", "auc-vehicles", "auc-conflict"]),
     ("ctrp", ["cherchetoi-rp-clothing", "cherchetoi-rp-props", "cherchetoi-rp-vehicles"]),
     ("gear", ["modern-fia", "rcd-rhs", "rcd-wcs", "talibanmod-red-side-v2"]),
@@ -160,6 +160,11 @@ TIPS = [
     ("enhanced-compositions", [
         ("ec-gen", "p", "in", None), ("ec-cmd", "p", "in", None), ("ec-gar", "p", "in", None), ("ec-svc", "p", "in", None),
         ("ec-gold", "p", "in", None), ("ec-cases", "m", "in", "workshop/enhanced-compositions/#new"), ("ec-gm", "m", "in", None), ("ec-adm", "a", "in", None),
+    ]),
+    ("parachute", [
+        ("pa-jump", "p", "in", "workshop/parachute/#guide"), ("pa-mode", "p", "in", None), ("pa-fall", "p", "in", "workshop/parachute/#controls"),
+        ("pa-land", "p", "in", "workshop/parachute/#controls"), ("pa-pack", "p", "in", None), ("pa-can", "p", "in", None),
+        ("pa-gm", "m", "in", None), ("pa-cfg", "a", "in", "admins/#cfg-indf-parachute"),
     ]),
     ("rcd-wcs", [("rw-rank", "p", "in", None), ("rw-tpn", "p", "in", None), ("rw-iff", "p", "in", None), ("rw-kit", "p", "in", None)]),
     ("rcd-rhs", [("rr-where", "p", "in", None)]),
@@ -424,7 +429,10 @@ CREDIT_LINKS = {"enhanced-compositions": {
     0: [("https://skfb.ly/6BNt8", "Military case"), ("https://sketchfab.com/diaspora", "diaspora"),
         ("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")],
     2: [(WORKSHOP + "5614E48153A5B50D", "Sample Mod - New Prop")],
-    3: [("https://rsms.me/inter/", "Inter"), ("https://spdx.org/licenses/OFL-1.1.html", "OFL 1.1")]}}
+    3: [("https://rsms.me/inter/", "Inter"), ("https://spdx.org/licenses/OFL-1.1.html", "OFL 1.1")]},
+    "parachute": {0: [("https://lasonotheque.org", "La Sonothèque"), ("https://creativecommons.org/publicdomain/zero/1.0/", "CC0 1.0")],
+                  2: [("https://github.com/BohemiaInteractive/Arma-Reforger-Samples", "Arma-Reforger-Samples")],
+                  5: [("https://www.bohemia.net/en/licenses/arma-public-license-nd", "APL-ND")]}}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
 CFG_TIP_BUILDS = {("conflict-pve", "d03d649"), ("conflict-pve", "4199544"), ("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
@@ -466,9 +474,14 @@ def cfg_folder(profile):
     return profile.split(":", 1)[1].split("/")[0]
 
 
+def states(slug):
+    """Status chips of a mod: a mod that is not on the Workshop yet is never shown as in service."""
+    return STATUS.get(slug) or ["operational" if MODS[slug]["workshop"] else "unreleased"]
+
+
 def chips(slug):
     out = []
-    for s in STATUS.get(slug, ["operational"]):
+    for s in states(slug):
         out.append(t("status." + s, "span", "chip chip-" + s))
     return "".join(out)
 
@@ -969,14 +982,16 @@ def credits_body(m):
                       for i in range(len(SRC["en"][k + "cr"])))
         body += """
 <h3>%s%s</h3>
-<ul class="feat">%s</ul>
+<ul class="feat">%s</ul>""" % (t(k + "cr_h"), " " + badge_inc() if (k + "inc") in SRC["en"] else "", lis)
+    if (k + "chg") in SRC["en"]:
+        body += """
 <details class="deps-table cr-chg">
   <summary>%s</summary>
   %s<ol class="steps">%s</ol>
   <h4>%s</h4>
   <ul class="feat">%s</ul>
   %s
-</details>""" % (t(k + "cr_h"), " " + badge_inc() if (k + "inc") in SRC["en"] else "", lis, t(k + "chg_h"), t(k + "chg_p", "p"),
+</details>""" % (t(k + "chg_h"), t(k + "chg_p", "p"),
                  tl(k + "chg"), t(k + "chg_bi_h"), tl(k + "chg_bi"), t(k + "chg_tribute", "p"))
     return body
 
@@ -995,6 +1010,16 @@ def gallery(slug):
             91 if n in wide else 440, ta("alt", "%sgal.%d" % (k, i)), t("%sgal.%d" % (k, i), "figcaption"))
         for i, n in enumerate(names))
     return '<h3>%s</h3><div class="gal">%s</div>' % (t(k + "gal_h"), figs)
+
+
+def controls(slug):
+    """Keyboard and gamepad controls of a mod: m.<slug>.ctl_a (action), ctl_k (keyboard), ctl_g (gamepad), one row each."""
+    k = "m.%s." % slug
+    rows = "".join("<tr><th scope=\"row\">%s</th><td>%s</td><td>%s</td></tr>" % (
+        t("%sctl_a.%d" % (k, i)), t("%sctl_k.%d" % (k, i)), t("%sctl_g.%d" % (k, i))) for i in range(len(SRC["en"][k + "ctl_a"])))
+    return """%s<div class="tbl"><table class="table">
+<thead><tr><th scope="col">%s</th><th scope="col">%s</th><th scope="col">%s</th></tr></thead>
+<tbody>%s</tbody></table></div>""" % (t(k + "ctl_p", "p"), t("ctl.act"), t("ctl.kb"), t("ctl.pad"), rows)
 
 
 def facts(m):
@@ -1086,6 +1111,10 @@ def mod_page(slug):
                          t("sec.incoming.d", "p", "dim", {"v": m["version"]})))
     elif has("new"):
         parts.append(sec("new", "sec.new", '<ul class="feat">%s</ul>%s' % (tl(k + "new"), gallery(slug)), "02B"))
+    if has("guide"):
+        parts.append(sec("guide", k + "guide_h", '<ol class="steps">%s</ol>' % tl(k + "guide"), "02C"))
+    if has("ctl_a"):
+        parts.append(sec("controls", "sec.controls", controls(slug), "02D"))
     if has("setup"):
         parts.append(sec("setup", "sec.setup", '<ol class="steps">%s</ol>' % tl(k + "setup"), "03"))
     if has("admin"):
@@ -1116,6 +1145,7 @@ def mod_page(slug):
     toc = "".join('<a href="#%s">%s</a>' % (a, t(kk) if kk else t("log.build_toc") + " · " + H(a[6:])) for a, kk in [
         ("overview", "sec.overview"), ("features", "sec.features")]
         + ([(new_id, "sec.incoming" if pending else "sec.new")] if build else [("incoming", "sec.incoming")] if has("inc") else [("new", "sec.new")] if has("new") else [])
+        + ([("guide", k + "guide_h")] if has("guide") else []) + ([("controls", "sec.controls")] if has("ctl_a") else [])
         + ([("setup", "sec.setup")] if has("setup") else []) + ([("admin", "sec.admin")] if has("admin") else [])
         + ([("commands", "sec.commands")] if slug in ("conflict-pve", "forest") else [])
         + [("deps", "sec.deps")] + ([("build-" + build[0], "log.build_toc")] if build else [])
@@ -1478,7 +1508,7 @@ def status():
             CAT_OF[s], url("workshop/%s/" % s), H(name(m)), chips(s), H("v" + m["version"]) if m["version"] else redact(5),
             H(m["updated"]) if m["updated"] else redact(8), game))
     legend = "".join('<div><dt>%s</dt><dd>%s</dd></div>' % (t("status." + k, "span", "chip chip-" + k), t("status.%s.d" % k))
-                     for k in ("operational", "standby", "unreleased", "restricted") if any(k in STATUS.get(s, ["operational"]) for s in ORDER))
+                     for k in ("operational", "standby", "unreleased", "restricted") if any(k in states(s) for s in ORDER))
     body = phead("SIT-06", "statusp.kicker", "statusp.h1", "statusp.lead") + """<div class="wrap">
 %s
 %s

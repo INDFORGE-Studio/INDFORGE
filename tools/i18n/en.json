@@ -85,6 +85,10 @@
   "sec.setup": "Setup",
   "sec.admin": "Server administration",
   "sec.commands": "Admin commands",
+  "sec.controls": "Controls",
+  "ctl.act": "Action",
+  "ctl.kb": "Keyboard",
+  "ctl.pad": "Gamepad",
   "sec.deps": "Dependencies",
   "sec.changelog": "Latest changelog",
   "sec.versions": "Version history",
@@ -510,6 +514,84 @@
     "Set <code>game.scenarioId</code> to the scenario ID above and use the full mods block below: Forest, Conflict PvE and its dependencies, Belleau Wood and the two railway mods."
   ],
   "m.forest.credits": "A big THX to Thinwheat01 for the Belleau Wood map, and to TilW for RailwayGenerator and RailEnfusionRedux. Thanks also to every creator of the Workshop dependencies.",
+  "m.parachute.tag": "A steerable LLS BT380 parachute in a small mini-pack, for players and AI. Jump from anywhere.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute adds a steerable parachute to Arma Reforger, the LLS BT380, folded into a mini-pack that goes in your backpack. Helicopter, plane, cliff, roof or antenna: if you can fall from it, you can jump from it.",
+    "It is made for players, AI and Game Masters, in multiplayer and on dedicated servers, and it needs no other mod. Item names, actions, hints and controls follow the language of your game, in the 13 languages of Arma Reforger: English, French, German, Spanish, Italian, Polish, Czech, Russian, Ukrainian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.",
+    "<b>This is our Christmas 2026 gift to the Arma community.</b> Gravity is free. The landing is up to you."
+  ],
+  "m.parachute.f": [
+    "<b>A mini-pack in your backpack.</b> 3 kg, a 2x2 slot, five colours: green-grey, sand, black, civilian orange-white and RedGull. The canopy takes the colour of the mini-pack. Every arsenal has it, vanilla or modded: the three military colours for the armed factions, the other two for civilians.",
+    "<b>Two modes, kept by each mini-pack.</b> Auto: the canopy opens by itself after 50 m of free fall. Manual: you open it yourself, when you want.",
+    "<b>A safety in Manual mode.</b> If you forget, the canopy opens by itself near 80 m, as long as you are conscious. Jump from below 80 m and nothing opens.",
+    "<b>Free fall on your belly.</b> Drift left, right or forward and turn on yourself, while the wind builds with your speed.",
+    "<b>Real canopy flight.</b> Speeds based on the BT380 datasheet: turns, brakes, front risers to dive, a flare for a soft landing, and a body that swings under the canopy. Your canopy answers at once, and the server stays in charge.",
+    "<b>Gravity hits back.</b> Land too fast or hit a tree, and it hurts. Leave an aircraft above 77 m/s and it hurts too; above 100 m/s, it kills.",
+    "<b>Reusable.</b> After the landing, the mini-pack goes back into your backpack, to repack on the ground before the next jump (10 seconds by default). A server can choose single use instead.",
+    "<b>AI paratroopers.</b> Any AI carrying a mini-pack jumps, steers to its group's waypoint and flares before touching down. “PARA” soldiers and squads are ready for the US, the USSR and the FIA.",
+    "<b>Game Master: “Parachute drop”.</b> Right-click a unit or a whole group. Players are dropped from 500, 1000 or 2000 m, AI and their groups from 500 m only. Dropped AI fall free, open near 300 m, fly in five different styles and head for their group's waypoint. A jumper in the air cannot be teleported: wait for the landing.",
+    "<b>Wrist altimeter.</b> During a jump, the watch of the base game shows your height above the ground: one full turn is 4,000 m.",
+    "<b>The can.</b> Three sips, each one gives 60 seconds of infinite stamina. In every arsenal.",
+    "<b>RedGull teams.</b> Aerobatics and Ground Crew, for the civilian faction: characters, coveralls, gloves, boots, backpacks and jump goggles with four different lenses.",
+    "<b>Military goggles.</b> Black, olive or sand frame, clear or smoked lens. In every arsenal."
+  ],
+  "m.parachute.guide_h": "Your first jump",
+  "m.parachute.guide": [
+    "Wear a backpack and take a mini-pack from the arsenal. <b>No backpack, no jump:</b> the mini-pack only fits in a backpack, and the Soviet medical backpacks are too small for it.",
+    "Use the mini-pack in your inventory to switch between <b>Auto</b> and <b>Manual</b>.",
+    "Jump from well above 80 m: lower than that, nothing opens. In Auto mode the canopy opens by itself after 50 m of free fall; in Manual mode, press the jump key when you are ready.",
+    "Raise your wrist to read your height on the watch.",
+    "Steer to your landing point. Brake halfway at 3 to 4 m above the ground, then fully just before you touch down. <b>Without braking, you get hurt.</b>",
+    "To jump again, take out the mini-pack marked “(to repack)”, put it on the ground, aim at it and hold <kbd>F</kbd>. <b>Until it is repacked, it opens no canopy.</b>"
+  ],
+  "m.parachute.ctl_p": "Every key can be changed in <b>Options &gt; Controls</b>, category “Parachute LLS BT380”. The letters below are those of a QWERTY keyboard; on the others, the keys stay in the same place. Under the canopy, the left trigger brakes and does not zoom.",
+  "m.parachute.ctl_a": [
+    "Steer under the canopy",
+    "Brake",
+    "Dive (front risers)",
+    "Free fall: drift and move forward",
+    "Free fall: turn on yourself",
+    "Open the canopy (Manual mode)"
+  ],
+  "m.parachute.ctl_k": [
+    "A / D, or the brakes Q / E",
+    "S, or Q and E together",
+    "W",
+    "A / D / W",
+    "Q / E",
+    "Space"
+  ],
+  "m.parachute.ctl_g": [
+    "Left stick, or LT / RT",
+    "Left stick down, or LT and RT together",
+    "Left stick up",
+    "Left stick",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Add the mod to your server's mod list (see Dependencies): it needs no other mod.",
+    "The settings file, <code>$profile:INDF_Parachute/config.json</code>, is created with the default values at the first start.",
+    "The file is read once: restart the server after every change. A value outside its limits is brought back to the nearest one, with a warning in the server log."
+  ],
+  "m.parachute.admin": [
+    "<b>Opening height:</b> <code>OpeningHeightMeters</code> can be raised, never set below 80 m. This leaves the canopy enough time to slow the jumper down.",
+    "<b>Game Master heights:</b> <code>GmDropHeightsMeters</code> sets the three heights of the drop. Players have all three, AI only the first: dropped from higher, they drifted too far away.",
+    "<b>AI without a mini-pack are not dropped</b> by default. With <code>GmDropEquipsPack</code> set to <code>true</code>, an AI wearing a backpack is given one. An AI without a backpack is never dropped: give it one, or use the “PARA” soldiers of the mod.",
+    "<b>Saving:</b> avoid saving the game while a player is under the canopy. After loading, the player is back in the air with neither canopy nor mini-pack.",
+    "<b>To your taste:</b> single use (<code>UsageMode</code>), time to repack, feel of the flight, sounds, poses and the effect of the can.",
+    "<b>Known limits:</b> beyond 200 m, other jumpers show simpler poses. The mod extends base game classes: another mod that changes the same ones may conflict with it."
+  ],
+  "m.parachute.credits": "Mod by INDFORGE Studio: code, and 3D models of the canopy, the mini-pack, the brake toggles, the can and the goggles.",
+  "m.parachute.cr_h": "Origins and licence",
+  "m.parachute.cr": [
+    "<b>Sounds of the can:</b> “Canette de soda, ouverture” (116) and “Boire à la gourde #1” (3247), by Joseph SARDIN, La Sonothèque, CC0, edited. Thank you! Go and listen to the site: its sounds are free and superb.",
+    "<b>RedGull outfits:</b> 3D models of the base game (Bohemia Interactive), used by reference; their textures and materials are reworked from the game's.",
+    "<b>Gestures of the can:</b> animation graph adapted from the game's US canteen (Bohemia Interactive); gestures made on Bohemia Interactive's animation rig, under the Arma Public License (APL).",
+    "<b>Base game, Bohemia Interactive:</b> the pose in the harness is captured from the game's character; the other animations and the sounds of the wind, the canopy and the repacking are used by reference.",
+    "<b>Our 3D models are free to reuse</b> in Arma mods, with the credit “3D model by INDFORGE Studio”: canopy, mini-pack, can, jump goggles and brake toggles. The models only: their textures are not included.",
+    "<b>Licence, in short:</b> run the mod, list it, film it, build a mod that depends on it, with credit. Never sell it. Our code is never copied or adapted without our written permission. Unofficial mod, not made or endorsed by Bohemia Interactive."
+  ],
   "m.ai-framework.tag": "Modular, map-agnostic AI for PvE scenarios: combat helicopters, garrisons, map markers. In development, not released yet.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework is in development and <b>not published on the Workshop yet</b>. It will add combat helicopter patrols, military garrisons on points of interest and player map markers to compatible Conflict scenarios.",

@@ -85,6 +85,10 @@
   "sec.setup": "Einrichtung",
   "sec.admin": "Serveradministration",
   "sec.commands": "Admin-Befehle",
+  "sec.controls": "Steuerung",
+  "ctl.act": "Aktion",
+  "ctl.kb": "Tastatur",
+  "ctl.pad": "Gamepad",
   "sec.deps": "Abhängigkeiten",
   "sec.changelog": "Letztes Changelog",
   "sec.versions": "Versionsverlauf",
@@ -510,6 +514,84 @@
     "Setze <code>game.scenarioId</code> auf die oben genannte Szenario-ID und nutze den kompletten Mods-Block unten: Forest, Conflict PvE samt Abhängigkeiten, Belleau Wood und die beiden Eisenbahn-Mods."
   ],
   "m.forest.credits": "Ein großes Dankeschön an Thinwheat01 für die Karte Belleau Wood und an TilW für RailwayGenerator und RailEnfusionRedux. Danke auch an alle Ersteller der Workshop-Abhängigkeiten.",
+  "m.parachute.tag": "Ein lenkbarer Fallschirm LLS BT380 im Minirucksack, für Spieler und KI. Spring, von wo du willst.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute bringt einen lenkbaren Fallschirm in Arma Reforger: den LLS BT380, zusammengelegt in einem Minirucksack, der in deinen Rucksack passt. Hubschrauber, Flugzeug, Klippe, Dach oder Antenne: Wo du herunterfallen kannst, kannst du auch springen.",
+    "Er ist für Spieler, KI und Game Master gemacht, im Mehrspielermodus und auf dedizierten Servern, und braucht keine andere Mod. Gegenstandsnamen, Aktionen, Hinweise und Steuerung folgen der Sprache deines Spiels, in den 13 Sprachen von Arma Reforger: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Polnisch, Tschechisch, Russisch, Ukrainisch, brasilianisches Portugiesisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
+    "<b>Das ist unser Weihnachtsgeschenk 2026 an die Arma-Community.</b> Die Schwerkraft ist gratis. Die Landung ist deine Sache."
+  ],
+  "m.parachute.f": [
+    "<b>Ein Minirucksack in deinem Rucksack.</b> 3 kg, ein 2x2-Platz, fünf Farben: graugrün, sandfarben, schwarz, zivil orange-weiß und RedGull. Der Schirm hat die Farbe des Minirucksacks. Jedes Arsenal bietet ihn an, ob Vanilla oder Mod: die drei Militärfarben für bewaffnete Fraktionen, die anderen beiden für Zivilisten.",
+    "<b>Zwei Modi, für jeden Minirucksack einzeln.</b> Auto: Der Schirm öffnet sich nach 50 m freiem Fall von selbst. Manuell: Du öffnest ihn selbst, wann du willst.",
+    "<b>Eine Sicherung im Modus Manuell.</b> Wenn du es vergisst, öffnet sich der Schirm bei etwa 80 m von selbst, solange du bei Bewusstsein bist. Springst du unter 80 m ab, öffnet sich nichts.",
+    "<b>Freier Fall in Bauchlage.</b> Gleite nach links, rechts oder vorne und drehe dich, während der Wind mit der Geschwindigkeit lauter wird.",
+    "<b>Echter Schirmflug.</b> Geschwindigkeiten nach dem Datenblatt des BT380: Kurven, Bremsen, vordere Tragegurte für den Sturzflug, Abfangen für eine weiche Landung und ein Körper, der unter dem Schirm pendelt. Dein Schirm reagiert sofort, und der Server behält das letzte Wort.",
+    "<b>Die Schwerkraft schlägt zurück.</b> Wer zu schnell landet oder einen Baum trifft, verletzt sich. Ein Ausstieg aus einem Luftfahrzeug bei über 77 m/s verletzt ebenfalls; über 100 m/s ist er tödlich.",
+    "<b>Wiederverwendbar.</b> Nach der Landung kommt der Minirucksack zurück in deinen Rucksack und muss vor dem nächsten Sprung am Boden neu gepackt werden (standardmäßig 10 Sekunden). Ein Server kann stattdessen einmalige Verwendung wählen.",
+    "<b>KI-Fallschirmjäger.</b> Jede KI mit Minirucksack springt, steuert den Wegpunkt ihrer Gruppe an und fängt vor dem Aufsetzen ab. „PARA“-Soldaten und -Trupps stehen für US, UdSSR und FIA bereit.",
+    "<b>Game Master: „Fallschirmabsprung“.</b> Rechtsklick auf eine Einheit oder eine ganze Gruppe. Spieler springen aus 500, 1000 oder 2000 m, KI und ihre Gruppen nur aus 500 m. Abgesetzte KI fallen frei, öffnen bei etwa 300 m, fliegen auf fünf verschiedene Arten und steuern den Wegpunkt ihrer Gruppe an. Ein Springer in der Luft lässt sich nicht teleportieren: Warte die Landung ab.",
+    "<b>Höhenmesser am Handgelenk.</b> Während eines Sprungs zeigt die Uhr des Grundspiels deine Höhe über dem Boden: Eine volle Umdrehung sind 4.000 m.",
+    "<b>Die Dose.</b> Drei Schlucke, jeder gibt 60 Sekunden unbegrenzte Ausdauer. In jedem Arsenal.",
+    "<b>RedGull-Teams.</b> Kunstflug und Bodencrew, für die zivile Fraktion: Figuren, Overalls, Handschuhe, Stiefel, Rucksäcke und Sprungbrillen mit vier verschiedenen Gläsern.",
+    "<b>Militärische Schutzbrillen.</b> Schwarzer, olivfarbener oder sandfarbener Rahmen, klares oder getöntes Glas. In jedem Arsenal."
+  ],
+  "m.parachute.guide_h": "Dein erster Sprung",
+  "m.parachute.guide": [
+    "Trage einen Rucksack und nimm einen Minirucksack aus dem Arsenal. <b>Ohne Rucksack kein Sprung:</b> Der Minirucksack passt nur in einen Rucksack, und die sowjetischen Sanitätsrucksäcke sind zu klein für ihn.",
+    "Verwende den Minirucksack im Inventar, um zwischen <b>Auto</b> und <b>Manuell</b> zu wechseln.",
+    "Spring aus deutlich mehr als 80 m: Darunter öffnet sich nichts. Im Modus Auto öffnet sich der Schirm nach 50 m freiem Fall von selbst; im Modus Manuell drückst du die Sprungtaste, wenn du so weit bist.",
+    "Heb das Handgelenk, um deine Höhe auf der Uhr abzulesen.",
+    "Steuere deinen Landepunkt an. Bremse 3 bis 4 m über dem Boden halb und kurz vor dem Aufsetzen voll. <b>Ohne Bremsen verletzt du dich.</b>",
+    "Für den nächsten Sprung nimm den Minirucksack mit dem Zusatz „(neu zu packen)“ heraus, leg ihn auf den Boden, ziele darauf und halte <kbd>F</kbd> gedrückt. <b>Solange er nicht neu gepackt ist, öffnet er keinen Schirm.</b>"
+  ],
+  "m.parachute.ctl_p": "Alle Tasten lassen sich unter <b>Optionen &gt; Steuerung</b> ändern, Kategorie „Fallschirm LLS BT380“. Die Buchstaben unten gelten für QWERTZ und QWERTY; auf anderen Tastaturen bleiben die Tasten an derselben Stelle. Unter dem Schirm bremst der linke Trigger und zoomt nicht.",
+  "m.parachute.ctl_a": [
+    "Unter dem Schirm lenken",
+    "Bremsen",
+    "Sturzflug (vordere Tragegurte)",
+    "Freier Fall: gleiten und nach vorne bewegen",
+    "Freier Fall: um sich selbst drehen",
+    "Schirm öffnen (Modus Manuell)"
+  ],
+  "m.parachute.ctl_k": [
+    "A / D oder die Bremsen Q / E",
+    "S oder Q und E zusammen",
+    "W",
+    "A / D / W",
+    "Q / E",
+    "Leertaste"
+  ],
+  "m.parachute.ctl_g": [
+    "Linker Stick oder LT / RT",
+    "Linker Stick nach unten oder LT und RT zusammen",
+    "Linker Stick nach oben",
+    "Linker Stick",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Füge die Mod zur Modliste deines Servers hinzu (siehe Abhängigkeiten): Sie braucht keine andere Mod.",
+    "Die Einstellungsdatei <code>$profile:INDF_Parachute/config.json</code> wird beim ersten Start mit den Standardwerten angelegt.",
+    "Die Datei wird einmal gelesen: Starte den Server nach jeder Änderung neu. Ein Wert außerhalb der Grenzen wird auf die nächste Grenze gesetzt, mit einer Warnung im Serverlog."
+  ],
+  "m.parachute.admin": [
+    "<b>Öffnungshöhe:</b> <code>OpeningHeightMeters</code> lässt sich erhöhen, aber nie unter 80 m setzen. So bleibt dem Schirm genug Zeit, den Springer abzubremsen.",
+    "<b>Höhen für den Game Master:</b> <code>GmDropHeightsMeters</code> legt die drei Abwurfhöhen fest. Spieler haben alle drei, KI nur die erste: Aus größerer Höhe trieben sie zu weit ab.",
+    "<b>KI ohne Minirucksack werden standardmäßig nicht abgesetzt.</b> Mit <code>GmDropEquipsPack</code> auf <code>true</code> erhält eine KI mit Rucksack einen. Eine KI ohne Rucksack wird nie abgesetzt: Gib ihr einen oder nimm die „PARA“-Soldaten der Mod.",
+    "<b>Speichern:</b> Speichere das Spiel möglichst nicht, während ein Spieler am Schirm hängt. Nach dem Laden ist der Spieler wieder in der Luft, ohne Schirm und ohne Minirucksack.",
+    "<b>Nach deinem Geschmack:</b> einmalige Verwendung (<code>UsageMode</code>), Packzeit, Fluggefühl, Geräusche, Haltungen und die Wirkung der Dose.",
+    "<b>Bekannte Grenzen:</b> Ab 200 m Entfernung zeigen andere Springer einfachere Haltungen. Die Mod erweitert Klassen des Grundspiels: Eine andere Mod, die dieselben ändert, kann mit ihr in Konflikt geraten."
+  ],
+  "m.parachute.credits": "Mod von INDFORGE Studio: Code sowie 3D-Modelle von Schirm, Minirucksack, Bremsgriffen, Dose und Brillen.",
+  "m.parachute.cr_h": "Herkunft und Lizenz",
+  "m.parachute.cr": [
+    "<b>Geräusche der Dose:</b> „Canette de soda, ouverture“ (116) und „Boire à la gourde #1“ (3247), von Joseph SARDIN, La Sonothèque, CC0, bearbeitet. Danke! Hör auf der Website rein: Die Klänge sind frei und großartig.",
+    "<b>RedGull-Kleidung:</b> 3D-Modelle des Grundspiels (Bohemia Interactive), per Referenz verwendet; ihre Texturen und Materialien sind aus denen des Spiels überarbeitet.",
+    "<b>Gesten mit der Dose:</b> Animationsgraph nach dem der US-Feldflasche des Spiels (Bohemia Interactive); Gesten auf dem Animationsskelett von Bohemia Interactive erstellt, unter der Arma Public License (APL).",
+    "<b>Grundspiel, Bohemia Interactive:</b> Die Haltung im Gurtzeug ist von der Spielfigur abgenommen; die übrigen Animationen und die Geräusche von Wind, Schirm und Packen werden per Referenz verwendet.",
+    "<b>Unsere 3D-Modelle dürfen in Arma-Mods wiederverwendet werden</b>, mit dem Hinweis „3D model by INDFORGE Studio“: Schirm, Minirucksack, Dose, Sprungbrille und Bremsgriffe. Nur die Modelle: Ihre Texturen gehören nicht dazu.",
+    "<b>Die Lizenz in Kürze:</b> Nutze die Mod, nimm sie in Listen auf, filme sie, baue eine Mod, die auf ihr aufbaut, mit Namensnennung. Verkaufe sie nie. Unser Code wird nie ohne unsere schriftliche Erlaubnis kopiert oder angepasst. Inoffizielle Mod, weder von Bohemia Interactive erstellt noch unterstützt."
+  ],
   "m.ai-framework.tag": "Modulare, kartenunabhängige KI für PvE-Szenarien: Kampfhubschrauber, Garnisonen, Kartenmarker. In Entwicklung, noch nicht veröffentlicht.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework ist in Entwicklung und <b>noch nicht im Workshop veröffentlicht</b>. Es wird kompatiblen Conflict-Szenarien Kampfhubschrauber-Patrouillen, Militärgarnisonen an Points of Interest und Kartenmarker für die Spieler hinzufügen.",

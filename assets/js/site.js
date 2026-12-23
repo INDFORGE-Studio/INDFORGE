@@ -642,7 +642,7 @@
     ws: "https://reforger.armaplatform.com/workshop"
   };
   var SP_FAM = ["indforge", "auc", "ctrp", "gear", "vehicles", "standby"];
-  var SP_TIPS = ["conflict-pve", "forest", "enhanced-compositions", "rcd-wcs", "rcd-rhs", "solo-push-pull", "off-road-vehicles", "packs"];
+  var SP_TIPS = ["conflict-pve", "forest", "enhanced-compositions", "parachute", "rcd-wcs", "rcd-rhs", "solo-push-pull", "off-road-vehicles", "packs"];
   function spT(k, args) { return fmt(plain(tr("sparks." + k, "")), args); }
   function spMods(fam) { return (idx || []).filter(function (it) { return it.k === "mod" && (!fam || it.c === fam); }); }
   function spMod(slug) { var u = BASE + "workshop/" + slug + "/"; return spMods().filter(function (it) { return it.u === u; })[0]; }

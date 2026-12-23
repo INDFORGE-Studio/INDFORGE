@@ -85,6 +85,10 @@
   "sec.setup": "Installazione",
   "sec.admin": "Amministrazione del server",
   "sec.commands": "Comandi admin",
+  "sec.controls": "Comandi di gioco",
+  "ctl.act": "Azione",
+  "ctl.kb": "Tastiera",
+  "ctl.pad": "Gamepad",
   "sec.deps": "Dipendenze",
   "sec.changelog": "Ultimo changelog",
   "sec.versions": "Cronologia versioni",
@@ -510,6 +514,84 @@
     "Imposta <code>game.scenarioId</code> sull'ID scenario indicato sopra e usa il blocco mod completo qui sotto: Forest, Conflict PvE e le sue dipendenze, Belleau Wood e le due mod ferroviarie."
   ],
   "m.forest.credits": "Un grande grazie a Thinwheat01 per la mappa Belleau Wood, e a TilW per RailwayGenerator e RailEnfusionRedux. Grazie anche a ogni creatore delle dipendenze del Workshop.",
+  "m.parachute.tag": "Un paracadute LLS BT380 manovrabile in un mini-zaino, per giocatori e IA. Lanciati da dove vuoi.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute aggiunge ad Arma Reforger un paracadute manovrabile, l'LLS BT380, ripiegato in un mini-zaino che si mette nel tuo zaino. Elicottero, aereo, scogliera, tetto o antenna: se da lì puoi cadere, da lì puoi lanciarti.",
+    "È fatto per giocatori, IA e Game Master, in multigiocatore e su server dedicati, e non richiede nessun altro mod. Nomi degli oggetti, azioni, suggerimenti e comandi seguono la lingua del tuo gioco, nelle 13 lingue di Arma Reforger: inglese, francese, tedesco, spagnolo, italiano, polacco, ceco, russo, ucraino, portoghese brasiliano, giapponese, coreano e cinese semplificato.",
+    "<b>È il nostro regalo di Natale 2026 alla comunità di Arma.</b> La gravità è gratis. L'atterraggio è affar tuo."
+  ],
+  "m.parachute.f": [
+    "<b>Un mini-zaino nel tuo zaino.</b> 3 kg, uno spazio 2x2, cinque colori: grigioverde, sabbia, nero, civile arancione e bianco, e RedGull. La vela prende il colore del mini-zaino. È in tutti gli arsenali, vanilla o di mod: i tre colori militari per le fazioni armate, gli altri due per i civili.",
+    "<b>Due modalità, proprie di ogni mini-zaino.</b> Auto: la vela si apre da sola dopo 50 m di caduta libera. Manuale: la apri tu, quando vuoi.",
+    "<b>Una sicurezza in modalità Manuale.</b> Se te ne dimentichi, la vela si apre da sola a circa 80 m, purché tu sia cosciente. Se ti lanci da meno di 80 m, non si apre niente.",
+    "<b>Caduta libera a pancia in giù.</b> Scivola a sinistra, a destra o in avanti e gira su te stesso, con il vento che cresce insieme alla velocità.",
+    "<b>Vero volo sotto vela.</b> Velocità basate sulla scheda tecnica del BT380: virate, freni, bretelle anteriori per la picchiata, richiamata per atterrare dolcemente e un corpo che oscilla sotto la vela. La tua vela risponde subito e il server resta al comando.",
+    "<b>La gravità presenta il conto.</b> Atterrare troppo veloce o colpire un albero ferisce. Anche uscire da un velivolo a più di 77 m/s; oltre i 100 m/s si muore.",
+    "<b>Riutilizzabile.</b> Dopo l'atterraggio il mini-zaino torna nel tuo zaino, da ripiegare a terra prima del prossimo lancio (10 secondi per impostazione predefinita). Un server può scegliere l'uso singolo.",
+    "<b>IA paracadutiste.</b> Ogni IA con un mini-zaino si lancia, si dirige verso il waypoint del suo gruppo e frena prima di toccare terra. Soldati e squadre «PARA» sono pronti per US, URSS e FIA.",
+    "<b>Game Master: «Lancio con paracadute».</b> Clic destro su un'unità o su un intero gruppo. I giocatori si lanciano da 500, 1000 o 2000 m, le IA e i loro gruppi solo da 500 m. Le IA lanciate vanno in caduta libera, aprono a circa 300 m, volano in cinque modi diversi e si dirigono verso il waypoint del loro gruppo. Un paracadutista in aria non può essere teletrasportato: aspetta che atterri.",
+    "<b>Altimetro da polso.</b> Durante un lancio, l'orologio del gioco base mostra la tua altezza dal suolo: un giro completo vale 4000 m.",
+    "<b>La lattina.</b> Tre sorsi, ognuno dà 60 secondi di resistenza infinita. In tutti gli arsenali.",
+    "<b>Squadre RedGull.</b> Acrobazia e Personale di terra, per la fazione civile: personaggi, tute, guanti, stivali, zaini e occhiali da lancio con quattro lenti diverse.",
+    "<b>Occhiali militari.</b> Montatura nera, oliva o sabbia, lente trasparente o fumé. In tutti gli arsenali."
+  ],
+  "m.parachute.guide_h": "Il tuo primo lancio",
+  "m.parachute.guide": [
+    "Indossa uno zaino e prendi un mini-zaino dall'arsenale. <b>Senza zaino, niente lancio:</b> il mini-zaino entra solo in uno zaino, e gli zaini medici sovietici sono troppo piccoli.",
+    "Usa il mini-zaino nell'inventario per passare da <b>Auto</b> a <b>Manuale</b>.",
+    "Lanciati da ben più di 80 m: più in basso non si apre niente. In modalità Auto la vela si apre da sola dopo 50 m di caduta libera; in modalità Manuale premi il tasto di salto quando vuoi aprirla.",
+    "Alza il polso per leggere la tua altezza sull'orologio.",
+    "Dirigiti verso il punto di atterraggio. Frena a metà a 3 o 4 m da terra, poi a fondo subito prima di toccare. <b>Senza frenare, ti fai male.</b>",
+    "Per lanciarti di nuovo, tira fuori il mini-zaino con la scritta «(da ripiegare)», mettilo a terra, puntalo e tieni premuto <kbd>F</kbd>. <b>Finché non è ripiegato, non apre nessuna vela.</b>"
+  ],
+  "m.parachute.ctl_p": "Tutti i tasti si possono cambiare in <b>Opzioni &gt; Comandi</b>, categoria «Paracadute LLS BT380». Le lettere qui sotto sono quelle di una tastiera QWERTY; sulle altre i tasti restano nella stessa posizione. Sotto la vela, il grilletto sinistro frena e non fa zoom.",
+  "m.parachute.ctl_a": [
+    "Virare sotto la vela",
+    "Frenare",
+    "Picchiata (bretelle anteriori)",
+    "Caduta libera: scivolare e avanzare",
+    "Caduta libera: girare su te stesso",
+    "Aprire la vela (modalità Manuale)"
+  ],
+  "m.parachute.ctl_k": [
+    "A / D, o i freni Q / E",
+    "S, o Q ed E insieme",
+    "W",
+    "A / D / W",
+    "Q / E",
+    "Spazio"
+  ],
+  "m.parachute.ctl_g": [
+    "Stick sinistro, o LT / RT",
+    "Stick sinistro in basso, o LT e RT insieme",
+    "Stick sinistro in alto",
+    "Stick sinistro",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Aggiungi il mod alla lista dei mod del tuo server (vedi Dipendenze): non richiede nessun altro mod.",
+    "Il file delle impostazioni, <code>$profile:INDF_Parachute/config.json</code>, viene creato con i valori predefiniti al primo avvio.",
+    "Il file viene letto una sola volta: riavvia il server dopo ogni modifica. Un valore fuori dai limiti viene riportato al limite più vicino, con un avviso nel log del server."
+  ],
+  "m.parachute.admin": [
+    "<b>Quota di apertura:</b> <code>OpeningHeightMeters</code> si può aumentare, mai scendere sotto 80 m. Così la vela ha il tempo di frenare il paracadutista.",
+    "<b>Quote del Game Master:</b> <code>GmDropHeightsMeters</code> imposta le tre quote di lancio. I giocatori le hanno tutte e tre, le IA solo la prima: da più in alto andavano troppo alla deriva.",
+    "<b>Un'IA senza mini-zaino non viene lanciata</b>, per impostazione predefinita. Con <code>GmDropEquipsPack</code> su <code>true</code>, un'IA che porta uno zaino ne riceve uno. Un'IA senza zaino non viene mai lanciata: dagliene uno, oppure usa i soldati «PARA» del mod.",
+    "<b>Salvataggio:</b> evita di salvare la partita mentre un giocatore è sotto la vela. Al caricamento il giocatore si ritrova in aria, senza vela né mini-zaino.",
+    "<b>A tuo gusto:</b> uso singolo (<code>UsageMode</code>), tempo di ripiegamento, sensazione di volo, suoni, pose ed effetto della lattina.",
+    "<b>Limiti noti:</b> oltre i 200 m gli altri paracadutisti mostrano pose più semplici. Il mod estende classi del gioco base: un altro mod che modifica le stesse può entrare in conflitto con esso."
+  ],
+  "m.parachute.credits": "Mod di INDFORGE Studio: codice e modelli 3D della vela, del mini-zaino, delle maniglie dei freni, della lattina e degli occhiali.",
+  "m.parachute.cr_h": "Origini e licenza",
+  "m.parachute.cr": [
+    "<b>Suoni della lattina:</b> «Canette de soda, ouverture» (116) e «Boire à la gourde #1» (3247), di Joseph SARDIN, La Sonothèque, CC0, ritoccati. Grazie! Vai ad ascoltare il sito: i suoi suoni sono liberi e splendidi.",
+    "<b>Abbigliamento RedGull:</b> modelli 3D del gioco base (Bohemia Interactive), usati per riferimento; texture e materiali sono rielaborati da quelli del gioco.",
+    "<b>Gesti della lattina:</b> grafo di animazione adattato da quello della borraccia US del gioco (Bohemia Interactive); gesti creati sullo scheletro di animazione di Bohemia Interactive, con Arma Public License (APL).",
+    "<b>Gioco base, Bohemia Interactive:</b> la posa nell'imbracatura è rilevata dal personaggio del gioco; le altre animazioni e i suoni del vento, della vela e del ripiegamento sono usati per riferimento.",
+    "<b>I nostri modelli 3D si possono riutilizzare</b> nei mod di Arma, con il credito «3D model by INDFORGE Studio»: vela, mini-zaino, lattina, occhiali da lancio e maniglie dei freni. Solo i modelli: le texture non sono comprese.",
+    "<b>La licenza, in breve:</b> usa il mod, inseriscilo nelle liste, filmalo, crea un mod che dipende da esso, con il credito. Non venderlo mai. Il nostro codice non va mai copiato né adattato senza il nostro permesso scritto. Mod non ufficiale, né creato né approvato da Bohemia Interactive."
+  ],
   "m.ai-framework.tag": "Un'IA modulare, indipendente dalla mappa, per scenari PvE: elicotteri da combattimento, guarnigioni, marcatori sulla mappa. In sviluppo, non ancora pubblicato.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework è in sviluppo e <b>non è ancora pubblicato sul Workshop</b>. Aggiungerà agli scenari Conflict compatibili pattuglie di elicotteri da combattimento, guarnigioni militari sui punti di interesse e marcatori sulla mappa per i giocatori.",

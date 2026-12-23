@@ -5136,6 +5136,163 @@
   ]
  },
  {
+  "profile": "$profile:INDF_Parachute/config.json",
+  "mod": "parachute",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Version",
+    "value": "4",
+    "help": "Version of the file. Not read by the mod."
+   },
+   {
+    "key": "UsageMode",
+    "value": "\"Reusable\"",
+    "help": "Reusable: after a jump the mini-pack goes back into the backpack, to repack. SingleUse: it is used up."
+   },
+   {
+    "key": "OpeningHeightMeters",
+    "value": "80",
+    "help": "Meters above the ground. In Manual mode, the safety opens the canopy near this height. A jump from lower down opens nothing, in both modes. From 80 to 1000; never below 80."
+   },
+   {
+    "key": "RepackDurationSeconds",
+    "value": "10",
+    "help": "Seconds. Time to repack a mini-pack on the ground (Reusable mode). From 3 to 60."
+   },
+   {
+    "key": "GmDropHeightsMeters",
+    "value": "[500, 1000, 2000]",
+    "help": "Meters. The three heights of the Game Master's parachute drop. Each from 100 to 2000, and at least 20 m above OpeningHeightMeters. AI are dropped from the first one only."
+   },
+   {
+    "key": "ControlRampSeconds",
+    "value": "0.4",
+    "help": "Seconds. Time for a command to reach its full effect. From 0.1 to 1.5."
+   },
+   {
+    "key": "TurnRateDegPerSecond",
+    "value": "34",
+    "help": "Degrees per second. Speed of a full turn under the canopy. From 10 to 60."
+   },
+   {
+    "key": "TurnInertiaSeconds",
+    "value": "0.6",
+    "help": "Seconds. Time for a turn to build up and to die out. From 0.1 to 2."
+   },
+   {
+    "key": "BankMaxDegrees",
+    "value": "20",
+    "help": "Degrees. Greatest lean into a turn. From 0 to 35."
+   },
+   {
+    "key": "SwingAmplitude",
+    "value": "0.6",
+    "help": "Swing of the jumper under the canopy: 0 none, 1 a full pendulum. From 0 to 1.5."
+   },
+   {
+    "key": "SwingDamping",
+    "value": "0.35",
+    "help": "How fast the swing dies out: 1 no rebound, 0.1 long swings. From 0.1 to 1."
+   },
+   {
+    "key": "FrontRiserAmplitude",
+    "value": "0.5",
+    "help": "Strength of the dive with the front risers: 0 no effect, 1 full effect (3 m/s faster forward, 2.5 m/s faster down)."
+   },
+   {
+    "key": "FlareStrength",
+    "value": "1",
+    "help": "Lift given by the flare, when you brake just before touching down. From 0 to 1.5."
+   },
+   {
+    "key": "RemoteSmoothingSeconds",
+    "value": "0.25",
+    "help": "Seconds. Smoothing of the other players' canopies on your screen. From 0.05 to 1."
+   },
+   {
+    "key": "OwnerCorrectionSeconds",
+    "value": "1",
+    "help": "Seconds. How softly your own canopy is pulled back to the position held by the server. From 0.2 to 3."
+   },
+   {
+    "key": "SoundHeightMeters",
+    "value": "6.12",
+    "help": "Meters above the shoulders. Where the sound of the canopy comes from (6.12: the top of the canopy). From 0 to 8."
+   },
+   {
+    "key": "GustMinGapSeconds",
+    "value": "3",
+    "help": "Seconds. Shortest time between two gusts of the same canopy. From 0.5 to 15."
+   },
+   {
+    "key": "GustVolume",
+    "value": "1",
+    "help": "Volume of the gusts: 1 is the volume set by the mod. From 0 to 2."
+   },
+   {
+    "key": "GustMode",
+    "value": "\"Overlay\"",
+    "help": "Overlay: a gust plays over the sound of the flight. Solo: the sound of the flight fades out during the gust, then comes back."
+   },
+   {
+    "key": "FreefallBoxEnabled",
+    "value": "true",
+    "help": "true: the jumper falls face down, in the “box” position, and can drift and turn. false: the normal fall of the game."
+   },
+   {
+    "key": "CanopyPosesEnabled",
+    "value": "true",
+    "help": "true: the jumper's upper body and hands follow the steering under the canopy. false: they stay still."
+   },
+   {
+    "key": "CanopyLegPosesEnabled",
+    "value": "true",
+    "help": "true: the jumper's legs hang straight in level flight and bend in turns. false: they keep one pose."
+   },
+   {
+    "key": "FreefallLegsEnabled",
+    "value": "true",
+    "help": "true: the whole body moves in the “box” position (legs, arms, back, head). false: the plain pose of the base game."
+   },
+   {
+    "key": "FreefallSoundEnabled",
+    "value": "true",
+    "help": "true: the wind of the fall is heard and rises with the speed. false: no wind."
+   },
+   {
+    "key": "FreefallTurnDegPerSecond",
+    "value": "72",
+    "help": "Degrees per second. Turn on yourself in free fall (72: a full turn in 5 seconds). From 30 to 120."
+   },
+   {
+    "key": "RedGullSipSeconds",
+    "value": "60",
+    "help": "Seconds. Infinite stamina given by one sip of the can (a can holds 3 sips). From 1 to 4800."
+   },
+   {
+    "key": "RedGullEffectEnabled",
+    "value": "true",
+    "help": "true: the can gives infinite stamina. false: it can be drunk, with no effect."
+   },
+   {
+    "key": "GmAiOpeningHeightMeters",
+    "value": "300",
+    "help": "Meters above the ground. AI dropped by the Game Master open their canopy at this height. From 100 to 1000, never below OpeningHeightMeters."
+   },
+   {
+    "key": "GmAiSteerTarget",
+    "value": "\"Waypoint\"",
+    "help": "Where the dropped AI steer. Waypoint: their group's waypoint, or their drop point without one. DropPoint: always their drop point."
+   },
+   {
+    "key": "GmDropEquipsPack",
+    "value": "false",
+    "help": "false: the Game Master only drops men who carry a mini-pack. true: an AI with a backpack but no mini-pack is given its faction's one at the drop."
+   }
+  ]
+ },
+ {
   "profile": "$profile:INDF_CombatHeliSpawner/config.json",
   "mod": "ai-framework",
   "readme": "INDFORGE AI Framework configuration. Keys starting with '_' are help texts: the mod never reads them and they can be deleted. Only edit the values. The file is read once at startup: restart the server (or Workbench) after any change. 'Default' = value used by the code when the key is missing. A prefab reference is '{GUID}path': GUID and path must belong to the same prefab.",

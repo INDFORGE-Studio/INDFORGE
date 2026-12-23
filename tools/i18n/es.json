@@ -85,6 +85,10 @@
   "sec.setup": "Instalación",
   "sec.admin": "Administración del servidor",
   "sec.commands": "Comandos de admin",
+  "sec.controls": "Controles",
+  "ctl.act": "Acción",
+  "ctl.kb": "Teclado",
+  "ctl.pad": "Mando",
   "sec.deps": "Dependencias",
   "sec.changelog": "Último registro de cambios",
   "sec.versions": "Historial de versiones",
@@ -510,6 +514,84 @@
     "Pon en <code>game.scenarioId</code> el ID de escenario indicado arriba y usa el bloque de mods completo de abajo: Forest, Conflict PvE y sus dependencias, Belleau Wood y los dos mods de ferrocarril."
   ],
   "m.forest.credits": "Muchas gracias a Thinwheat01 por el mapa Belleau Wood, y a TilW por RailwayGenerator y RailEnfusionRedux. Gracias también a todos los creadores de las dependencias del Workshop.",
+  "m.parachute.tag": "Un paracaídas LLS BT380 dirigible en una minimochila, para jugadores e IA. Salta desde donde quieras.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute añade a Arma Reforger un paracaídas dirigible, el LLS BT380, plegado en una minimochila que se guarda en tu mochila. Helicóptero, avión, acantilado, tejado o antena: si puedes caerte de ahí, puedes saltar.",
+    "Está hecho para jugadores, IA y Game Masters, en multijugador y en servidores dedicados, y no necesita ningún otro mod. Los nombres de los objetos, las acciones, las ayudas y los controles siguen el idioma de tu juego, en los 13 idiomas de Arma Reforger: inglés, francés, alemán, español, italiano, polaco, checo, ruso, ucraniano, portugués de Brasil, japonés, coreano y chino simplificado.",
+    "<b>Es nuestro regalo de Navidad 2026 para la comunidad de Arma.</b> La gravedad es gratis. El aterrizaje es cosa tuya."
+  ],
+  "m.parachute.f": [
+    "<b>Una minimochila en tu mochila.</b> 3 kg, un hueco de 2x2 y cinco colores: verde grisáceo, arena, negro, civil naranja y blanco, y RedGull. La campana lleva el color de la minimochila. Está en todos los arsenales, vanilla o de mods: los tres colores militares para las facciones armadas y los otros dos para los civiles.",
+    "<b>Dos modos, propios de cada minimochila.</b> Auto: la campana se abre sola tras 50 m de caída libre. Manual: la abres tú, cuando quieras.",
+    "<b>Un seguro en modo Manual.</b> Si se te olvida, la campana se abre sola a unos 80 m, siempre que estés consciente. Si saltas desde menos de 80 m, no se abre nada.",
+    "<b>Caída libre boca abajo.</b> Deslízate a la izquierda, a la derecha o hacia delante y gira sobre ti mismo, con un viento que crece con la velocidad.",
+    "<b>Vuelo real bajo campana.</b> Velocidades basadas en la ficha técnica del BT380: virajes, frenos, bandas delanteras para picar, frenada final para aterrizar con suavidad y un cuerpo que se balancea bajo la campana. Tu campana responde al instante y el servidor sigue al mando.",
+    "<b>La gravedad pasa factura.</b> Aterrizar demasiado rápido o chocar con un árbol hiere. Salir de una aeronave a más de 77 m/s también; a más de 100 m/s, mata.",
+    "<b>Reutilizable.</b> Tras aterrizar, la minimochila vuelve a tu mochila y hay que plegarla en el suelo antes del próximo salto (10 segundos por defecto). Un servidor puede elegir un solo uso.",
+    "<b>IA paracaidistas.</b> Cualquier IA que lleve una minimochila salta, se dirige al punto de ruta de su grupo y frena antes de tocar el suelo. Hay soldados y escuadras «PARA» listos para US, URSS y FIA.",
+    "<b>Game Master: «Salto en paracaídas».</b> Clic derecho en una unidad o en un grupo entero. Los jugadores saltan desde 500, 1000 o 2000 m; las IA y sus grupos, solo desde 500 m. Las IA lanzadas hacen caída libre, abren a unos 300 m, vuelan de cinco maneras distintas y se dirigen al punto de ruta de su grupo. No se puede teletransportar a un paracaidista en el aire: espera a que aterrice.",
+    "<b>Altímetro de muñeca.</b> Durante un salto, el reloj del juego base muestra tu altura sobre el suelo: una vuelta completa son 4000 m.",
+    "<b>La lata.</b> Tres tragos, cada uno da 60 segundos de aguante infinito. En todos los arsenales.",
+    "<b>Equipos RedGull.</b> Acrobacia y Equipo de tierra, para la facción civil: personajes, monos, guantes, botas, mochilas y gafas de salto con cuatro lentes distintas.",
+    "<b>Gafas militares.</b> Montura negra, oliva o arena, lente transparente o ahumada. En todos los arsenales."
+  ],
+  "m.parachute.guide_h": "Tu primer salto",
+  "m.parachute.guide": [
+    "Lleva una mochila y coge una minimochila en el arsenal. <b>Sin mochila no hay salto:</b> la minimochila solo cabe en una mochila, y las mochilas médicas soviéticas son demasiado pequeñas para ella.",
+    "Usa la minimochila en tu inventario para cambiar entre <b>Auto</b> y <b>Manual</b>.",
+    "Salta desde bastante más de 80 m: más abajo no se abre nada. En modo Auto la campana se abre sola tras 50 m de caída libre; en modo Manual, pulsa la tecla de salto cuando quieras abrirla.",
+    "Levanta la muñeca para leer tu altura en el reloj.",
+    "Dirígete a tu punto de aterrizaje. Frena a medias a 3 o 4 m del suelo y a fondo justo antes de tocarlo. <b>Si no frenas, te haces daño.</b>",
+    "Para volver a saltar, saca la minimochila marcada «(por plegar)», déjala en el suelo, apunta hacia ella y mantén pulsada <kbd>F</kbd>. <b>Mientras no esté plegada, no abre ninguna campana.</b>"
+  ],
+  "m.parachute.ctl_p": "Todas las teclas se pueden cambiar en <b>Opciones &gt; Controles</b>, categoría «Paracaídas LLS BT380». Las letras de abajo son las de un teclado QWERTY; en los demás, las teclas están en el mismo sitio. Bajo la campana, el gatillo izquierdo frena y no hace zoom.",
+  "m.parachute.ctl_a": [
+    "Virar bajo la campana",
+    "Frenar",
+    "Picar (bandas delanteras)",
+    "Caída libre: deslizarse y avanzar",
+    "Caída libre: girar sobre ti mismo",
+    "Abrir la campana (modo Manual)"
+  ],
+  "m.parachute.ctl_k": [
+    "A / D, o los frenos Q / E",
+    "S, o Q y E a la vez",
+    "W",
+    "A / D / W",
+    "Q / E",
+    "Espacio"
+  ],
+  "m.parachute.ctl_g": [
+    "Stick izquierdo, o LT / RT",
+    "Stick izquierdo hacia abajo, o LT y RT a la vez",
+    "Stick izquierdo hacia arriba",
+    "Stick izquierdo",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Añade el mod a la lista de mods de tu servidor (ver Dependencias): no necesita ningún otro mod.",
+    "El archivo de ajustes, <code>$profile:INDF_Parachute/config.json</code>, se crea con los valores por defecto en el primer arranque.",
+    "El archivo se lee una sola vez: reinicia el servidor tras cada cambio. Un valor fuera de sus límites se ajusta al límite más cercano, con un aviso en el registro del servidor."
+  ],
+  "m.parachute.admin": [
+    "<b>Altura de apertura:</b> <code>OpeningHeightMeters</code> se puede aumentar, pero nunca bajar de 80 m. Así la campana tiene tiempo de frenar al paracaidista.",
+    "<b>Alturas del Game Master:</b> <code>GmDropHeightsMeters</code> fija las tres alturas del lanzamiento. Los jugadores tienen las tres; las IA, solo la primera: desde más arriba se alejaban demasiado.",
+    "<b>Una IA sin minimochila no se lanza</b> por defecto. Con <code>GmDropEquipsPack</code> en <code>true</code>, una IA que lleva mochila recibe una. Una IA sin mochila no se lanza nunca: dale una o usa los soldados «PARA» del mod.",
+    "<b>Guardado:</b> evita guardar la partida mientras un jugador está bajo la campana. Al cargarla, el jugador vuelve a estar en el aire, sin campana ni minimochila.",
+    "<b>A tu gusto:</b> un solo uso (<code>UsageMode</code>), tiempo de plegado, sensación de vuelo, sonidos, poses y efecto de la lata.",
+    "<b>Límites conocidos:</b> a más de 200 m, los demás paracaidistas muestran poses más sencillas. El mod amplía clases del juego base: otro mod que cambie las mismas puede entrar en conflicto con él."
+  ],
+  "m.parachute.credits": "Mod de INDFORGE Studio: código y modelos 3D de la campana, la minimochila, los mandos de freno, la lata y las gafas.",
+  "m.parachute.cr_h": "Orígenes y licencia",
+  "m.parachute.cr": [
+    "<b>Sonidos de la lata:</b> «Canette de soda, ouverture» (116) y «Boire à la gourde #1» (3247), de Joseph SARDIN, La Sonothèque, CC0, retocados. ¡Gracias! Visita el sitio y escúchalos: sus sonidos son libres y magníficos.",
+    "<b>Ropa RedGull:</b> modelos 3D del juego base (Bohemia Interactive), usados por referencia; sus texturas y materiales están retocados a partir de los del juego.",
+    "<b>Gestos de la lata:</b> grafo de animación adaptado del de la cantimplora US del juego (Bohemia Interactive); gestos hechos sobre el esqueleto de animación de Bohemia Interactive, bajo la Arma Public License (APL).",
+    "<b>Juego base, Bohemia Interactive:</b> la pose en el arnés está tomada del personaje del juego; las demás animaciones y los sonidos del viento, de la campana y del plegado se usan por referencia.",
+    "<b>Nuestros modelos 3D se pueden reutilizar</b> en mods de Arma, con el crédito «3D model by INDFORGE Studio»: campana, minimochila, lata, gafas de salto y mandos de freno. Solo los modelos: sus texturas no están incluidas.",
+    "<b>La licencia, en breve:</b> usa el mod, inclúyelo en listas, grábalo, crea un mod que dependa de él, con el crédito. No lo vendas nunca. Nuestro código no se copia ni se adapta sin nuestro permiso por escrito. Mod no oficial, ni creado ni respaldado por Bohemia Interactive."
+  ],
   "m.ai-framework.tag": "Una IA modular, independiente del mapa, para escenarios PvE: helicópteros de combate, guarniciones, marcadores de mapa. En desarrollo, aún no publicado.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework está en desarrollo y <b>aún no está publicado en el Workshop</b>. Añadirá a los escenarios Conflict compatibles patrullas de helicópteros de combate, guarniciones militares en los puntos de interés y marcadores de mapa para los jugadores.",

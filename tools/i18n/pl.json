@@ -85,6 +85,10 @@
   "sec.setup": "Konfiguracja",
   "sec.admin": "Administracja serwerem",
   "sec.commands": "Komendy administratora",
+  "sec.controls": "Sterowanie",
+  "ctl.act": "Akcja",
+  "ctl.kb": "Klawiatura",
+  "ctl.pad": "Pad",
   "sec.deps": "Zależności",
   "sec.changelog": "Ostatni changelog",
   "sec.versions": "Historia wersji",
@@ -510,6 +514,84 @@
     "Ustaw <code>game.scenarioId</code> na ID scenariusza podane wyżej i użyj pełnego bloku modów poniżej: Forest, Conflict PvE wraz z zależnościami, Belleau Wood i dwa mody kolejowe."
   ],
   "m.forest.credits": "Wielkie podziękowania dla Thinwheat01 za mapę Belleau Wood oraz dla TilW za RailwayGenerator i RailEnfusionRedux. Dziękujemy też wszystkim twórcom zależności z Workshop.",
+  "m.parachute.tag": "Sterowny spadochron LLS BT380 w miniplecaku, dla graczy i AI. Skacz, skąd chcesz.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute dodaje do Arma Reforger sterowny spadochron LLS BT380, złożony w miniplecaku, który chowasz do plecaka. Śmigłowiec, samolot, klif, dach czy antena: skoro można stamtąd spaść, można też skoczyć.",
+    "Jest dla graczy, AI i Game Masterów, w trybie wieloosobowym i na serwerach dedykowanych, i nie potrzebuje żadnego innego moda. Nazwy przedmiotów, akcje, podpowiedzi i sterowanie są w języku twojej gry, w 13 językach Arma Reforger: angielskim, francuskim, niemieckim, hiszpańskim, włoskim, polskim, czeskim, rosyjskim, ukraińskim, brazylijskim portugalskim, japońskim, koreańskim i chińskim uproszczonym.",
+    "<b>To nasz prezent na Boże Narodzenie 2026 dla społeczności Army.</b> Grawitacja jest za darmo. Lądowanie to twoja sprawa."
+  ],
+  "m.parachute.f": [
+    "<b>Miniplecak w twoim plecaku.</b> 3 kg, miejsce 2x2, pięć kolorów: szarozielony, piaskowy, czarny, cywilny pomarańczowo-biały i RedGull. Czasza ma kolor miniplecaka. Jest w każdym arsenale, z gry i z modów: trzy kolory wojskowe dla frakcji zbrojnych, dwa pozostałe dla cywilów.",
+    "<b>Dwa tryby, osobno dla każdego miniplecaka.</b> Auto: czasza otwiera się sama po 50 m swobodnego spadania. Ręczny: otwierasz ją samodzielnie, kiedy chcesz.",
+    "<b>Zabezpieczenie w trybie Ręcznym.</b> Jeśli zapomnisz, czasza otworzy się sama na około 80 m, o ile masz przytomność. Przy skoku z mniej niż 80 m nic się nie otworzy.",
+    "<b>Swobodne spadanie na brzuchu.</b> Ślizgaj się w lewo, w prawo lub do przodu i obracaj się, a wiatr narasta wraz z prędkością.",
+    "<b>Prawdziwy lot pod czaszą.</b> Prędkości oparte na karcie technicznej BT380: zakręty, hamulce, przednie taśmy do nurkowania, wyrównanie do miękkiego lądowania i ciało kołyszące się pod czaszą. Twoja czasza reaguje od razu, a decyduje serwer.",
+    "<b>Grawitacja się odgrywa.</b> Zbyt szybkie lądowanie albo uderzenie w drzewo rani. Opuszczenie maszyny przy ponad 77 m/s też; powyżej 100 m/s zabija.",
+    "<b>Wielokrotnego użytku.</b> Po lądowaniu miniplecak wraca do twojego plecaka i trzeba go złożyć na ziemi przed następnym skokiem (domyślnie 10 sekund). Serwer może wybrać jednorazowe użycie.",
+    "<b>Spadochroniarze AI.</b> Każde AI z miniplecakiem skacze, kieruje się do punktu trasy swojej grupy i hamuje przed przyziemieniem. Żołnierze i drużyny „PARA” są gotowe dla US, ZSRR i FIA.",
+    "<b>Game Master: „Skok ze spadochronem”.</b> Kliknij prawym przyciskiem jednostkę lub całą grupę. Gracze skaczą z 500, 1000 lub 2000 m, AI i ich grupy tylko z 500 m. Zrzucone AI spadają swobodnie, otwierają na około 300 m, latają na pięć różnych sposobów i kierują się do punktu trasy swojej grupy. Skoczka w powietrzu nie można teleportować: poczekaj, aż wyląduje.",
+    "<b>Wysokościomierz na nadgarstku.</b> Podczas skoku zegarek z podstawowej gry pokazuje twoją wysokość nad ziemią: pełny obrót to 4000 m.",
+    "<b>Puszka.</b> Trzy łyki, każdy daje 60 sekund nieskończonej wytrzymałości. W każdym arsenale.",
+    "<b>Zespoły RedGull.</b> Akrobacja i Obsługa naziemna, dla frakcji cywilnej: postacie, kombinezony, rękawiczki, buty, plecaki i gogle do skoków z czterema różnymi szybkami.",
+    "<b>Gogle wojskowe.</b> Oprawka czarna, oliwkowa lub piaskowa, szybka przezroczysta lub przyciemniana. W każdym arsenale."
+  ],
+  "m.parachute.guide_h": "Twój pierwszy skok",
+  "m.parachute.guide": [
+    "Załóż plecak i weź miniplecak z arsenału. <b>Bez plecaka nie ma skoku:</b> miniplecak mieści się tylko w plecaku, a radzieckie plecaki medyczne są dla niego za małe.",
+    "Użyj miniplecaka w wyposażeniu, aby przełączyć tryb <b>Auto</b> lub <b>Ręczny</b>.",
+    "Skacz ze znacznie więcej niż 80 m: niżej nic się nie otworzy. W trybie Auto czasza otwiera się sama po 50 m swobodnego spadania; w trybie Ręcznym naciśnij klawisz skoku, gdy chcesz ją otworzyć.",
+    "Podnieś nadgarstek, aby odczytać wysokość na zegarku.",
+    "Kieruj się do miejsca lądowania. Zahamuj do połowy 3–4 m nad ziemią, a tuż przed przyziemieniem do końca. <b>Bez hamowania zrobisz sobie krzywdę.</b>",
+    "Aby skoczyć ponownie, wyjmij miniplecak z dopiskiem „(do złożenia)”, połóż go na ziemi, wyceluj w niego i przytrzymaj <kbd>F</kbd>. <b>Dopóki nie jest złożony, nie otworzy żadnej czaszy.</b>"
+  ],
+  "m.parachute.ctl_p": "Wszystkie klawisze można zmienić w menu <b>Opcje &gt; Sterowanie</b>, kategoria „Spadochron LLS BT380”. Litery poniżej dotyczą klawiatury QWERTY; na innych klawisze są w tym samym miejscu. Pod czaszą lewy spust hamuje i nie przybliża obrazu.",
+  "m.parachute.ctl_a": [
+    "Skręcanie pod czaszą",
+    "Hamowanie",
+    "Nurkowanie (przednie taśmy)",
+    "Swobodne spadanie: ślizg i ruch do przodu",
+    "Swobodne spadanie: obrót wokół siebie",
+    "Otwarcie czaszy (tryb Ręczny)"
+  ],
+  "m.parachute.ctl_k": [
+    "A / D albo hamulce Q / E",
+    "S albo Q i E razem",
+    "W",
+    "A / D / W",
+    "Q / E",
+    "Spacja"
+  ],
+  "m.parachute.ctl_g": [
+    "Lewa gałka albo LT / RT",
+    "Lewa gałka w dół albo LT i RT razem",
+    "Lewa gałka w górę",
+    "Lewa gałka",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Dodaj mod do listy modów swojego serwera (zobacz Zależności): nie potrzebuje żadnego innego moda.",
+    "Plik ustawień <code>$profile:INDF_Parachute/config.json</code> powstaje z wartościami domyślnymi przy pierwszym uruchomieniu.",
+    "Plik jest czytany raz: po każdej zmianie uruchom serwer ponownie. Wartość spoza zakresu jest zmieniana na najbliższą dozwoloną, z ostrzeżeniem w logu serwera."
+  ],
+  "m.parachute.admin": [
+    "<b>Wysokość otwarcia:</b> <code>OpeningHeightMeters</code> można zwiększyć, ale nigdy nie ustawisz mniej niż 80 m. Dzięki temu czasza zdąży wyhamować skoczka.",
+    "<b>Wysokości Game Mastera:</b> <code>GmDropHeightsMeters</code> ustawia trzy wysokości zrzutu. Gracze mają wszystkie trzy, AI tylko pierwszą: z większej wysokości znosiło je za daleko.",
+    "<b>AI bez miniplecaka domyślnie nie jest zrzucane.</b> Gdy <code>GmDropEquipsPack</code> ma wartość <code>true</code>, AI z plecakiem dostaje miniplecak. AI bez plecaka nigdy nie jest zrzucane: daj mu plecak albo użyj żołnierzy „PARA” z moda.",
+    "<b>Zapis gry:</b> unikaj zapisywania, gdy gracz leci pod czaszą. Po wczytaniu gracz znów jest w powietrzu, bez czaszy i bez miniplecaka.",
+    "<b>Według uznania:</b> jednorazowe użycie (<code>UsageMode</code>), czas składania, wrażenia z lotu, dźwięki, pozy i działanie puszki.",
+    "<b>Znane ograniczenia:</b> powyżej 200 m inni skoczkowie mają prostsze pozy. Mod rozszerza klasy podstawowej gry: inny mod zmieniający te same klasy może wejść z nim w konflikt."
+  ],
+  "m.parachute.credits": "Mod od INDFORGE Studio: kod oraz modele 3D czaszy, miniplecaka, uchwytów hamulców, puszki i gogli.",
+  "m.parachute.cr_h": "Pochodzenie i licencja",
+  "m.parachute.cr": [
+    "<b>Dźwięki puszki:</b> „Canette de soda, ouverture” (116) i „Boire à la gourde #1” (3247), autor Joseph SARDIN, La Sonothèque, CC0, po obróbce. Dziękujemy! Zajrzyj na stronę i posłuchaj: dźwięki są wolne i wspaniałe.",
+    "<b>Stroje RedGull:</b> modele 3D z podstawowej gry (Bohemia Interactive), użyte przez odwołanie; ich tekstury i materiały są przerobione z tych z gry.",
+    "<b>Gesty z puszką:</b> graf animacji przerobiony z grafu manierki US z gry (Bohemia Interactive); gesty wykonane na szkielecie animacji Bohemia Interactive, na licencji Arma Public License (APL).",
+    "<b>Podstawowa gra, Bohemia Interactive:</b> poza w uprzęży jest odwzorowana z postaci z gry; pozostałe animacje oraz dźwięki wiatru, czaszy i składania są użyte przez odwołanie.",
+    "<b>Naszych modeli 3D można używać</b> w modach do Army, z podpisem „3D model by INDFORGE Studio”: czasza, miniplecak, puszka, gogle do skoków i uchwyty hamulców. Tylko modele: tekstury nie są objęte zgodą.",
+    "<b>Licencja w skrócie:</b> używaj moda, dodawaj go do list, nagrywaj go, twórz mody, które na nim bazują, z podaniem autora. Nigdy go nie sprzedawaj. Naszego kodu nie wolno kopiować ani przerabiać bez naszej pisemnej zgody. Mod nieoficjalny, niestworzony ani niezatwierdzony przez Bohemia Interactive."
+  ],
   "m.ai-framework.tag": "Modułowa, niezależna od mapy SI dla scenariuszy PvE: śmigłowce bojowe, garnizony, znaczniki na mapie. W trakcie tworzenia, jeszcze nie opublikowany.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework jest w trakcie tworzenia i <b>nie jest jeszcze opublikowany w Workshopie</b>. Doda do zgodnych scenariuszy Conflict patrole śmigłowców bojowych, garnizony wojskowe w punktach zainteresowania i znaczniki graczy na mapie.",

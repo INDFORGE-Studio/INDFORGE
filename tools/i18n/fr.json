@@ -85,6 +85,10 @@
   "sec.setup": "Mise en place",
   "sec.admin": "Administration serveur",
   "sec.commands": "Commandes admin",
+  "sec.controls": "Commandes de jeu",
+  "ctl.act": "Action",
+  "ctl.kb": "Clavier",
+  "ctl.pad": "Manette",
   "sec.deps": "Dépendances",
   "sec.changelog": "Dernier journal des modifications",
   "sec.versions": "Historique des versions",
@@ -510,6 +514,84 @@
     "Mettez <code>game.scenarioId</code> sur l'ID de scénario ci-dessus et utilisez le bloc de mods complet ci-dessous : Forest, Conflict PvE et ses dépendances, Belleau Wood et les deux mods de voie ferrée."
   ],
   "m.forest.credits": "Un grand merci à Thinwheat01 pour la carte Belleau Wood, et à TilW pour RailwayGenerator et RailEnfusionRedux. Merci aussi à chaque créateur des dépendances du Workshop.",
+  "m.parachute.tag": "Un parachute LLS BT380 dirigeable dans un mini-sac, pour les joueurs comme pour l'IA. Sautez de n'importe où.",
+  "m.parachute.intro": [
+    "INDFORGE - Parachute ajoute à Arma Reforger un parachute dirigeable, le LLS BT380, plié dans un mini-sac qui se range dans votre sac à dos. Hélicoptère, avion, falaise, toit ou antenne : si vous pouvez en tomber, vous pouvez en sauter.",
+    "Il est fait pour les joueurs, l'IA et les Game Masters, en multijoueur et sur serveur dédié, et n'a besoin d'aucun autre mod. Les noms d'objets, les actions, les aides et les commandes suivent la langue de votre jeu, dans les 13 langues d'Arma Reforger : anglais, français, allemand, espagnol, italien, polonais, tchèque, russe, ukrainien, portugais du Brésil, japonais, coréen et chinois simplifié.",
+    "<b>C'est notre cadeau de Noël 2026 à la communauté Arma.</b> La gravité est gratuite. L'atterrissage, c'est votre affaire."
+  ],
+  "m.parachute.f": [
+    "<b>Un mini-sac dans votre sac à dos.</b> 3 kg, un emplacement 2x2, cinq couleurs : vert-gris, sable, noir, civil orange et blanc, et RedGull. La voile prend la couleur du mini-sac. Tous les arsenaux le proposent, vanilla ou moddés : les trois couleurs militaires pour les factions armées, les deux autres pour les civils.",
+    "<b>Deux modes, propres à chaque mini-sac.</b> Auto : la voile s'ouvre seule après 50 m de chute libre. Manuel : vous l'ouvrez vous-même, quand vous voulez.",
+    "<b>Une sécurité en mode Manuel.</b> Si vous oubliez, la voile s'ouvre seule vers 80 m, à condition d'être conscient. Si vous sautez de moins de 80 m, rien ne s'ouvre.",
+    "<b>Chute libre à plat ventre.</b> Glissez à gauche, à droite ou vers l'avant et tournez sur vous-même, avec le vent qui monte avec la vitesse.",
+    "<b>Un vrai vol sous voile.</b> Vitesses calées sur la fiche du BT380 : virages, freins, élévateurs avant pour piquer, arrondi pour se poser en douceur, et le corps qui se balance sous la voile. Votre voile répond tout de suite, et le serveur reste maître.",
+    "<b>La gravité se venge.</b> Se poser trop vite ou percuter un arbre, ça blesse. Quitter un aéronef à plus de 77 m/s aussi ; à plus de 100 m/s, c'est mortel.",
+    "<b>Réutilisable.</b> Après l'atterrissage, le mini-sac revient dans votre sac à dos, à replier au sol avant le prochain saut (10 secondes par défaut). Un serveur peut choisir l'usage unique.",
+    "<b>IA parachutistes.</b> Toute IA qui porte un mini-sac saute, se dirige vers le point de passage de son groupe et fait l'arrondi avant de toucher le sol. Des soldats et des groupes « PARA » sont prêts pour les US, l'USSR et la FIA.",
+    "<b>Game Master : « Largage en parachute ».</b> Clic droit sur une unité ou sur un groupe entier. Les joueurs partent de 500, 1000 ou 2000 m, les IA et leurs groupes de 500 m seulement. Les IA larguées font de la chute libre, ouvrent vers 300 m, volent de cinq manières différentes et se dirigent vers le point de passage de leur groupe. Un parachutiste en l'air ne peut pas être téléporté : attendez qu'il soit posé.",
+    "<b>Altimètre de poignet.</b> Pendant un saut, la montre du jeu de base indique votre hauteur au-dessus du sol : un tour complet fait 4 000 m.",
+    "<b>La canette.</b> Trois gorgées, chacune donne 60 secondes d'endurance infinie. Dans tous les arsenaux.",
+    "<b>Équipes RedGull.</b> Voltige et Équipe Sol, pour la faction civile : personnages, combinaisons, gants, bottes, sacs à dos et lunettes de saut à quatre verres différents.",
+    "<b>Lunettes militaires.</b> Monture noire, olive ou sable, verre clair ou fumé. Dans tous les arsenaux."
+  ],
+  "m.parachute.guide_h": "Votre premier saut",
+  "m.parachute.guide": [
+    "Portez un sac à dos et prenez un mini-sac dans l'arsenal. <b>Sans sac à dos, pas de saut :</b> le mini-sac ne se range que dans un sac à dos, et les sacs médicaux soviétiques sont trop petits pour lui.",
+    "Utilisez le mini-sac dans votre inventaire pour passer du mode <b>Auto</b> au mode <b>Manuel</b>.",
+    "Sautez de bien plus haut que 80 m : plus bas, rien ne s'ouvre. En mode Auto, la voile s'ouvre seule après 50 m de chute libre ; en mode Manuel, appuyez sur la touche de saut quand vous êtes prêt.",
+    "Levez le poignet pour lire votre hauteur sur la montre.",
+    "Dirigez-vous vers votre point d'atterrissage. Freinez à moitié à 3 ou 4 m du sol, puis à fond juste avant de toucher. <b>Sans freiner, vous vous blessez.</b>",
+    "Pour sauter à nouveau, sortez le mini-sac marqué « (à replier) », posez-le au sol, visez-le et maintenez <kbd>F</kbd>. <b>Tant qu'il n'est pas replié, il n'ouvre aucune voile.</b>"
+  ],
+  "m.parachute.ctl_p": "Toutes les touches se changent dans <b>Options &gt; Commandes</b>, catégorie « Parachute LLS BT380 ». Les lettres ci-dessous sont celles d'un clavier AZERTY ; sur les autres claviers, les touches restent au même endroit. Sous la voile, la gâchette gauche freine et ne zoome pas.",
+  "m.parachute.ctl_a": [
+    "Virer sous la voile",
+    "Freiner",
+    "Piquer (élévateurs avant)",
+    "Chute libre : glisser et avancer",
+    "Chute libre : tourner sur soi-même",
+    "Ouvrir la voile (mode Manuel)"
+  ],
+  "m.parachute.ctl_k": [
+    "Q / D, ou les freins A / E",
+    "S, ou A et E ensemble",
+    "Z",
+    "Q / D / Z",
+    "A / E",
+    "Espace"
+  ],
+  "m.parachute.ctl_g": [
+    "Stick gauche, ou LT / RT",
+    "Stick gauche vers le bas, ou LT et RT ensemble",
+    "Stick gauche vers le haut",
+    "Stick gauche",
+    "LB / RB",
+    "A"
+  ],
+  "m.parachute.setup": [
+    "Ajoutez le mod à la liste de mods de votre serveur (voir Dépendances) : il n'a besoin d'aucun autre mod.",
+    "Le fichier de réglages, <code>$profile:INDF_Parachute/config.json</code>, est créé avec les valeurs par défaut au premier démarrage.",
+    "Ce fichier est lu une seule fois : redémarrez le serveur après chaque changement. Une valeur hors limites est ramenée à la limite la plus proche, avec un avertissement dans le journal du serveur."
+  ],
+  "m.parachute.admin": [
+    "<b>Hauteur d'ouverture :</b> <code>OpeningHeightMeters</code> peut être augmentée, jamais réglée sous 80 m. La voile a ainsi le temps de freiner le parachutiste.",
+    "<b>Hauteurs du Game Master :</b> <code>GmDropHeightsMeters</code> règle les trois hauteurs du largage. Les joueurs ont les trois, les IA la première seulement : larguées de plus haut, elles dérivaient trop loin.",
+    "<b>Une IA sans mini-sac n'est pas larguée</b> par défaut. Avec <code>GmDropEquipsPack</code> à <code>true</code>, une IA qui porte un sac à dos en reçoit un. Une IA sans sac à dos n'est jamais larguée : donnez-lui-en un, ou utilisez les soldats « PARA » du mod.",
+    "<b>Sauvegarde :</b> évitez de sauvegarder la partie quand un joueur est sous sa voile. Au chargement, le joueur se retrouve en l'air, sans voile ni mini-sac.",
+    "<b>À votre goût :</b> usage unique (<code>UsageMode</code>), temps de repli, ressenti du vol, sons, postures et effet de la canette.",
+    "<b>Limites connues :</b> au-delà de 200 m, les autres parachutistes ont des postures plus simples. Le mod complète des classes du jeu de base : un autre mod qui change les mêmes peut entrer en conflit avec lui."
+  ],
+  "m.parachute.credits": "Mod par INDFORGE Studio : code, et modèles 3D de la voile, du mini-sac, des poignées de frein, de la canette et des lunettes.",
+  "m.parachute.cr_h": "Origines et licence",
+  "m.parachute.cr": [
+    "<b>Sons de la canette :</b> « Canette de soda, ouverture » (116) et « Boire à la gourde #1 » (3247), par Joseph SARDIN, La Sonothèque, CC0, retouchés. Merci ! Allez écouter le site : ses sons sont libres et superbes.",
+    "<b>Tenues RedGull :</b> modèles 3D du jeu de base (Bohemia Interactive), utilisés par référence ; leurs textures et matériaux sont retravaillés à partir de ceux du jeu.",
+    "<b>Gestes de la canette :</b> graphe d'animation adapté de celui de la gourde US du jeu (Bohemia Interactive) ; gestes faits sur le squelette d'animation de Bohemia Interactive, sous Arma Public License (APL).",
+    "<b>Jeu de base, Bohemia Interactive :</b> la pose dans le harnais est relevée sur le personnage du jeu ; les autres animations et les sons du vent, de la voile et du repli sont utilisés par référence.",
+    "<b>Nos modèles 3D sont libres de réemploi</b> dans les mods Arma, avec le crédit « 3D model by INDFORGE Studio » : voile, mini-sac, canette, lunettes de saut et poignées de frein. Les modèles seulement : leurs textures ne sont pas comprises.",
+    "<b>La licence, en bref :</b> utilisez le mod, ajoutez-le à une liste, filmez-le, créez un mod qui s'appuie dessus, avec le crédit. Ne le vendez jamais. Notre code n'est jamais copié ni adapté sans notre accord écrit. Mod non officiel, ni créé ni approuvé par Bohemia Interactive."
+  ],
   "m.ai-framework.tag": "Une IA modulaire, indépendante de la carte, pour les scénarios PvE : hélicoptères de combat, garnisons, marqueurs de carte. En développement, pas encore publié.",
   "m.ai-framework.intro": [
     "INDFORGE - AI Framework est en développement et <b>n'est pas encore publié sur le Workshop</b>. Il ajoutera aux scénarios Conflict compatibles des patrouilles d'hélicoptères de combat, des garnisons militaires sur les points d'intérêt et des marqueurs de carte pour les joueurs.",

@@ -321,6 +321,61 @@
     "Le mod ne l'écrase jamais."
   ],
 
+  "tips.pa-jump.h": "Réussir son premier saut",
+  "tips.pa-jump.s": [
+    "Portez un sac à dos et prenez un mini-sac dans l'arsenal : il ne se range nulle part ailleurs.",
+    "Montez bien au-dessus de 80 m, puis sautez d'un hélicoptère, d'un avion, d'une falaise ou d'un toit.",
+    "En mode Auto, la voile s'ouvre seule après 50 m de chute libre. Sautez de moins de 80 m, et rien ne s'ouvre."
+  ],
+  "tips.pa-jump.x": "Les sacs médicaux soviétiques sont trop petits pour le mini-sac.",
+  "tips.pa-mode.h": "Choisir entre Auto et Manuel",
+  "tips.pa-mode.s": [
+    "Utilisez le mini-sac dans l'inventaire pour changer de mode.",
+    "Au sol, l'action « Mode du parachute » fait la même chose.",
+    "En Manuel, ouvrez la voile avec la touche de saut."
+  ],
+  "tips.pa-mode.x": "En Manuel, si vous oubliez, une sécurité ouvre la voile vers 80 m, à condition d'être conscient.",
+  "tips.pa-fall.h": "Maîtriser la chute libre",
+  "tips.pa-fall.s": [
+    "Passez le mini-sac en mode Manuel pour choisir le moment de l'ouverture.",
+    "Glissez à gauche, à droite ou vers l'avant avec les touches de déplacement.",
+    "Tournez sur vous-même avec A et E, ou LB et RB à la manette."
+  ],
+  "tips.pa-fall.x": "Levez le poignet : pendant un saut, la montre indique votre hauteur. Un tour complet fait 4 000 m.",
+  "tips.pa-land.h": "Se poser en douceur",
+  "tips.pa-land.s": [
+    "Dirigez-vous vers votre point d'atterrissage ; piquez avec les élévateurs avant si vous êtes trop haut.",
+    "À 3 ou 4 m du sol, freinez à moitié.",
+    "Juste avant de toucher, freinez à fond."
+  ],
+  "tips.pa-land.x": "Sans freiner, vous vous blessez. Percuter un arbre aussi.",
+  "tips.pa-pack.h": "Replier le mini-sac",
+  "tips.pa-pack.s": [
+    "Après un saut, il revient dans votre sac à dos, marqué « (à replier) ».",
+    "Posez-le au sol, visez-le et maintenez F : 10 secondes par défaut.",
+    "Ne sautez jamais avec un mini-sac à replier : il n'ouvre aucune voile."
+  ],
+  "tips.pa-pack.x": "Lâcher la touche, s'éloigner ou être blessé annule le repli.",
+  "tips.pa-can.h": "Boire la canette",
+  "tips.pa-can.s": [
+    "Une canette contient trois gorgées ; chaque gorgée donne 60 secondes d'endurance infinie.",
+    "Attendez la fin de l'effet avant la gorgée suivante : les effets ne s'ajoutent pas."
+  ],
+  "tips.pa-gm.h": "Larguer des unités en parachute",
+  "tips.pa-gm.s": [
+    "En mode Édition, clic droit sur une unité ou sur un groupe entier, puis « Largage en parachute ».",
+    "Les IA partent de 500 m, les joueurs de 500, 1000 ou 2000 m.",
+    "Donnez un point de passage au groupe : les IA se dirigent vers lui."
+  ],
+  "tips.pa-gm.x": "Les cartes « PARA » ont déjà leur mini-sac. Un soldat sans sac à dos n'est jamais largué.",
+  "tips.pa-cfg.h": "Régler le parachute sur son serveur",
+  "tips.pa-cfg.s": [
+    "Tous les réglages sont dans <code>$profile:INDF_Parachute/config.json</code>, créé tout seul.",
+    "<code>UsageMode</code> : réutilisable ou usage unique. <code>RepackDurationSeconds</code> : temps de repli.",
+    "Redémarrez le serveur après chaque changement."
+  ],
+  "tips.pa-cfg.x": "La hauteur d'ouverture ne descend jamais sous 80 m.",
+
   "tips.rw-rank.h": "Drones : prix et grades",
   "tips.rw-rank.s": [
     "<b>Caporal :</b> drone FPV-RPG (125), FPV (100), largueur (75), reconnaissance (50), batteries (2), contrôleur et lunettes (0).",
