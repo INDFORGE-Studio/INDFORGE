@@ -16,7 +16,7 @@ CROP = (612, 0, 960, 540)  # right of the badge: helicopters, impact, tank
 
 
 def feed(height):
-    src = Image.open(os.path.join(ROOT, "assets", "img", "mods", "conflict-pve.webp")).convert("RGB").crop(CROP)
+    src = Image.open(os.path.join(ROOT, "tools", "src", "scene.webp")).convert("RGB").crop(CROP)
     w = round(height * src.width / src.height)
     img = src.resize((w, height), Image.LANCZOS).filter(ImageFilter.GaussianBlur(height / 900))
     lum = ImageOps.autocontrast(img.convert("L"), cutoff=1)
