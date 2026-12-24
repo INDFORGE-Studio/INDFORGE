@@ -770,10 +770,15 @@ def num(n):
     return "{:,}".format(n).replace(",", "\u202f")
 
 
+def rate(st):
+    """Workshop rating; a dash until the first vote, since 0% would read as a bad score."""
+    return "%d%%" % st["rating"] if st["votes"] else "–"
+
+
 def stat_items(m):
     """Rating, subscribers and downloads as the Workshop shows them; classified for unlisted mods."""
     st = m.get("stats")
-    vals = [("st.rating", "rating", st and "%d%%" % st["rating"]),
+    vals = [("st.rating", "rating", st and rate(st)),
             ("st.subs", "subs", st and num(st["subs"])),
             ("st.downloads", "dl", st and num(st["downloads"]))]
     return "".join('<span class="cstat" %s>%s%s<b>%s</b></span>' % (
@@ -1068,7 +1073,7 @@ def facts(m):
         row("ui.game", m["game"]),
         row("ui.size", size(m["size"])),
         row("ui.license", m["license"]),
-        row("st.rating", m.get("stats") and "%d%% %s" % (m["stats"]["rating"], t("st.votes", "span", "dim", {"n": num(m["stats"]["votes"])})), True),
+        row("st.rating", m.get("stats") and "%s %s" % (rate(m["stats"]), t("st.votes", "span", "dim", {"n": num(m["stats"]["votes"])})), True),
         row("st.subs", m.get("stats") and num(m["stats"]["subs"])),
         row("st.downloads", m.get("stats") and num(m["stats"]["downloads"])),
         row("ui.author", m["author"]),

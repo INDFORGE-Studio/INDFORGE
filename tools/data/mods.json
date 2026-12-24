@@ -1464,28 +1464,48 @@
   },
   {
    "slug": "parachute",
-   "guid": null,
+   "guid": "8E1234FBEF9B1F31",
    "title": "INDFORGE - Parachute",
-   "workshop": false,
+   "workshop": true,
    "name": "INDFORGE - Parachute",
-   "version": null,
-   "size": null,
-   "created": null,
-   "updated": null,
-   "game": null,
+   "version": "1.0.0",
+   "size": 319203256,
+   "created": "2026-12-24",
+   "updated": "2026-12-24",
+   "game": "1.9.0.42",
    "license": "INDFORGE Studio License",
    "author": "INDFORGE Studio",
    "contributors": [],
-   "tags": [],
+   "tags": [
+    "AI",
+    "AIRBORNE",
+    "CHARACTERS",
+    "GAMEMASTER",
+    "INDFORGE",
+    "PARACHUTE",
+    "SYSTEMS",
+    "VEHICLES"
+   ],
    "unlisted": false,
-   "versions": [],
+   "versions": [
+    [
+     "1.0.0",
+     "2026-12-24"
+    ]
+   ],
    "changelog": null,
    "scenarios": [],
    "direct": [],
    "deps": [],
    "unresolved": [],
-   "image": 0,
-   "scenarioIds": []
+   "image": 591766,
+   "scenarioIds": [],
+   "stats": {
+    "subs": 0,
+    "downloads": 0,
+    "rating": 0,
+    "votes": 0
+   }
   },
   {
    "slug": "ai-framework",
@@ -1619,7 +1639,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 5053,
+    "downloads": 5083,
     "rating": 91,
     "votes": 23
    }
@@ -1842,7 +1862,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4598,
+    "downloads": 4602,
     "rating": 93,
     "votes": 56
    }
@@ -3117,7 +3137,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 5122,
+    "downloads": 5123,
     "rating": 96,
     "votes": 24
    }
@@ -3342,7 +3362,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 50080,
+    "downloads": 50145,
     "rating": 91,
     "votes": 70
    }
@@ -3573,7 +3593,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 60552,
+    "downloads": 60693,
     "rating": 91,
     "votes": 47
    }
@@ -3651,7 +3671,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 6,
-    "downloads": 1024987,
+    "downloads": 1026430,
     "rating": 91,
     "votes": 23
    }
@@ -3750,7 +3770,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23920,
+    "downloads": 23930,
     "rating": 90,
     "votes": 62
    }
@@ -3907,11 +3927,11 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12604,
+    "downloads": 12608,
     "rating": 100,
     "votes": 18
    }
   }
  ],
- "stats_date": "2026-12-23"
+ "stats_date": "2026-12-24"
 }
