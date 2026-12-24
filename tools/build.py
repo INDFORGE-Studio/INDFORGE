@@ -1018,6 +1018,14 @@ def credits_body(m):
   %s
 </details>""" % (t(k + "chg_h"), t(k + "chg_p", "p"),
                  tl(k + "chg"), t(k + "chg_bi_h"), tl(k + "chg_bi"), t(k + "chg_tribute", "p"))
+    # Official English text the mod's licence points to (reusable models, other people's work, licence), word for word.
+    lic = os.path.join(ROOT, "tools", "data", "licenses", m["slug"] + ".txt")
+    if os.path.exists(lic):
+        body += """
+<details class="deps-table cr-chg" lang="en">
+  <summary>Our models, other people's work, full license (official text)</summary>
+  <pre class="lic">%s</pre>
+</details>""" % H(open(lic, encoding="utf-8").read().strip())
     return body
 
 

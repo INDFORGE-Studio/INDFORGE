@@ -251,6 +251,7 @@ table { border-collapse: collapse; width: 100%; }
 .gal-item figcaption { padding: 8px 10px; font-size: 13px; color: var(--txt2); border-top: 1px solid var(--line); }
 .gal-wide { grid-column: 1 / -1; }
 .cr-chg > :not(summary) { margin: 12px 14px; }
+.lic { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .82rem; line-height: 1.55; color: var(--txt2); }
 .steps { list-style: none; padding: 0; counter-reset: st; display: grid; gap: 10px; }
 .steps li { counter-increment: st; position: relative; padding: 12px 14px 12px 56px; background: var(--panel); border: 1px solid var(--line); color: var(--txt2); }
 .steps li::before { content: counter(st, decimal-leading-zero); position: absolute; left: 14px; top: 12px; font: 600 13px var(--f-mono); color: var(--amber); }

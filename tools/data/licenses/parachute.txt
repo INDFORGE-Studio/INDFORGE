@@ -1,0 +1,34 @@
+OUR MODELS (made by INDFORGE Studio, free to reuse in Arma mods with credit)
+
+- LLS BT380 canopy (BT380_Voile_*) (model only, textures not included)
+- Mini-pack (BT380_MiniSac_*) (model only, textures not included)
+- Can (energy drink) (model only, textures not included)
+- Jump goggles (INDF_RedGull_Lunettes, _item) (model only, textures not included)
+- Brake toggles (BT380_Poignee_G, _D) (model only, textures not included)
+"Model only" means the reuse permission does not cover the textures.
+
+OTHER PEOPLE'S WORK (not ours to give, their license applies)
+
+- RedGull outfits, by Bohemia Interactive: base game 3D models, used by reference. Their textures and materials are reworked from the game's.
+- RedGull UH-1H: 3D model of the base game, used by reference. Textures and materials, including the stencil mask, reworked from the original Arma Reforger files by Bohemia Interactive.
+- PASGT and SSh-68 helmets: base game models, by reference (Bohemia Interactive).
+- Blood on the white RedGull outfit: adapted from the game's Suit_Rally_01 blood textures, Bohemia Interactive.
+- Can animation graph: adapted from the game's US canteen, Bohemia Interactive.
+- Animation rig used for our can gestures: Bohemia Interactive, Arma Public License (APL), https://github.com/BohemiaInteractive/Arma-Reforger-Samples
+- Harness pose: captured from the base game's character.
+- Other animations, wind, canopy and repack sounds: base game, Bohemia Interactive, by reference.
+- "Canette de soda, ouverture" (116) and "Boire à la gourde #1" (3247), by Joseph SARDIN, La Sonothèque, CC0, edited.
+
+
+FULL LICENSE (license.txt of the mod)
+
+INDFORGE Studio License
+
+1. INDFORGE Studio's own content in this mod, except scripts, is licensed under the Arma Public License No Derivatives (APL-ND): https://www.bohemia.net/en/licenses/arma-public-license-nd
+2. Scripts (all script code) may be downloaded from the Workshop and run as part of the unmodified mod. Other mods may depend on this mod and call, extend or override its classes, without copying its code. Copying or adapting any of the code, in whole or in part, requires explicit written permission from INDFORGE Studio.
+3. 3D models: as a separate permission in addition to APL-ND, the 3D models listed under "OUR MODELS" in the mod's credits, with their textures unless the list says otherwise, may be reused and shared, adapted or not, in other mods for Arma games, without asking. Condition: credit "3D model by INDFORGE Studio", and say so if the model was modified. This point and point 4 continue to apply to the models and to their adapted versions. Models not on that list are not covered.
+4. Any use of the content for commercial purposes is prohibited. Any direct or indirect monetization of the content is prohibited. Any use of the content outside Bohemia Interactive's own products is prohibited.
+5. Credit for the mod: "Mod by INDFORGE Studio".
+6. Content made by Bohemia Interactive or other creators keeps its own license, listed in the mod's credits.
+7. Any separate written permission given by INDFORGE Studio stands on its own, outside this license.
+8. The content is provided as is, without warranty.
