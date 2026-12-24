@@ -437,6 +437,9 @@ BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "
 # Latest builds whose server mod list is no longer the page's dependency list, because a later version changed it:
 # (slug, build) -> (slug of the mod that changed the list, its version). The mods added and removed are worked out.
 LATER_LIST = {("forest", "0a79f51"): ("conflict-pve", "2.6.0")}
+# The introduction of Conflict PvE gives its number of mods: it follows the dependency list.
+for _l in SRC:
+    assert " %d " % len(MODS["conflict-pve"]["deps"]) in SRC[_l]["m.conflict-pve.intro"][1], "m.conflict-pve.intro: number of mods (%s)" % _l
 # Pictures that already carry their own corner frame and a logo at the bottom left: the site adds neither its frame nor
 # its caption, which would sit on the logo on phones.
 OWN_FRAME = {"conflict-pve", "forest", "parachute"}

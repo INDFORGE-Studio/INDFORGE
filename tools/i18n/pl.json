@@ -403,7 +403,7 @@
   "m.conflict-pve.tag": "Kooperacyjny Conflict PvE na Everon: gracze US przeciw przeciwnikowi, który myśli.",
   "m.conflict-pve.intro": [
     "INDFORGE - Conflict PvE zamienia tryb Conflict w kooperacyjną kampanię PvE na Everon. Gracze walczą jako US; USSR i FIA prowadzi AI z doktryną bojową, dowództwem działającym na podstawie wywiadu, moździerzami, dronami i śmigłowcami.",
-    "Zbudowany na ConflictPVERemixedVanilla2.0 autorstwa Gramps303 oraz na zestawach WCS, RHS i ACE: 100 modów Workshop, wszystkie jako zadeklarowane zależności, niczego nie przepakowujemy. Dla graczy średnio zaawansowanych i zaawansowanych, którzy lubią taktyczną grę zespołową. Samotne wilki mogą uronić łezkę."
+    "Zbudowany na ConflictPVERemixedVanilla2.0 autorstwa Gramps303 oraz na zestawach WCS, RHS i ACE: 98 modów Workshop, wszystkie jako zadeklarowane zależności, niczego nie przepakowujemy. Dla graczy średnio zaawansowanych i zaawansowanych, którzy lubią taktyczną grę zespołową. Samotne wilki mogą uronić łezkę."
   ],
   "m.conflict-pve.f": [
     "<b>Dowództwo wroga.</b> Grupy łowców ruszają tylko na podstawie wywiadu: drona wroga lub patrolu, który zauważy ciebie albo twój pojazd. Zmierzają tam, gdzie powinieneś już być, przeszukują teren, maszerują w kolumnie i rozwijają się w linię w kontakcie.",

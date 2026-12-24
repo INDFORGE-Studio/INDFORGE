@@ -403,7 +403,7 @@
   "m.conflict-pve.tag": "Conflict en PvE coopératif sur Everon : les joueurs US face à un ennemi qui réfléchit.",
   "m.conflict-pve.intro": [
     "INDFORGE - Conflict PvE transforme le mode Conflict en campagne PvE coopérative sur Everon. Les joueurs combattent côté US ; l'USSR et la FIA sont tenues par une IA dotée d'une doctrine de combat, d'un état-major qui agit sur renseignement, de mortiers, de drones et d'hélicoptères.",
-    "Construit sur ConflictPVERemixedVanilla2.0 de Gramps303 et sur les suites WCS, RHS et ACE : 100 mods du Workshop, tous en dépendances déclarées, rien de reconditionné. Pour des joueurs intermédiaires à avancés qui aiment le jeu d'équipe tactique. Les loups solitaires pourraient verser une petite larme."
+    "Construit sur ConflictPVERemixedVanilla2.0 de Gramps303 et sur les suites WCS, RHS et ACE : 98 mods du Workshop, tous en dépendances déclarées, rien de reconditionné. Pour des joueurs intermédiaires à avancés qui aiment le jeu d'équipe tactique. Les loups solitaires pourraient verser une petite larme."
   ],
   "m.conflict-pve.f": [
     "<b>État-major ennemi.</b> Les groupes de chasseurs ne viennent que sur renseignement : un drone ennemi ou une patrouille qui vous repère, vous ou votre véhicule. Ils vont là où vous devriez être maintenant, fouillent la zone, marchent en colonne et se déploient en ligne au contact.",

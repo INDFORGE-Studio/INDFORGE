@@ -403,7 +403,7 @@
   "m.conflict-pve.tag": "Kooperatives PvE-Conflict auf Everon: US-Spieler gegen einen Gegner, der denkt.",
   "m.conflict-pve.intro": [
     "INDFORGE - Conflict PvE macht aus dem Conflict-Modus eine kooperative PvE-Kampagne auf Everon. Die Spieler kämpfen als US; die USSR und die FIA werden von KI mit Gefechtsdoktrin, einem Hauptquartier, das auf Aufklärung reagiert, Mörsern, Drohnen und Hubschraubern gesteuert.",
-    "Gebaut auf Gramps303s ConflictPVERemixedVanilla2.0 und auf den Paketen WCS, RHS und ACE: 100 Workshop-Mods, alle als Abhängigkeiten deklariert, nichts neu verpackt. Für fortgeschrittene bis erfahrene Spieler, die taktisches Teamspiel mögen. Einzelgänger vergießen vielleicht ein Tränchen."
+    "Gebaut auf Gramps303s ConflictPVERemixedVanilla2.0 und auf den Paketen WCS, RHS und ACE: 98 Workshop-Mods, alle als Abhängigkeiten deklariert, nichts neu verpackt. Für fortgeschrittene bis erfahrene Spieler, die taktisches Teamspiel mögen. Einzelgänger vergießen vielleicht ein Tränchen."
   ],
   "m.conflict-pve.f": [
     "<b>Feindliches Hauptquartier.</b> Jägergruppen rücken nur nach Aufklärung aus: einer feindlichen Drohne oder einer Patrouille, die dich oder dein Fahrzeug entdeckt. Sie gehen dorthin, wo du inzwischen sein müsstest, durchsuchen das Gebiet, marschieren in Kolonne und entfalten sich bei Feindkontakt zur Linie.",
