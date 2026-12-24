@@ -132,9 +132,9 @@
   "home.stat_cmds": "commandes admin",
   "home.latest": "Dernières transmissions",
   "home.latest_d": "La version actuelle de chaque mod.",
-  "home.featured_t": "Conflict PvE 2.3 : l'ennemi arrive par les airs",
-  "home.featured_p": "Un Mi-8 armé rôde près du plus gros groupe, l'état-major ennemi envoie ses équipes en parachute ou en posé d'assaut, et les Geran frappent ce que vous avez construit dans les bases prises. Lisez le dossier déclassifié avant de vous déployer.",
-  "home.featured_cta": "Lire le dossier ennemi",
+  "home.featured_t": "Parachute : notre cadeau de Noël tombe du ciel",
+  "home.featured_p": "Un parachute LLS BT380 dirigeable, pour les joueurs comme pour l'IA. Sautez d'un hélicoptère, d'une falaise ou d'un toit, pilotez votre voile et freinez avant de toucher le sol. La gravité est gratuite. L'atterrissage, c'est votre affaire.",
+  "home.featured_cta": "Découvrir le parachute",
   "about.title": "Qui sommes-nous",
   "about.kicker": "Dossier du personnel",
   "about.h1": "Qui sommes-nous",
@@ -529,7 +529,7 @@
     "<b>C'est notre cadeau de Noël 2026 à la communauté Arma.</b> La gravité est gratuite. L'atterrissage, c'est votre affaire."
   ],
   "m.parachute.f": [
-    "<b>Un mini-sac dans votre sac à dos.</b> 3 kg, un emplacement 2x2, cinq couleurs : vert-gris, sable, noir, civil orange et blanc, et RedGull. La voile prend la couleur du mini-sac. Tous les arsenaux le proposent, vanilla ou moddés : les trois couleurs militaires pour les factions armées, les deux autres pour les civils.",
+    "<b>Un mini-sac dans votre sac à dos.</b> 3 kg, un emplacement 2x2, six couleurs : vert-gris, sable, noir, civil orange et blanc, civil bleu et blanc, et RedGull. La voile prend la couleur du mini-sac. Tous les arsenaux le proposent, vanilla ou moddés : les trois couleurs militaires pour les factions armées, les trois autres pour les civils.",
     "<b>Deux modes, propres à chaque mini-sac.</b> Auto : la voile s'ouvre seule après 50 m de chute libre. Manuel : vous l'ouvrez vous-même, quand vous voulez.",
     "<b>Une sécurité en mode Manuel.</b> Si vous oubliez, la voile s'ouvre seule vers 80 m, à condition d'être conscient. Si vous sautez de moins de 80 m, rien ne s'ouvre.",
     "<b>Chute libre à plat ventre.</b> Glissez à gauche, à droite ou vers l'avant et tournez sur vous-même, avec le vent qui monte avec la vitesse.",
@@ -541,7 +541,8 @@
     "<b>Altimètre de poignet.</b> Pendant un saut, la montre du jeu de base indique votre hauteur au-dessus du sol : un tour complet fait 4 000 m.",
     "<b>La canette.</b> Trois gorgées, chacune donne 60 secondes d'endurance infinie. Dans tous les arsenaux.",
     "<b>Équipes RedGull.</b> Voltige et Équipe Sol, pour la faction civile : personnages, combinaisons, gants, bottes, sacs à dos et lunettes de saut à quatre verres différents.",
-    "<b>Lunettes militaires.</b> Monture noire, olive ou sable, verre clair ou fumé. Dans tous les arsenaux."
+    "<b>Lunettes militaires.</b> Monture noire, olive ou sable, verre clair ou fumé. Dans tous les arsenaux. Les États-Unis, l'URSS et la FIA ont aussi des casques PASGT et SSh-68 avec les lunettes déjà en place.",
+    "<b>Hélicoptère RedGull.</b> Un UH-1H civil aux couleurs de l'équipe, placé par le Game Master."
   ],
   "m.parachute.guide_h": "Votre premier saut",
   "m.parachute.guide": [
@@ -594,11 +595,19 @@
   "m.parachute.cr_h": "Origines et licence",
   "m.parachute.cr": [
     "<b>Sons de la canette :</b> « Canette de soda, ouverture » (116) et « Boire à la gourde #1 » (3247), par Joseph SARDIN, La Sonothèque, CC0, retouchés. Merci ! Allez écouter le site : ses sons sont libres et superbes.",
-    "<b>Tenues RedGull :</b> modèles 3D du jeu de base (Bohemia Interactive), utilisés par référence ; leurs textures et matériaux sont retravaillés à partir de ceux du jeu.",
+    "<b>Tenues et hélicoptère RedGull :</b> modèles 3D du jeu de base (Bohemia Interactive), utilisés par référence ; leurs textures et matériaux, y compris le masque des marquages de l'UH-1H, sont retravaillés à partir de ceux du jeu. Le sang sur la tenue blanche est adapté de la combinaison de rallye du jeu.",
     "<b>Gestes de la canette :</b> graphe d'animation adapté de celui de la gourde US du jeu (Bohemia Interactive) ; gestes faits sur le squelette d'animation de Bohemia Interactive, sous Arma Public License (APL).",
-    "<b>Jeu de base, Bohemia Interactive :</b> la pose dans le harnais est relevée sur le personnage du jeu ; les autres animations et les sons du vent, de la voile et du repli sont utilisés par référence.",
+    "<b>Jeu de base, Bohemia Interactive :</b> la pose dans le harnais est relevée sur le personnage du jeu ; les casques PASGT et SSh-68, les autres animations et les sons du vent, de la voile et du repli sont utilisés par référence.",
     "<b>Nos modèles 3D sont libres de réemploi</b> dans les mods Arma, avec le crédit « 3D model by INDFORGE Studio » : voile, mini-sac, canette, lunettes de saut et poignées de frein. Les modèles seulement : leurs textures ne sont pas comprises.",
     "<b>La licence, en bref :</b> utilisez le mod, ajoutez-le à une liste, filmez-le, créez un mod qui s'appuie dessus, avec le crédit. Ne le vendez jamais. Notre code n'est jamais copié ni adapté sans notre accord écrit. Mod non officiel, ni créé ni approuvé par Bohemia Interactive."
+  ],
+  "m.parachute.gal_h": "En images",
+  "m.parachute.gal": [
+    "Saut de nuit, voile noire",
+    "RedGull Voltige, en plein jour",
+    "Le matériel : mini-sacs, canettes, lunettes et gants",
+    "L'hélicoptère RedGull, un UH-1H civil",
+    "Sous une voile RedGull, au-dessus de la côte"
   ],
   "m.ai-framework.tag": "Une IA modulaire, indépendante de la carte, pour les scénarios PvE : hélicoptères de combat, garnisons, marqueurs de carte. En développement, pas encore publié.",
   "m.ai-framework.intro": [

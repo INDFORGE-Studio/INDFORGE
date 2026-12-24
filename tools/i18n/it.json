@@ -132,9 +132,9 @@
   "home.stat_cmds": "comandi admin",
   "home.latest": "Ultime trasmissioni",
   "home.latest_d": "La versione attuale di ogni mod.",
-  "home.featured_t": "Conflict PvE 2.3: il nemico arriva dal cielo",
-  "home.featured_p": "Un Mi-8 armato è a caccia vicino al gruppo più numeroso, il quartier generale nemico manda le sue squadre con paracadute o con atterraggio d'assalto, e i droni Geran colpiscono ciò che hai costruito nelle basi conquistate. Leggi il dossier declassificato prima di schierarti.",
-  "home.featured_cta": "Leggi il dossier sul nemico",
+  "home.featured_t": "Parachute: il nostro regalo di Natale cade dal cielo",
+  "home.featured_p": "Un paracadute LLS BT380 manovrabile, per giocatori e IA. Lanciati da un elicottero, da una scogliera o da un tetto, pilota la tua vela e frena prima di toccare terra. La gravità è gratis. L'atterraggio è affar tuo.",
+  "home.featured_cta": "Scopri il paracadute",
   "about.title": "Chi siamo",
   "about.kicker": "Fascicolo del personale",
   "about.h1": "Chi siamo",
@@ -529,7 +529,7 @@
     "<b>È il nostro regalo di Natale 2026 alla comunità di Arma.</b> La gravità è gratis. L'atterraggio è affar tuo."
   ],
   "m.parachute.f": [
-    "<b>Un mini-zaino nel tuo zaino.</b> 3 kg, uno spazio 2x2, cinque colori: grigioverde, sabbia, nero, civile arancione e bianco, e RedGull. La vela prende il colore del mini-zaino. È in tutti gli arsenali, vanilla o di mod: i tre colori militari per le fazioni armate, gli altri due per i civili.",
+    "<b>Un mini-zaino nel tuo zaino.</b> 3 kg, uno spazio 2x2, sei colori: grigioverde, sabbia, nero, civile arancione e bianco, civile blu e bianco, e RedGull. La vela prende il colore del mini-zaino. È in tutti gli arsenali, vanilla o di mod: i tre colori militari per le fazioni armate, gli altri tre per i civili.",
     "<b>Due modalità, proprie di ogni mini-zaino.</b> Auto: la vela si apre da sola dopo 50 m di caduta libera. Manuale: la apri tu, quando vuoi.",
     "<b>Una sicurezza in modalità Manuale.</b> Se te ne dimentichi, la vela si apre da sola a circa 80 m, purché tu sia cosciente. Se ti lanci da meno di 80 m, non si apre niente.",
     "<b>Caduta libera a pancia in giù.</b> Scivola a sinistra, a destra o in avanti e gira su te stesso, con il vento che cresce insieme alla velocità.",
@@ -541,7 +541,8 @@
     "<b>Altimetro da polso.</b> Durante un lancio, l'orologio del gioco base mostra la tua altezza dal suolo: un giro completo vale 4000 m.",
     "<b>La lattina.</b> Tre sorsi, ognuno dà 60 secondi di resistenza infinita. In tutti gli arsenali.",
     "<b>Squadre RedGull.</b> Acrobazia e Personale di terra, per la fazione civile: personaggi, tute, guanti, stivali, zaini e occhiali da lancio con quattro lenti diverse.",
-    "<b>Occhiali militari.</b> Montatura nera, oliva o sabbia, lente trasparente o fumé. In tutti gli arsenali."
+    "<b>Occhiali militari.</b> Montatura nera, oliva o sabbia, lente trasparente o fumé. In tutti gli arsenali. Stati Uniti, URSS e FIA hanno anche elmetti PASGT e SSh-68 con gli occhiali già montati.",
+    "<b>Elicottero RedGull.</b> Un UH-1H civile con i colori della squadra, posizionato dal Game Master."
   ],
   "m.parachute.guide_h": "Il tuo primo lancio",
   "m.parachute.guide": [
@@ -594,11 +595,19 @@
   "m.parachute.cr_h": "Origini e licenza",
   "m.parachute.cr": [
     "<b>Suoni della lattina:</b> «Canette de soda, ouverture» (116) e «Boire à la gourde #1» (3247), di Joseph SARDIN, La Sonothèque, CC0, ritoccati. Grazie! Vai ad ascoltare il sito: i suoi suoni sono liberi e splendidi.",
-    "<b>Abbigliamento RedGull:</b> modelli 3D del gioco base (Bohemia Interactive), usati per riferimento; texture e materiali sono rielaborati da quelli del gioco.",
+    "<b>Abbigliamento ed elicottero RedGull:</b> modelli 3D del gioco base (Bohemia Interactive), usati per riferimento; texture e materiali, compresa la maschera delle scritte dell'UH-1H, sono rielaborati da quelli del gioco. Il sangue sulla tenuta bianca è adattato dalla tuta da rally del gioco.",
     "<b>Gesti della lattina:</b> grafo di animazione adattato da quello della borraccia US del gioco (Bohemia Interactive); gesti creati sullo scheletro di animazione di Bohemia Interactive, con Arma Public License (APL).",
-    "<b>Gioco base, Bohemia Interactive:</b> la posa nell'imbracatura è rilevata dal personaggio del gioco; le altre animazioni e i suoni del vento, della vela e del ripiegamento sono usati per riferimento.",
+    "<b>Gioco base, Bohemia Interactive:</b> la posa nell'imbracatura è rilevata dal personaggio del gioco; gli elmetti PASGT e SSh-68, le altre animazioni e i suoni del vento, della vela e del ripiegamento sono usati per riferimento.",
     "<b>I nostri modelli 3D si possono riutilizzare</b> nei mod di Arma, con il credito «3D model by INDFORGE Studio»: vela, mini-zaino, lattina, occhiali da lancio e maniglie dei freni. Solo i modelli: le texture non sono comprese.",
     "<b>La licenza, in breve:</b> usa il mod, inseriscilo nelle liste, filmalo, crea un mod che dipende da esso, con il credito. Non venderlo mai. Il nostro codice non va mai copiato né adattato senza il nostro permesso scritto. Mod non ufficiale, né creato né approvato da Bohemia Interactive."
+  ],
+  "m.parachute.gal_h": "In immagini",
+  "m.parachute.gal": [
+    "Lancio notturno, vela nera",
+    "RedGull Acrobazia, in pieno giorno",
+    "L'attrezzatura: mini-zaini, lattine, occhiali e guanti",
+    "L'elicottero RedGull, un UH-1H civile",
+    "Sotto una vela RedGull, sopra la costa"
   ],
   "m.ai-framework.tag": "Un'IA modulare, indipendente dalla mappa, per scenari PvE: elicotteri da combattimento, guarnigioni, marcatori sulla mappa. In sviluppo, non ancora pubblicato.",
   "m.ai-framework.intro": [

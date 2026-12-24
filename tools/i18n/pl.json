@@ -132,9 +132,9 @@
   "home.stat_cmds": "komend administratora",
   "home.latest": "Ostatnie transmisje",
   "home.latest_d": "Aktualna wersja każdego moda.",
-  "home.featured_t": "Conflict PvE 2.3: wróg atakuje z powietrza",
-  "home.featured_p": "Uzbrojony Mi-8 poluje w pobliżu największej grupy, dowództwo wroga wysyła swoje zespoły na spadochronach lub z lądowaniem szturmowym, a drony Geran uderzają w to, co zbudowałeś w zajętych bazach. Przeczytaj odtajniony dossier przed rozmieszczeniem.",
-  "home.featured_cta": "Czytaj dossier wroga",
+  "home.featured_t": "Parachute: nasz prezent świąteczny spada z nieba",
+  "home.featured_p": "Sterowny spadochron LLS BT380, dla graczy i AI. Skocz ze śmigłowca, klifu lub dachu, steruj czaszą i hamuj, zanim dotkniesz ziemi. Grawitacja jest za darmo. Lądowanie to twoja sprawa.",
+  "home.featured_cta": "Odkryj spadochron",
   "about.title": "O nas",
   "about.kicker": "Akta personalne",
   "about.h1": "Kim jesteśmy",
@@ -529,7 +529,7 @@
     "<b>To nasz prezent na Boże Narodzenie 2026 dla społeczności Army.</b> Grawitacja jest za darmo. Lądowanie to twoja sprawa."
   ],
   "m.parachute.f": [
-    "<b>Miniplecak w twoim plecaku.</b> 3 kg, miejsce 2x2, pięć kolorów: szarozielony, piaskowy, czarny, cywilny pomarańczowo-biały i RedGull. Czasza ma kolor miniplecaka. Jest w każdym arsenale, z gry i z modów: trzy kolory wojskowe dla frakcji zbrojnych, dwa pozostałe dla cywilów.",
+    "<b>Miniplecak w twoim plecaku.</b> 3 kg, miejsce 2x2, sześć kolorów: szarozielony, piaskowy, czarny, cywilny pomarańczowo-biały, cywilny niebiesko-biały i RedGull. Czasza ma kolor miniplecaka. Jest w każdym arsenale, z gry i z modów: trzy kolory wojskowe dla frakcji zbrojnych, trzy pozostałe dla cywilów.",
     "<b>Dwa tryby, osobno dla każdego miniplecaka.</b> Auto: czasza otwiera się sama po 50 m swobodnego spadania. Ręczny: otwierasz ją samodzielnie, kiedy chcesz.",
     "<b>Zabezpieczenie w trybie Ręcznym.</b> Jeśli zapomnisz, czasza otworzy się sama na około 80 m, o ile masz przytomność. Przy skoku z mniej niż 80 m nic się nie otworzy.",
     "<b>Swobodne spadanie na brzuchu.</b> Ślizgaj się w lewo, w prawo lub do przodu i obracaj się, a wiatr narasta wraz z prędkością.",
@@ -541,7 +541,8 @@
     "<b>Wysokościomierz na nadgarstku.</b> Podczas skoku zegarek z podstawowej gry pokazuje twoją wysokość nad ziemią: pełny obrót to 4000 m.",
     "<b>Puszka.</b> Trzy łyki, każdy daje 60 sekund nieskończonej wytrzymałości. W każdym arsenale.",
     "<b>Zespoły RedGull.</b> Akrobacja i Obsługa naziemna, dla frakcji cywilnej: postacie, kombinezony, rękawiczki, buty, plecaki i gogle do skoków z czterema różnymi szybkami.",
-    "<b>Gogle wojskowe.</b> Oprawka czarna, oliwkowa lub piaskowa, szybka przezroczysta lub przyciemniana. W każdym arsenale."
+    "<b>Gogle wojskowe.</b> Oprawka czarna, oliwkowa lub piaskowa, szybka przezroczysta lub przyciemniana. W każdym arsenale. USA, ZSRR i FIA mają też hełmy PASGT i SSz-68 z już założonymi goglami.",
+    "<b>Śmigłowiec RedGull.</b> Cywilny UH-1H w barwach zespołu, ustawiany przez Game Mastera."
   ],
   "m.parachute.guide_h": "Twój pierwszy skok",
   "m.parachute.guide": [
@@ -594,11 +595,19 @@
   "m.parachute.cr_h": "Pochodzenie i licencja",
   "m.parachute.cr": [
     "<b>Dźwięki puszki:</b> „Canette de soda, ouverture” (116) i „Boire à la gourde #1” (3247), autor Joseph SARDIN, La Sonothèque, CC0, po obróbce. Dziękujemy! Zajrzyj na stronę i posłuchaj: dźwięki są wolne i wspaniałe.",
-    "<b>Stroje RedGull:</b> modele 3D z podstawowej gry (Bohemia Interactive), użyte przez odwołanie; ich tekstury i materiały są przerobione z tych z gry.",
+    "<b>Stroje i śmigłowiec RedGull:</b> modele 3D z podstawowej gry (Bohemia Interactive), użyte przez odwołanie; ich tekstury i materiały, w tym maska oznaczeń UH-1H, są przerobione z tych z gry. Krew na białym stroju jest przerobiona z kombinezonu rajdowego z gry.",
     "<b>Gesty z puszką:</b> graf animacji przerobiony z grafu manierki US z gry (Bohemia Interactive); gesty wykonane na szkielecie animacji Bohemia Interactive, na licencji Arma Public License (APL).",
-    "<b>Podstawowa gra, Bohemia Interactive:</b> poza w uprzęży jest odwzorowana z postaci z gry; pozostałe animacje oraz dźwięki wiatru, czaszy i składania są użyte przez odwołanie.",
+    "<b>Podstawowa gra, Bohemia Interactive:</b> poza w uprzęży jest odwzorowana z postaci z gry; hełmy PASGT i SSz-68, pozostałe animacje oraz dźwięki wiatru, czaszy i składania są użyte przez odwołanie.",
     "<b>Naszych modeli 3D można używać</b> w modach do Army, z podpisem „3D model by INDFORGE Studio”: czasza, miniplecak, puszka, gogle do skoków i uchwyty hamulców. Tylko modele: tekstury nie są objęte zgodą.",
     "<b>Licencja w skrócie:</b> używaj moda, dodawaj go do list, nagrywaj go, twórz mody, które na nim bazują, z podaniem autora. Nigdy go nie sprzedawaj. Naszego kodu nie wolno kopiować ani przerabiać bez naszej pisemnej zgody. Mod nieoficjalny, niestworzony ani niezatwierdzony przez Bohemia Interactive."
+  ],
+  "m.parachute.gal_h": "W obrazach",
+  "m.parachute.gal": [
+    "Skok nocny, czarna czasza",
+    "RedGull Akrobacja, w pełnym słońcu",
+    "Sprzęt: miniplecaki, puszki, gogle i rękawiczki",
+    "Śmigłowiec RedGull, cywilny UH-1H",
+    "Pod czaszą RedGull, nad wybrzeżem"
   ],
   "m.ai-framework.tag": "Modułowa, niezależna od mapy SI dla scenariuszy PvE: śmigłowce bojowe, garnizony, znaczniki na mapie. W trakcie tworzenia, jeszcze nie opublikowany.",
   "m.ai-framework.intro": [

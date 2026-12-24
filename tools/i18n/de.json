@@ -132,9 +132,9 @@
   "home.stat_cmds": "Admin-Befehle",
   "home.latest": "Letzte Funksprüche",
   "home.latest_d": "Die aktuelle Version jedes Mods.",
-  "home.featured_t": "Conflict PvE 2.3: Der Feind kommt aus der Luft",
-  "home.featured_p": "Eine bewaffnete Mi-8 jagt nahe der größten Gruppe, das feindliche Hauptquartier schickt seine Teams per Fallschirm oder Sturmlandung, und Geran-Drohnen treffen, was du in den eingenommenen Basen gebaut hast. Lies das freigegebene Dossier, bevor du in den Einsatz gehst.",
-  "home.featured_cta": "Feind-Dossier lesen",
+  "home.featured_t": "Parachute: Unser Weihnachtsgeschenk fällt vom Himmel",
+  "home.featured_p": "Ein lenkbarer Fallschirm LLS BT380, für Spieler und KI. Spring aus einem Hubschrauber, von einer Klippe oder einem Dach, steuere deinen Schirm und bremse vor dem Aufsetzen. Die Schwerkraft ist gratis. Die Landung ist deine Sache.",
+  "home.featured_cta": "Den Fallschirm entdecken",
   "about.title": "Über uns",
   "about.kicker": "Personalakte",
   "about.h1": "Wer wir sind",
@@ -529,7 +529,7 @@
     "<b>Das ist unser Weihnachtsgeschenk 2026 an die Arma-Community.</b> Die Schwerkraft ist gratis. Die Landung ist deine Sache."
   ],
   "m.parachute.f": [
-    "<b>Ein Minirucksack in deinem Rucksack.</b> 3 kg, ein 2x2-Platz, fünf Farben: graugrün, sandfarben, schwarz, zivil orange-weiß und RedGull. Der Schirm hat die Farbe des Minirucksacks. Jedes Arsenal bietet ihn an, ob Vanilla oder Mod: die drei Militärfarben für bewaffnete Fraktionen, die anderen beiden für Zivilisten.",
+    "<b>Ein Minirucksack in deinem Rucksack.</b> 3 kg, ein 2x2-Platz, sechs Farben: graugrün, sandfarben, schwarz, zivil orange-weiß, zivil blau-weiß und RedGull. Der Schirm hat die Farbe des Minirucksacks. Jedes Arsenal bietet ihn an, ob Vanilla oder Mod: die drei Militärfarben für bewaffnete Fraktionen, die anderen drei für Zivilisten.",
     "<b>Zwei Modi, für jeden Minirucksack einzeln.</b> Auto: Der Schirm öffnet sich nach 50 m freiem Fall von selbst. Manuell: Du öffnest ihn selbst, wann du willst.",
     "<b>Eine Sicherung im Modus Manuell.</b> Wenn du es vergisst, öffnet sich der Schirm bei etwa 80 m von selbst, solange du bei Bewusstsein bist. Springst du unter 80 m ab, öffnet sich nichts.",
     "<b>Freier Fall in Bauchlage.</b> Gleite nach links, rechts oder vorne und drehe dich, während der Wind mit der Geschwindigkeit lauter wird.",
@@ -541,7 +541,8 @@
     "<b>Höhenmesser am Handgelenk.</b> Während eines Sprungs zeigt die Uhr des Grundspiels deine Höhe über dem Boden: Eine volle Umdrehung sind 4.000 m.",
     "<b>Die Dose.</b> Drei Schlucke, jeder gibt 60 Sekunden unbegrenzte Ausdauer. In jedem Arsenal.",
     "<b>RedGull-Teams.</b> Kunstflug und Bodencrew, für die zivile Fraktion: Figuren, Overalls, Handschuhe, Stiefel, Rucksäcke und Sprungbrillen mit vier verschiedenen Gläsern.",
-    "<b>Militärische Schutzbrillen.</b> Schwarzer, olivfarbener oder sandfarbener Rahmen, klares oder getöntes Glas. In jedem Arsenal."
+    "<b>Militärische Schutzbrillen.</b> Schwarzer, olivfarbener oder sandfarbener Rahmen, klares oder getöntes Glas. In jedem Arsenal. Die USA, die UdSSR und die FIA bekommen außerdem PASGT- und SSH-68-Helme mit bereits aufgesetzter Brille.",
+    "<b>RedGull-Hubschrauber.</b> Ein ziviler UH-1H in den Farben des Teams, vom Game Master platziert."
   ],
   "m.parachute.guide_h": "Dein erster Sprung",
   "m.parachute.guide": [
@@ -594,11 +595,19 @@
   "m.parachute.cr_h": "Herkunft und Lizenz",
   "m.parachute.cr": [
     "<b>Geräusche der Dose:</b> „Canette de soda, ouverture“ (116) und „Boire à la gourde #1“ (3247), von Joseph SARDIN, La Sonothèque, CC0, bearbeitet. Danke! Hör auf der Website rein: Die Klänge sind frei und großartig.",
-    "<b>RedGull-Kleidung:</b> 3D-Modelle des Grundspiels (Bohemia Interactive), per Referenz verwendet; ihre Texturen und Materialien sind aus denen des Spiels überarbeitet.",
+    "<b>RedGull-Kleidung und -Hubschrauber:</b> 3D-Modelle des Grundspiels (Bohemia Interactive), per Referenz verwendet; ihre Texturen und Materialien, auch die Maske der Beschriftung des UH-1H, sind aus denen des Spiels überarbeitet. Das Blut auf der weißen Kleidung ist vom Rallye-Anzug des Spiels abgeleitet.",
     "<b>Gesten mit der Dose:</b> Animationsgraph nach dem der US-Feldflasche des Spiels (Bohemia Interactive); Gesten auf dem Animationsskelett von Bohemia Interactive erstellt, unter der Arma Public License (APL).",
-    "<b>Grundspiel, Bohemia Interactive:</b> Die Haltung im Gurtzeug ist von der Spielfigur abgenommen; die übrigen Animationen und die Geräusche von Wind, Schirm und Packen werden per Referenz verwendet.",
+    "<b>Grundspiel, Bohemia Interactive:</b> Die Haltung im Gurtzeug ist von der Spielfigur abgenommen; die Helme PASGT und SSH-68, die übrigen Animationen und die Geräusche von Wind, Schirm und Packen werden per Referenz verwendet.",
     "<b>Unsere 3D-Modelle dürfen in Arma-Mods wiederverwendet werden</b>, mit dem Hinweis „3D model by INDFORGE Studio“: Schirm, Minirucksack, Dose, Sprungbrille und Bremsgriffe. Nur die Modelle: Ihre Texturen gehören nicht dazu.",
     "<b>Die Lizenz in Kürze:</b> Nutze die Mod, nimm sie in Listen auf, filme sie, baue eine Mod, die auf ihr aufbaut, mit Namensnennung. Verkaufe sie nie. Unser Code wird nie ohne unsere schriftliche Erlaubnis kopiert oder angepasst. Inoffizielle Mod, weder von Bohemia Interactive erstellt noch unterstützt."
+  ],
+  "m.parachute.gal_h": "In Bildern",
+  "m.parachute.gal": [
+    "Nachtsprung mit schwarzem Schirm",
+    "RedGull Kunstflug, am helllichten Tag",
+    "Die Ausrüstung: Minirucksäcke, Dosen, Brillen und Handschuhe",
+    "Der RedGull-Hubschrauber, ein ziviler UH-1H",
+    "Unter einem RedGull-Schirm, über der Küste"
   ],
   "m.ai-framework.tag": "Modulare, kartenunabhängige KI für PvE-Szenarien: Kampfhubschrauber, Garnisonen, Kartenmarker. In Entwicklung, noch nicht veröffentlicht.",
   "m.ai-framework.intro": [

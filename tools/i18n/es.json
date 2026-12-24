@@ -132,9 +132,9 @@
   "home.stat_cmds": "comandos de admin",
   "home.latest": "Últimas transmisiones",
   "home.latest_d": "La versión actual de cada mod.",
-  "home.featured_t": "Conflict PvE 2.3: el enemigo llega por el aire",
-  "home.featured_p": "Un Mi-8 armado caza cerca del grupo más grande, el cuartel general enemigo envía a sus equipos en paracaídas o con aterrizaje de asalto, y los drones Geran atacan lo que construiste en las bases que tomaste. Lee el dosier desclasificado antes de desplegarte.",
-  "home.featured_cta": "Leer el dosier del enemigo",
+  "home.featured_t": "Parachute: nuestro regalo de Navidad cae del cielo",
+  "home.featured_p": "Un paracaídas LLS BT380 dirigible, para jugadores e IA. Salta desde un helicóptero, un acantilado o un tejado, pilota tu campana y frena antes de tocar el suelo. La gravedad es gratis. El aterrizaje es cosa tuya.",
+  "home.featured_cta": "Descubrir el paracaídas",
   "about.title": "Quiénes somos",
   "about.kicker": "Expediente de personal",
   "about.h1": "Quiénes somos",
@@ -529,7 +529,7 @@
     "<b>Es nuestro regalo de Navidad 2026 para la comunidad de Arma.</b> La gravedad es gratis. El aterrizaje es cosa tuya."
   ],
   "m.parachute.f": [
-    "<b>Una minimochila en tu mochila.</b> 3 kg, un hueco de 2x2 y cinco colores: verde grisáceo, arena, negro, civil naranja y blanco, y RedGull. La campana lleva el color de la minimochila. Está en todos los arsenales, vanilla o de mods: los tres colores militares para las facciones armadas y los otros dos para los civiles.",
+    "<b>Una minimochila en tu mochila.</b> 3 kg, un hueco de 2x2 y seis colores: verde grisáceo, arena, negro, civil naranja y blanco, civil azul y blanco, y RedGull. La campana lleva el color de la minimochila. Está en todos los arsenales, vanilla o de mods: los tres colores militares para las facciones armadas y los otros tres para los civiles.",
     "<b>Dos modos, propios de cada minimochila.</b> Auto: la campana se abre sola tras 50 m de caída libre. Manual: la abres tú, cuando quieras.",
     "<b>Un seguro en modo Manual.</b> Si se te olvida, la campana se abre sola a unos 80 m, siempre que estés consciente. Si saltas desde menos de 80 m, no se abre nada.",
     "<b>Caída libre boca abajo.</b> Deslízate a la izquierda, a la derecha o hacia delante y gira sobre ti mismo, con un viento que crece con la velocidad.",
@@ -541,7 +541,8 @@
     "<b>Altímetro de muñeca.</b> Durante un salto, el reloj del juego base muestra tu altura sobre el suelo: una vuelta completa son 4000 m.",
     "<b>La lata.</b> Tres tragos, cada uno da 60 segundos de aguante infinito. En todos los arsenales.",
     "<b>Equipos RedGull.</b> Acrobacia y Equipo de tierra, para la facción civil: personajes, monos, guantes, botas, mochilas y gafas de salto con cuatro lentes distintas.",
-    "<b>Gafas militares.</b> Montura negra, oliva o arena, lente transparente o ahumada. En todos los arsenales."
+    "<b>Gafas militares.</b> Montura negra, oliva o arena, lente transparente o ahumada. En todos los arsenales. Estados Unidos, la URSS y la FIA tienen además cascos PASGT y SSh-68 con las gafas ya puestas.",
+    "<b>Helicóptero RedGull.</b> Un UH-1H civil con los colores del equipo, colocado por el Game Master."
   ],
   "m.parachute.guide_h": "Tu primer salto",
   "m.parachute.guide": [
@@ -594,11 +595,19 @@
   "m.parachute.cr_h": "Orígenes y licencia",
   "m.parachute.cr": [
     "<b>Sonidos de la lata:</b> «Canette de soda, ouverture» (116) y «Boire à la gourde #1» (3247), de Joseph SARDIN, La Sonothèque, CC0, retocados. ¡Gracias! Visita el sitio y escúchalos: sus sonidos son libres y magníficos.",
-    "<b>Ropa RedGull:</b> modelos 3D del juego base (Bohemia Interactive), usados por referencia; sus texturas y materiales están retocados a partir de los del juego.",
+    "<b>Ropa y helicóptero RedGull:</b> modelos 3D del juego base (Bohemia Interactive), usados por referencia; sus texturas y materiales, incluida la máscara de los rótulos del UH-1H, están retocados a partir de los del juego. La sangre de la ropa blanca está adaptada del mono de rally del juego.",
     "<b>Gestos de la lata:</b> grafo de animación adaptado del de la cantimplora US del juego (Bohemia Interactive); gestos hechos sobre el esqueleto de animación de Bohemia Interactive, bajo la Arma Public License (APL).",
-    "<b>Juego base, Bohemia Interactive:</b> la pose en el arnés está tomada del personaje del juego; las demás animaciones y los sonidos del viento, de la campana y del plegado se usan por referencia.",
+    "<b>Juego base, Bohemia Interactive:</b> la pose en el arnés está tomada del personaje del juego; los cascos PASGT y SSh-68, las demás animaciones y los sonidos del viento, de la campana y del plegado se usan por referencia.",
     "<b>Nuestros modelos 3D se pueden reutilizar</b> en mods de Arma, con el crédito «3D model by INDFORGE Studio»: campana, minimochila, lata, gafas de salto y mandos de freno. Solo los modelos: sus texturas no están incluidas.",
     "<b>La licencia, en breve:</b> usa el mod, inclúyelo en listas, grábalo, crea un mod que dependa de él, con el crédito. No lo vendas nunca. Nuestro código no se copia ni se adapta sin nuestro permiso por escrito. Mod no oficial, ni creado ni respaldado por Bohemia Interactive."
+  ],
+  "m.parachute.gal_h": "En imágenes",
+  "m.parachute.gal": [
+    "Salto nocturno, campana negra",
+    "RedGull Acrobacia, a plena luz del día",
+    "El equipo: minimochilas, latas, gafas y guantes",
+    "El helicóptero RedGull, un UH-1H civil",
+    "Bajo una campana RedGull, sobre la costa"
   ],
   "m.ai-framework.tag": "Una IA modular, independiente del mapa, para escenarios PvE: helicópteros de combate, guarniciones, marcadores de mapa. En desarrollo, aún no publicado.",
   "m.ai-framework.intro": [

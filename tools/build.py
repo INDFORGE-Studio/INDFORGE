@@ -45,6 +45,8 @@ OPTICS = [
     ("red", "RED"),
     ("day", "DAY"),
 ]
+# Style of a visitor who has not chosen one: arctic (snow) for the end-of-year holidays, "arma" the rest of the year.
+DEFAULT_OPTIC = "arctic"
 # National colour schemes: colours only, no ambient effect. Code, menu tag.
 NATIONS = [
     ("fra", "FRA"),
@@ -436,16 +438,17 @@ BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "
 LATER_LIST = {}
 # Pictures that already carry their own corner frame and a logo at the bottom left: the site adds neither its frame nor
 # its caption, which would sit on the logo on phones.
-OWN_FRAME = {"conflict-pve", "forest"}
+OWN_FRAME = {"conflict-pve", "forest", "parachute"}
 HUD_CAPTION = """      <span class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
       <figcaption class="mono" aria-hidden="true">IMG // %s // %s</figcaption>
 """
 # Build notes that send server admins to another build's notes (the settings files they share).
 BUILD_SEE = {("forest", "b2e7e63"): ("conflict-pve", "77bd6c4")}
-# Images shown under a mod's "What's new" list: slug -> (folder in assets/img, names, wide ones).
+# Images shown under a mod's "What's new" list (or its features when it has no build): slug -> (folder in assets/img, names, wide ones, height at 600 px).
 # Each name has <name>-s.webp (600 px wide) and <name>.webp (1200 px); captions are m.<slug>.gal.<i>.
 GALLERY = {"enhanced-compositions": ("ec-cases", ["us-stack", "us-medical", "ussr-explosives", "fia-ammunition",
-                                                  "lid-wear", "civilian-stack", "us-sizes"], {"us-sizes"})}
+                                                  "lid-wear", "civilian-stack", "us-sizes"], {"us-sizes"}, 440),
+           "parachute": ("parachute", ["night", "redgull", "gear", "huey", "canopy"], set(), 338)}
 # Links after the items of m.<slug>.cr (third-party assets): slug -> {item index: [(url, label)]}.
 CREDIT_LINKS = {"enhanced-compositions": {
     0: [("https://skfb.ly/6BNt8", "Military case"), ("https://sketchfab.com/diaspora", "diaspora"),
@@ -565,14 +568,14 @@ HEAD_JS = (
     "try{l=localStorage.getItem('ifg-lang')||''}catch(e){}"
     "if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||'en'];"
     "for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){l=c;break}}}"
-    "h.setAttribute('data-lang',l);try{var o=localStorage.getItem('ifg-optic');if(O.indexOf(o)>0)h.setAttribute('data-theme',o);"
+    "h.setAttribute('data-lang',l);try{var o=localStorage.getItem('ifg-optic');if(O.indexOf(o)<0)o='%s';if(O.indexOf(o)>0)h.setAttribute('data-theme',o);"
     "var f=localStorage.getItem('ifg-fx');if(f==='off'||(!f&&matchMedia('(prefers-reduced-motion: reduce)').matches))h.className+=' fx-off'}catch(e){}"
     "if(l!=='en'){h.className+=' i18n-wait';"
     "setTimeout(function(){h.classList.remove('i18n-wait')},1500)}"
     # a page change cut short (fast clicks, prerendered page) only skips its animation: no console error
     "addEventListener('pagereveal',function(e){var v=e.viewTransition,n=function(){};"
     "if(v){v.ready.catch(n);v.finished.catch(n);v.updateCallbackDone.catch(n)}})})(document);"
-) % (json.dumps([l for l, _ in LANGS]), json.dumps([o[0] for o in OPTICS] + [n[0] for n in NATIONS]))
+) % (json.dumps([l for l, _ in LANGS]), json.dumps([o[0] for o in OPTICS] + [n[0] for n in NATIONS]), DEFAULT_OPTIC)
 
 SPEC = json.dumps({"prerender": [{"where": {"href_matches": BASE + "*"}, "eagerness": "moderate"}]})
 
@@ -1022,14 +1025,14 @@ def gallery(slug):
     """Images under the "What's new" (or incoming) list, alt text and captions translated."""
     if slug not in GALLERY:
         return ""
-    folder, names, wide = GALLERY[slug]
+    folder, names, wide, height = GALLERY[slug]
     k = "m.%s." % slug
     figs = "".join(
         '<figure class="gal-item%s"><a href="%sassets/img/%s/%s.webp" target="_blank" rel="noopener"><img src="%sassets/img/%s/%s-s.webp" '
         'srcset="%sassets/img/%s/%s-s.webp 600w, %sassets/img/%s/%s.webp 1200w" sizes="%s" width="600" height="%d" %s loading="lazy" decoding="async"></a>%s</figure>' % (
             " gal-wide" if n in wide else "", BASE, folder, n, BASE, folder, n, BASE, folder, n, BASE, folder, n,
             "(min-width: 900px) 900px, 100vw" if n in wide else "(min-width: 900px) 300px, (min-width: 560px) 50vw, 100vw",
-            91 if n in wide else 440, ta("alt", "%sgal.%d" % (k, i)), t("%sgal.%d" % (k, i), "figcaption"))
+            91 if n in wide else height, ta("alt", "%sgal.%d" % (k, i)), t("%sgal.%d" % (k, i), "figcaption"))
         for i, n in enumerate(names))
     return '<h3>%s</h3><div class="gal">%s</div>' % (t(k + "gal_h"), figs)
 
@@ -1113,7 +1116,7 @@ def mod_page(slug):
     parts = []
     ov = tl(k + "intro", "p")
     parts.append(sec("overview", "sec.overview", '<div class="prose">%s</div>' % ov, "01"))
-    parts.append(sec("features", "sec.features", '<ul class="feat">%s</ul>' % tl(k + "f"), "02"))
+    parts.append(sec("features", "sec.features", '<ul class="feat">%s</ul>%s' % (tl(k + "f"), "" if has("new") or has("inc") else gallery(slug)), "02"))
     build = BUILDS.get(slug, [None])[-1]
     pending = bool(build) and m["version"] == build[1]
     new_id = "incoming" if pending else "new"
@@ -1275,7 +1278,7 @@ def home():
     %s
     %s
     <p class="mono dim home-ref">%s %s · %s %s</p>
-    <a class="btn btn-primary" href="%snews/">%s%s</a>
+    <a class="btn btn-primary" href="%sworkshop/parachute/">%s%s</a>
   </article>
   <section class="panel hl" aria-labelledby="h-latest">
     <h2 class="panel-h" id="h-latest">%s</h2>%s
@@ -1288,7 +1291,7 @@ def home():
         "".join("<i>%s</i>" % H(c) if c != " " else "<i></i>" for c in "ARMA REFORGER"),
         srv_strip(),
         t("tele.h"), t("tele.d", "p", "dim", {"d": STATS_DATE or ""}), kpi, tele_rows, BASE, t("tele.more"), icon("arrow"),
-        t("ui.declassified", "span", "stamp", None, 'aria-hidden="true"'), t("home.news"), H(MODS["conflict-pve"]["updated"]),
+        t("ui.declassified", "span", "stamp", None, 'aria-hidden="true"'), t("home.news"), H(MODS["parachute"]["updated"] or ""),
         t("home.featured_t", "h2"), t("home.featured_p", "p"),
         t("intel.ref"), "IFG/HQ-" + redact(4) + "-26", t("ui.classified"), redact(12),
         BASE, t("home.featured_cta"), icon("arrow"),
