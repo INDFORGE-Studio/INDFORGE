@@ -494,8 +494,8 @@
     function two(n) { return n < 10 ? "0" + n : String(n); }
     function render(d) {
       var now = Date.now() / 1000;
-      // an old reading, or a server dark for two days (moved, renamed): say nothing rather than something false
-      var known = d && now - d.t < 1800 && (d.on || now - d.lo < 172800);
+      // only a fresh "online" is shown: this service also says "offline" while the server is open, so its "offline" proves nothing
+      var known = d && d.on && now - d.t < 1800;
       if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", meta.textContent); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
       box.classList.toggle("srv-on", d.on); box.classList.toggle("srv-off", !d.on);
       if (meta) say(meta, d.on ? "srv.meta_live" : "srv.meta", meta.textContent); // the counter already gives the slots
