@@ -1074,5 +1074,12 @@
  "c.7431d9bfaf": "true: Die Dose gibt unbegrenzte Ausdauer. false: Man kann sie trinken, aber ohne Wirkung.",
  "c.c619e768d6": "Meter über dem Boden. Vom Game Master abgesetzte KI öffnen ihren Schirm auf dieser Höhe. Von 100 bis 1000, nie unter OpeningHeightMeters.",
  "c.af9a16c836": "Wohin abgesetzte KI steuern. Waypoint: zum Wegpunkt ihrer Gruppe oder, ohne Wegpunkt, zu ihrem Absetzpunkt. DropPoint: immer zu ihrem Absetzpunkt.",
- "c.8fd9c43c47": "false: Der Game Master setzt nur Männer mit Minirucksack ab. true: Eine KI mit Rucksack, aber ohne Minirucksack, erhält beim Absetzen den ihrer Fraktion."
+ "c.8fd9c43c47": "false: Der Game Master setzt nur Männer mit Minirucksack ab. true: Eine KI mit Rucksack, aber ohne Minirucksack, erhält beim Absetzen den ihrer Fraktion.",
+ "c.272cb6aee2": "Minirucksack von INDFORGE - Parachute, unter dessen Schirm die Fallschirmjäger hängen (schwarz: INDF_ParachutePack_Noir.et, sandfarben: INDF_ParachutePack_Sable.et, graugrün: INDF_ParachutePack_VertGris.et)",
+ "c.db88844762": "Meter zwischen zwei Landepunkten; die Schirme kreisen darüber und brauchen etwa 40, um einander nicht in die Quere zu kommen (25 bis 100)",
+ "c.457810e56f": "Sekunden, die der Pilot und jeder Mann eines Sturmlandungsteams nach dem Spawn haben, um seinen Platz einzunehmen (der Platz wird einen Moment später eingenommen). Vorher gilt nichts als verlorener Pilot, außer er wurde schon am Steuer gesehen; ein Mann des Teams, der danach immer noch nicht sitzt, wird entfernt",
+ "c.16dcdc94c1": "Mindestzahl an Sekunden zwischen zwei Absprüngen. Unter 2 öffnet sich der nächste Schirm wenige Meter neben dem vorigen, der noch nicht abgebremst hat",
+ "c.27eb613d69": "Meter um die Landezone, in denen jeder Fallschirmjäger seinen eigenen Landepunkt bekommt, die nächsten freien zuerst (20 bis 300)",
+ "c.a3f8c509af": "Fallschirmjäger pro gezähltem Spieler in jedem Hubschrauberabsatz, aufgerundet",
+ "c.476a910753": "Losgewicht der VDV-Fallschirmjäger (Flora, Look der 1990er, standardmäßig ausgelassen) für jeden Absatz. Die Wahrscheinlichkeit einer Gruppe ist ihr Gewicht geteilt durch die Summe der drei Gewichte; 0 wird nie gezogen"
 }

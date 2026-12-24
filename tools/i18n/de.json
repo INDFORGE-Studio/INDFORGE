@@ -433,6 +433,10 @@
     "<b>Garnisonen</b> in Gebäuden von Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.6.0, unser eigener Fallschirm:</b> INDFORGE - Parachute gehört jetzt zur Mission. Nimm einen Minirucksack aus dem Arsenal, steck ihn in deinen Rucksack und spring ab, wo du willst.",
+    "<b>Feindliche Fallschirmjäger</b> springen jetzt mit demselben Schirm: Sie lenken, bremsen vor dem Aufsetzen ab und landen jeder auf einem eigenen freien Punkt.",
+    "<b>Der FILBE-Funkrucksack ist jetzt das Respawn-Funkgerät:</b> Er fasst so viel wie ein normaler FILBE, reicht 15 km weit und behält seinen Inhalt, ob getragen, am Boden oder aufgestellt.",
+    "<b>Server-Admins, 2.6.0:</b> Die Mod-Liste ändert sich. Fügt INDFORGE - Parachute hinzu; entfernt kuka Parachute, AI Airborne und SHS Backpacks. Sagt euren Spielern vor dem Update, dass sie ihre FILBE-Funkrucksäcke leeren sollen. Einzelheiten im Changelog des Builds, weiter unten.",
     "<b>Version 2.5.0, die vollständige Karte von Everon:</b> Die 2D-Karte zeigt jetzt, was die Mission der Insel hinzufügt: Wälder, die beiden Brücken, Burgen, Wälle, die Bohrinsel und weitere Gebäude, gezeichnet im Stil der Originalkarte. Die GPS-Uhr von RHS und ein Drohnenbildschirm behalten ihr eigenes Bild der Insel, ohne diese Ergänzungen.",
     "<b>Ortsnamen in deiner Sprache:</b> Die Basen, Relaisstationen und Orte von Everon haben jetzt Namen in den 13 Sprachen von Arma Reforger. Lange japanische und chinesische Texte werden außerdem am Zeilenende richtig umbrochen.",
     "<b>Server-Admins, 2.5.0:</b> nichts zu tun. Keine neue Einstellung, keine neue Abhängigkeit, dieselbe Mod-Liste wie 2.4.0.",
@@ -467,16 +471,15 @@
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): Szenario-Basis (ihre Mörser werden durch unsere ersetzt)",
     "<b>NBS C-RAM</b> (Punkster): Bekämpfung von Drohnen und Infanterie, leisere Sounds, mit Erlaubnis",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): Nachschub-Einstellungen, mit Erlaubnis",
-    "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): Anpassungen für Conflict",
+    "<b>M777 Howitzer</b> (PandaMods): Anpassungen für Conflict",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): INDFORGE-Jägertrupps",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): Drohnen in gespeicherten Loadouts",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): Modelle der Störsender-Rucksäcke",
     "<b>AI Use Drones</b>: US-Drohnenpiloten",
     "<b>MM Vepr-12</b> (Yumango): Schrotflinten der feindlichen Grenadiere und des US-Arsenals",
-    "<b>kuka Parachute</b> (kuka-): Schirmkappen der feindlichen Fallschirmjäger",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran-Starttrucks, FP-1-Drohnen-Lkw",
     "<b>WCS-Paket</b>: Anpassungen an Arsenal und Fahrzeugen",
-    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
+    "<b>ACE Wirecutters Dev</b> (acemod) und weitere Ausrüstungs-Mods: zurück im US-Arsenal",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): Generator-Eroberung, Garnisonen, Goldene Schaufel, schnellerer Bau"
   ],
   "m.conflict-pve.builtin_h": "Integriert (nicht mehr erforderlich)",
@@ -516,7 +519,7 @@
     "<b>Weniger Abhängigkeiten:</b> Thomoskis Modernised FIA und AWM - Summer Version werden nicht mehr benötigt.",
     "<b>Abhängigkeitsliste im Workshop wiederhergestellt.</b>"
   ],
-  "m.forest.new_note": "Die Neuerungen von Conflict PvE in dieser Liste kamen mit dessen Version 2.1.0. Die von Conflict PvE 2.2 bis 2.5 gelangen auf dieselbe Weise in Forest, über seine Abhängigkeit. Auf Belleau Wood wurden sie noch nicht im Spiel geprüft, Wetter und feindliches HQ eingeschlossen.",
+  "m.forest.new_note": "Die Neuerungen von Conflict PvE in dieser Liste kamen mit dessen Version 2.1.0. Die von Conflict PvE 2.2 bis 2.6 gelangen auf dieselbe Weise in Forest, über seine Abhängigkeit. Auf Belleau Wood wurden sie noch nicht im Spiel geprüft, Wetter und feindliches HQ eingeschlossen.",
   "m.forest.admin": [
     "Dieselben Server-Profildateien wie Conflict PvE: Die Einstellungen und Befehle der Admin-Konsole gelten auch hier.",
     "Setze <code>game.scenarioId</code> auf die oben genannte Szenario-ID und nutze den kompletten Mods-Block unten: Forest, Conflict PvE samt Abhängigkeiten, Belleau Wood und die beiden Eisenbahn-Mods."
@@ -1088,7 +1091,7 @@
   "log.later": "Diese Liste ist die des Builds. Die heute für {m} {v} zu verwendende Liste steht im Abschnitt Abhängigkeiten. Seitdem hinzugefügt: {a}; entfernt: {r}.",
   "cmd.paradrop": "Luftlandeangriffe des feindlichen HQ per Hubschrauber: status (laufende Angriffe, ausgestiegene, gelandete oder verlorene Soldaten), on, off (kein neuer Angriff), clear (beendet die laufenden Angriffe und entfernt ihre Hubschrauber und Soldaten sofort) oder here: ein Angriff auf die Position des Admins, zum Testen. Optional: ein Hubschraubername (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) und para (Fallschirmabsprung) oder land (Sturmlandung).",
   "cfg.attackheli": "Neu in Conflict PvE 2.3.0: der feindliche Kampfhubschrauber, der die MBS-Wellen ersetzt. Wann er kommt, wo er patrouilliert, seine Besatzung, sein Flug und sein Wrack. Wird einmal bei jedem Serverstart gelesen.",
-  "cfg.paradrop": "Neu in Conflict PvE 2.3.0: die Luftlandeangriffe des feindlichen HQ per Hubschrauber, mit Fallschirm oder Sturmlandung. Sie ersetzen die Absetzungen von AI Airborne. Stärke und Ausrüstung des Teams werden in <code>$profile:INDFORGE_HunterSize/config.json</code> eingestellt. Admin-Befehl: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.paradrop": "Neu in Conflict PvE 2.3.0: die Luftlandeangriffe des feindlichen HQ per Hubschrauber, mit Fallschirm oder Sturmlandung. Seit 2.6.0 springen die Fallschirmjäger mit dem Schirm von INDFORGE - Parachute. Stärke und Ausrüstung des Teams werden in <code>$profile:INDFORGE_HunterSize/config.json</code> eingestellt. Admin-Befehl: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Feindliche Hubschrauber",
   "m.rcd-wcs.new": [
     "<b>Version 1.0.6, Game Master:</b> Der baubare Drohnen-Störsender zeigt jetzt das Emblem der US-Fraktion auf seiner Karte, wie die anderen US-Basisgebäude.",

@@ -433,6 +433,10 @@
     "<b>Guarnigioni</b> negli edifici di Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versione 2.6.0, il nostro paracadute:</b> INDFORGE - Parachute è incluso nella missione. Prendi un mini-zaino dall'arsenale, mettilo nel tuo zaino e lanciati da dove vuoi.",
+    "<b>I paracadutisti nemici</b> si lanciano ora con la stessa vela: si dirigono, frenano prima di toccare terra e atterrano ciascuno sul proprio punto libero.",
+    "<b>Lo zaino radio FILBE è ora la radio di rientro:</b> contiene quanto un FILBE normale, ha 15 km di portata e conserva il suo contenuto, indossato, a terra o schierato.",
+    "<b>Amministratori di server, 2.6.0:</b> la lista delle mod cambia. Aggiungete INDFORGE - Parachute; togliete kuka Parachute, AI Airborne e SHS Backpacks. Prima dell'aggiornamento, dite ai vostri giocatori di svuotare gli zaini radio FILBE. Dettagli nel changelog della build, più in basso.",
     "<b>Versione 2.5.0, la mappa completa di Everon:</b> la mappa 2D mostra ora ciò che la missione aggiunge all'isola: foreste, i due ponti, castelli, bastioni, la piattaforma petrolifera e altri edifici, disegnati nello stile della mappa originale. L'orologio GPS di RHS e uno schermo di drone mantengono la propria immagine dell'isola, senza queste aggiunte.",
     "<b>I luoghi nella tua lingua:</b> le basi, i relè e i luoghi di Everon hanno ora il loro nome nelle 13 lingue di Arma Reforger. Anche i testi lunghi in giapponese e cinese vanno a capo correttamente.",
     "<b>Amministratori di server, 2.5.0:</b> niente da fare. Nessuna nuova impostazione, nessuna nuova dipendenza, stessa lista delle mod della 2.4.0.",
@@ -467,16 +471,15 @@
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): base dello scenario (i suoi mortai sono sostituiti dai nostri)",
     "<b>NBS C-RAM</b> (Punkster): ingaggio di droni e fanteria, suoni più discreti, con autorizzazione",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): impostazioni dei rifornimenti, con autorizzazione",
-    "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): ritocchi per Conflict",
+    "<b>M777 Howitzer</b> (PandaMods): ritocchi per Conflict",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): squadre di cacciatori INDFORGE",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): droni negli equipaggiamenti salvati",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): modelli degli zaini disturbatori",
     "<b>AI Use Drones</b>: operatori di droni US",
     "<b>MM Vepr-12</b> (Yumango): fucili a canna liscia dei granatieri nemici e dell'arsenale US",
-    "<b>kuka Parachute</b> (kuka-): paracadute dei paracadutisti nemici",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): camion lanciatori di Geran, camion droni FP-1",
     "<b>Suite WCS</b>: ritocchi all'arsenale e ai veicoli",
-    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) e altri mod di oggetti: di nuovo nell'arsenale US",
+    "<b>ACE Wirecutters Dev</b> (acemod) e altri mod di oggetti: di nuovo nell'arsenale US",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): cattura del generatore, guarnigioni, Pala d'oro, costruzioni più rapide"
   ],
   "m.conflict-pve.builtin_h": "Integrati (non più richiesti)",
@@ -516,7 +519,7 @@
     "<b>Meno dipendenze:</b> Thomoskis Modernised FIA e AWM - Summer Version non sono più necessarie.",
     "<b>Lista delle dipendenze sul Workshop ripristinata.</b>"
   ],
-  "m.forest.new_note": "Le novità di Conflict PvE in questa lista sono arrivate con la sua versione 2.1.0. Quelle di Conflict PvE dalla 2.2 alla 2.5 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
+  "m.forest.new_note": "Le novità di Conflict PvE in questa lista sono arrivate con la sua versione 2.1.0. Quelle di Conflict PvE dalla 2.2 alla 2.6 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
   "m.forest.admin": [
     "Stessi file di profilo server di Conflict PvE: le impostazioni e i comandi della console admin valgono anche qui.",
     "Imposta <code>game.scenarioId</code> sull'ID scenario indicato sopra e usa il blocco mod completo qui sotto: Forest, Conflict PvE e le sue dipendenze, Belleau Wood e le due mod ferroviarie."
@@ -1088,7 +1091,7 @@
   "log.later": "Questa lista è quella del build. La lista da usare oggi, per {m} {v}, è nella sezione Dipendenze. Aggiunte da allora: {a}; rimosse: {r}.",
   "cmd.paradrop": "Raid in elicottero del QG nemico: status (raid in corso, uomini usciti, atterrati o persi), on, off (nessun nuovo raid), clear (termina i raid in corso e ne rimuove subito elicotteri e uomini), oppure here: un raid sulla posizione dell'admin, per i test. Facoltativi: un nome di elicottero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) e para (lancio con paracadute) o land (atterraggio d'assalto).",
   "cfg.attackheli": "Nuovo in Conflict PvE 2.3.0: l'elicottero d'attacco nemico, che sostituisce le ondate di MBS. Quando arriva, dove pattuglia, il suo equipaggio, il suo volo e il suo relitto. Letto una volta a ogni avvio del server.",
-  "cfg.paradrop": "Nuovo in Conflict PvE 2.3.0: i raid in elicottero del QG nemico, con paracadute o con atterraggio d'assalto. Sostituiscono i lanci di AI Airborne. La dimensione e la tenuta della squadra si impostano in <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando admin: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.paradrop": "Nuovo in Conflict PvE 2.3.0: i raid in elicottero del QG nemico, con paracadute o con atterraggio d'assalto. Dalla 2.6.0, i paracadutisti si lanciano con la vela di INDFORGE - Parachute. La dimensione e la tenuta della squadra si impostano in <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando admin: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Elicotteri nemici",
   "m.rcd-wcs.new": [
     "<b>Versione 1.0.6, Game Master:</b> il Disturbatore di droni costruibile mostra ora l'emblema della fazione US sulla sua scheda, come gli altri edifici della base US.",

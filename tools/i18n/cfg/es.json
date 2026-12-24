@@ -1074,5 +1074,12 @@
  "c.7431d9bfaf": "true: la lata da aguante infinito. false: se puede beber, pero no hace nada.",
  "c.c619e768d6": "Metros sobre el suelo. Las IA lanzadas por el Game Master abren la campana a esta altura. De 100 a 1000, nunca por debajo de OpeningHeightMeters.",
  "c.af9a16c836": "Hacia dónde se dirigen las IA lanzadas. Waypoint: el punto de ruta de su grupo o, si no hay, su punto de lanzamiento. DropPoint: siempre su punto de lanzamiento.",
- "c.8fd9c43c47": "false: el Game Master solo lanza a hombres que llevan una minimochila. true: una IA con mochila pero sin minimochila recibe la de su facción al lanzarla."
+ "c.8fd9c43c47": "false: el Game Master solo lanza a hombres que llevan una minimochila. true: una IA con mochila pero sin minimochila recibe la de su facción al lanzarla.",
+ "c.272cb6aee2": "Minimochila de INDFORGE - Parachute de cuya campana cuelgan los paracaidistas (negro: INDF_ParachutePack_Noir.et, arena: INDF_ParachutePack_Sable.et, verde grisáceo: INDF_ParachutePack_VertGris.et)",
+ "c.db88844762": "Metros entre dos puntos de aterrizaje; las campanas giran sobre ellos y necesitan unos 40 para no estorbarse (de 25 a 100)",
+ "c.457810e56f": "Segundos que tienen el piloto, y cada hombre de un equipo de aterrizaje de asalto, para ocupar su asiento tras aparecer (el asiento se ocupa un instante después). Antes de eso, nada cuenta como piloto perdido, salvo que se le haya visto a los mandos; un hombre del equipo que sigue sin asiento pasado ese tiempo se retira",
+ "c.16dcdc94c1": "Mínimo de segundos entre dos saltos. Por debajo de 2, la campana siguiente se abre a pocos metros de la anterior, que aún no ha frenado",
+ "c.27eb613d69": "Metros alrededor de la zona de aterrizaje en los que cada paracaidista recibe su propio punto de aterrizaje, primero los despejados más cercanos (de 20 a 300)",
+ "c.a3f8c509af": "Paracaidistas por jugador contado en cada lanzamiento en helicóptero, redondeado hacia arriba",
+ "c.476a910753": "Peso de sorteo de los paracaidistas VDV (Flora, aspecto de los años 90, excluidos por defecto) para cada lanzamiento. La probabilidad de un grupo es su peso dividido entre la suma de los tres pesos; 0 nunca lo sortea"
 }

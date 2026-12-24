@@ -433,6 +433,10 @@
     "<b>Garnizony</b> w budynkach Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Wersja 2.6.0, nasz własny spadochron:</b> INDFORGE - Parachute jest częścią misji. Weź miniplecak z arsenału, włóż go do plecaka i skacz, skąd chcesz.",
+    "<b>Wrodzy spadochroniarze</b> skaczą teraz pod taką samą czaszą: sterują nią, hamują przed przyziemieniem i każdy ląduje we własnym wolnym miejscu.",
+    "<b>Plecak radiowy FILBE to teraz radiostacja odradzania:</b> mieści tyle co zwykły FILBE, ma 15 km zasięgu i zachowuje zawartość, gdy jest noszony, leży na ziemi lub jest rozstawiony.",
+    "<b>Administratorzy serwerów, 2.6.0:</b> lista modów się zmienia. Dodajcie INDFORGE - Parachute; usuńcie kuka Parachute, AI Airborne i SHS Backpacks. Przed aktualizacją powiedzcie graczom, aby opróżnili plecaki radiowe FILBE. Szczegóły w dzienniku zmian buildu, poniżej.",
     "<b>Wersja 2.5.0, pełna mapa Everonu:</b> mapa 2D pokazuje teraz to, co misja dodaje do wyspy: lasy, dwa mosty, zamki, wały, platformę wiertniczą i inne budynki, narysowane w stylu oryginalnej mapy. Zegarek GPS z RHS i jeden ekran drona zachowują własny obraz wyspy, bez tych dodatków.",
     "<b>Nazwy miejsc w twoim języku:</b> bazy, przekaźniki i miejsca Everonu mają teraz nazwy w 13 językach Arma Reforger. Długie teksty japońskie i chińskie są też poprawnie dzielone na końcu wiersza.",
     "<b>Administratorzy serwerów, 2.5.0:</b> nic nie trzeba robić. Żadnego nowego ustawienia, żadnej nowej zależności, ta sama lista modów co w 2.4.0.",
@@ -467,16 +471,15 @@
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): baza scenariusza (jego moździerze zastąpiono naszymi)",
     "<b>NBS C-RAM</b> (Punkster): zwalczanie dronów i piechoty, cichsze dźwięki, za zgodą",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): ustawienia zaopatrzenia, za zgodą",
-    "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): poprawki pod Conflict",
+    "<b>M777 Howitzer</b> (PandaMods): poprawki pod Conflict",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): oddziały łowców INDFORGE",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): drony w zapisanych zestawach",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): modele plecaków z zagłuszarką",
     "<b>AI Use Drones</b>: operatorzy dronów US",
     "<b>MM Vepr-12</b> (Yumango): strzelby wrogich grenadierów i arsenału US",
-    "<b>kuka Parachute</b> (kuka-): czasze spadochronów wrogich spadochroniarzy",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): ciężarówki startowe Geranów, ciężarówka z dronami FP-1",
     "<b>Pakiet WCS</b>: poprawki arsenału i pojazdów",
-    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) i inne mody z przedmiotami: z powrotem w arsenale US",
+    "<b>ACE Wirecutters Dev</b> (acemod) i inne mody z przedmiotami: z powrotem w arsenale US",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): przejęcie generatora, garnizony, Złota łopata, szybsza budowa"
   ],
   "m.conflict-pve.builtin_h": "Wbudowane (już niewymagane)",
@@ -516,7 +519,7 @@
     "<b>Mniej zależności:</b> Thomoskis Modernised FIA i AWM - Summer Version nie są już wymagane.",
     "<b>Przywrócona lista zależności w Workshop.</b>"
   ],
-  "m.forest.new_note": "Nowości Conflict PvE z tej listy przyszły z jego wersją 2.1.0. Zmiany z Conflict PvE od 2.2 do 2.5 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
+  "m.forest.new_note": "Nowości Conflict PvE z tej listy przyszły z jego wersją 2.1.0. Zmiany z Conflict PvE od 2.2 do 2.6 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
   "m.forest.admin": [
     "Te same pliki profilu serwera co w Conflict PvE: ustawienia i komendy konsoli admina obowiązują także tutaj.",
     "Ustaw <code>game.scenarioId</code> na ID scenariusza podane wyżej i użyj pełnego bloku modów poniżej: Forest, Conflict PvE wraz z zależnościami, Belleau Wood i dwa mody kolejowe."
@@ -1088,7 +1091,7 @@
   "log.later": "Ta lista pochodzi z buildu. Lista, której należy używać dzisiaj dla {m} {v}, znajduje się w sekcji Zależności. Od tego czasu dodano: {a}; usunięto: {r}.",
   "cmd.paradrop": "Rajdy śmigłowcowe dowództwa wroga: status (trwające rajdy, żołnierze, którzy wysiedli, wylądowali lub przepadli), on, off (żadnego nowego rajdu), clear (kończy trwające rajdy i od razu usuwa ich śmigłowce i żołnierzy) lub here: rajd na pozycję admina, do testów. Opcjonalnie: nazwa śmigłowca (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) oraz para (skok ze spadochronem) lub land (lądowanie szturmowe).",
   "cfg.attackheli": "Nowość w Conflict PvE 2.3.0: wrogi śmigłowiec szturmowy, który zastępuje fale MBS. Kiedy przylatuje, gdzie patroluje, jego załoga, lot i wrak. Odczytywany raz przy każdym starcie serwera.",
-  "cfg.paradrop": "Nowość w Conflict PvE 2.3.0: rajdy śmigłowcowe dowództwa wroga, na spadochronach lub z lądowaniem szturmowym. Zastępują zrzuty AI Airborne. Wielkość i wyposażenie zespołu ustawia się w <code>$profile:INDFORGE_HunterSize/config.json</code>. Polecenie admina: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.paradrop": "Nowość w Conflict PvE 2.3.0: rajdy śmigłowcowe dowództwa wroga, na spadochronach lub z lądowaniem szturmowym. Od wersji 2.6.0 spadochroniarze skaczą pod czaszą z INDFORGE - Parachute. Wielkość i wyposażenie zespołu ustawia się w <code>$profile:INDFORGE_HunterSize/config.json</code>. Polecenie admina: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Wrogie śmigłowce",
   "m.rcd-wcs.new": [
     "<b>Wersja 1.0.6, Game Master:</b> Zagłuszarka dronów do zbudowania ma teraz na swojej karcie emblemat frakcji US, tak jak inne budynki bazy US.",

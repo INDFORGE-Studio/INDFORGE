@@ -1074,5 +1074,12 @@
  "c.7431d9bfaf": "true: la lattina dà resistenza infinita. false: si può bere, ma senza effetto.",
  "c.c619e768d6": "Metri dal suolo. Le IA lanciate dal Game Master aprono la vela a questa quota. Da 100 a 1000, mai sotto OpeningHeightMeters.",
  "c.af9a16c836": "Dove si dirigono le IA lanciate. Waypoint: il waypoint del loro gruppo o, se manca, il punto di lancio. DropPoint: sempre il punto di lancio.",
- "c.8fd9c43c47": "false: il Game Master lancia solo uomini con un mini-zaino. true: un'IA con uno zaino ma senza mini-zaino riceve quello della sua fazione al lancio."
+ "c.8fd9c43c47": "false: il Game Master lancia solo uomini con un mini-zaino. true: un'IA con uno zaino ma senza mini-zaino riceve quello della sua fazione al lancio.",
+ "c.272cb6aee2": "Mini-zaino di INDFORGE - Parachute alla cui vela sono appesi i paracadutisti (nero: INDF_ParachutePack_Noir.et, sabbia: INDF_ParachutePack_Sable.et, grigioverde: INDF_ParachutePack_VertGris.et)",
+ "c.db88844762": "Metri tra due punti di atterraggio; le vele vi girano sopra e hanno bisogno di circa 40 per non ostacolarsi (da 25 a 100)",
+ "c.457810e56f": "Secondi che il pilota, e ogni uomo di una squadra in atterraggio d'assalto, ha per prendere posto dopo la sua comparsa (il posto viene preso un attimo dopo). Prima di allora nulla conta come pilota perso, a meno che non sia stato visto ai comandi; un uomo della squadra ancora senza posto dopo questo tempo viene rimosso",
+ "c.16dcdc94c1": "Secondi minimi tra due salti. Sotto 2, la vela successiva si apre a pochi metri dalla precedente, che non ha ancora rallentato",
+ "c.27eb613d69": "Metri intorno alla zona di atterraggio entro cui ogni paracadutista riceve il proprio punto di atterraggio, prima quelli liberi più vicini (da 20 a 300)",
+ "c.a3f8c509af": "Paracadutisti per giocatore contato in ogni lancio da elicottero, arrotondati per eccesso",
+ "c.476a910753": "Peso di estrazione dei paracadutisti VDV (Flora, aspetto anni '90, esclusi per impostazione predefinita) per ogni lancio. La probabilità di un gruppo è il suo peso diviso per la somma dei tre pesi; 0 non lo estrae mai"
 }

@@ -7,10 +7,10 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.5.0",
-   "size": 429058421,
+   "version": "2.6.0",
+   "size": 427437391,
    "created": "2026-07-02",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -27,6 +27,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.6.0",
+     "2026-12-24"
+    ],
     [
      "2.5.0",
      "2026-12-23"
@@ -100,7 +104,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- The map of Everon now shows what the mission adds to the island: forests, the two bridges, castles, ramparts, the oil rig and other buildings, drawn in the style of the original map.\n- Bases, relays and places of Everon now have their names in the 13 languages of the game.\n- Long Japanese and Chinese texts now break properly at the end of a line.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- Our own parachute is here: INDFORGE - Parachute comes with the mission. Take a mini-pack from the arsenal, put it in your backpack and jump from anywhere.\n- Enemy paratroopers now jump under the same canopy: they steer, flare and each land on their own clear spot.\n- The FILBE radio backpack is now the respawn radio: it holds as much as a normal FILBE, 15 km of range, and its content stays with it, worn, on the ground or deployed.\n- Kuka Parachute, AI Airborne and SHS Backpacks are removed. A saved loadout that used an SHS backpack only loses that backpack: pick an RHS or WCS one and save again.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -148,10 +152,6 @@
     {
      "id": "667B230F9505C8BA",
      "name": "ACE Weather Dev"
-    },
-    {
-     "id": "6A034CF803186A96",
-     "name": "AI Airborne"
     },
     {
      "id": "690D33EDCB46C4B9",
@@ -330,16 +330,16 @@
      "name": "MM Vepr-12"
     },
     {
-     "id": "65E627280DA96CEE",
-     "name": "kuka Parachute"
-    },
-    {
      "id": "6AFB4DEA721CE63E",
      "name": "WCS_ATV"
     },
     {
      "id": "6A6B47EE931B1A21",
      "name": "ACE Wirecutters Dev"
+    },
+    {
+     "id": "8E1234FBEF9B1F31",
+     "name": "INDFORGE - Parachute"
     }
    ],
    "deps": [
@@ -407,16 +407,6 @@
      "id": "667B230F9505C8BA",
      "name": "ACE Weather Dev",
      "author": "acemod"
-    },
-    {
-     "id": "695D1C20908DA231",
-     "name": "SHS Backpacks",
-     "author": "Shadow_Haven_Studios"
-    },
-    {
-     "id": "6A034CF803186A96",
-     "name": "AI Airborne",
-     "author": "streetone"
     },
     {
      "id": "65AD60E204191D37",
@@ -829,11 +819,6 @@
      "author": "Yumango"
     },
     {
-     "id": "65E627280DA96CEE",
-     "name": "kuka Parachute",
-     "author": "kuka-"
-    },
-    {
      "id": "6AFB4DEA721CE63E",
      "name": "WCS_ATV",
      "author": "Worst Case Scenario"
@@ -842,6 +827,11 @@
      "id": "6A6B47EE931B1A21",
      "name": "ACE Wirecutters Dev",
      "author": "acemod"
+    },
+    {
+     "id": "8E1234FBEF9B1F31",
+     "name": "INDFORGE - Parachute",
+     "author": "INDFORGE Studio"
     }
    ],
    "unresolved": [],
@@ -851,7 +841,7 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 439,
+    "downloads": 457,
     "rating": 100,
     "votes": 6
    }
@@ -1015,16 +1005,6 @@
      "author": "acemod"
     },
     {
-     "id": "695D1C20908DA231",
-     "name": "SHS Backpacks",
-     "author": "Shadow_Haven_Studios"
-    },
-    {
-     "id": "6A034CF803186A96",
-     "name": "AI Airborne",
-     "author": "streetone"
-    },
-    {
      "id": "65AD60E204191D37",
      "name": "Realistic Combat Drones",
      "author": "SalamiBoiDev"
@@ -1435,11 +1415,6 @@
      "author": "Yumango"
     },
     {
-     "id": "65E627280DA96CEE",
-     "name": "kuka Parachute",
-     "author": "kuka-"
-    },
-    {
      "id": "6AFB4DEA721CE63E",
      "name": "WCS_ATV",
      "author": "Worst Case Scenario"
@@ -1448,6 +1423,11 @@
      "id": "6A6B47EE931B1A21",
      "name": "ACE Wirecutters Dev",
      "author": "acemod"
+    },
+    {
+     "id": "8E1234FBEF9B1F31",
+     "name": "INDFORGE - Parachute",
+     "author": "INDFORGE Studio"
     }
    ],
    "unresolved": [],
@@ -1457,7 +1437,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 520,
+    "downloads": 526,
     "rating": 100,
     "votes": 2
    }
@@ -1502,9 +1482,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 0,
-    "rating": 0,
-    "votes": 0
+    "downloads": 7,
+    "rating": 100,
+    "votes": 2
    }
   },
   {
@@ -1639,7 +1619,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 5083,
+    "downloads": 5090,
     "rating": 91,
     "votes": 23
    }
@@ -1862,7 +1842,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4602,
+    "downloads": 4605,
     "rating": 93,
     "votes": 56
    }
@@ -2325,7 +2305,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2187,
+    "downloads": 2188,
     "rating": 100,
     "votes": 15
    }
@@ -2427,7 +2407,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 969,
+    "downloads": 970,
     "rating": 95,
     "votes": 21
    }
@@ -3362,7 +3342,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 50145,
+    "downloads": 50177,
     "rating": 91,
     "votes": 70
    }
@@ -3593,7 +3573,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 60693,
+    "downloads": 60743,
     "rating": 91,
     "votes": 47
    }
@@ -3671,7 +3651,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 6,
-    "downloads": 1026430,
+    "downloads": 1026705,
     "rating": 91,
     "votes": 23
    }

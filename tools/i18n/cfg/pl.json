@@ -1074,5 +1074,12 @@
  "c.7431d9bfaf": "true: puszka daje nieskończoną wytrzymałość. false: można ją wypić, ale bez efektu.",
  "c.c619e768d6": "Metry nad ziemią. AI zrzucone przez Game Mastera otwierają czaszę na tej wysokości. Od 100 do 1000, nigdy poniżej OpeningHeightMeters.",
  "c.af9a16c836": "Dokąd kierują się zrzucone AI. Waypoint: do punktu trasy swojej grupy, a bez niego do punktu zrzutu. DropPoint: zawsze do punktu zrzutu.",
- "c.8fd9c43c47": "false: Game Master zrzuca tylko ludzi z miniplecakiem. true: AI z plecakiem, ale bez miniplecaka, dostaje przy zrzucie miniplecak swojej frakcji."
+ "c.8fd9c43c47": "false: Game Master zrzuca tylko ludzi z miniplecakiem. true: AI z plecakiem, ale bez miniplecaka, dostaje przy zrzucie miniplecak swojej frakcji.",
+ "c.272cb6aee2": "Miniplecak z INDFORGE - Parachute, pod którego czaszą wiszą spadochroniarze (czarny: INDF_ParachutePack_Noir.et, piaskowy: INDF_ParachutePack_Sable.et, szarozielony: INDF_ParachutePack_VertGris.et)",
+ "c.db88844762": "Metry między dwoma punktami lądowania; czasze krążą nad nimi i potrzebują około 40, aby sobie nie przeszkadzać (od 25 do 100)",
+ "c.457810e56f": "Sekundy, jakie pilot i każdy żołnierz zespołu lądowania szturmowego mają od pojawienia się na zajęcie miejsca (miejsce jest zajmowane chwilę później). Wcześniej nic nie liczy się jako utrata pilota, chyba że widziano go już za sterami; żołnierz zespołu, który po tym czasie nadal nie zajął miejsca, jest usuwany",
+ "c.16dcdc94c1": "Najmniej sekund między dwoma skokami. Poniżej 2 następna czasza otwiera się kilka metrów od poprzedniej, która jeszcze nie wyhamowała",
+ "c.27eb613d69": "Metry wokół strefy lądowania, w których każdy spadochroniarz dostaje własny punkt lądowania, najpierw najbliższe wolne (od 20 do 300)",
+ "c.a3f8c509af": "Spadochroniarze na każdego liczonego gracza w każdym zrzucie ze śmigłowca, zaokrąglani w górę",
+ "c.476a910753": "Waga losowania spadochroniarzy VDV (Flora, wygląd z lat 90., domyślnie pominięci) dla każdego zrzutu. Szansa grupy to jej waga podzielona przez sumę trzech wag; 0 nigdy jej nie losuje"
 }

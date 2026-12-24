@@ -1074,5 +1074,12 @@
  "c.7431d9bfaf": "true : la canette donne l'endurance infinie. false : elle se boit, sans aucun effet.",
  "c.c619e768d6": "Mètres au-dessus du sol. Les IA larguées par le Game Master ouvrent leur voile à cette hauteur. De 100 à 1000, jamais sous OpeningHeightMeters.",
  "c.af9a16c836": "Où se dirigent les IA larguées. Waypoint : le point de passage de leur groupe ou, sans lui, leur point de largage. DropPoint : toujours leur point de largage.",
- "c.8fd9c43c47": "false : le Game Master ne largue que les hommes qui portent un mini-sac. true : une IA avec un sac à dos mais sans mini-sac reçoit celui de sa faction au largage."
+ "c.8fd9c43c47": "false : le Game Master ne largue que les hommes qui portent un mini-sac. true : une IA avec un sac à dos mais sans mini-sac reçoit celui de sa faction au largage.",
+ "c.272cb6aee2": "Mini-sac d'INDFORGE - Parachute dont la voile porte les parachutistes (noir : INDF_ParachutePack_Noir.et, sable : INDF_ParachutePack_Sable.et, vert-gris : INDF_ParachutePack_VertGris.et)",
+ "c.db88844762": "Mètres entre deux points d'atterrissage ; les voiles tournent au-dessus et ont besoin d'environ 40 pour ne pas se gêner (de 25 à 100)",
+ "c.457810e56f": "Secondes dont dispose le pilote, ainsi que chaque homme d'une équipe posée d'assaut, pour prendre sa place après son apparition (la place est prise un instant plus tard). Avant cela, rien ne compte comme un pilote perdu, sauf s'il a été vu aux commandes ; un homme de l'équipe toujours pas en place après ce délai est retiré",
+ "c.16dcdc94c1": "Nombre minimal de secondes entre deux sauts. En dessous de 2, la voile suivante s'ouvre à quelques mètres de la précédente, qui n'a pas encore ralenti",
+ "c.27eb613d69": "Mètres autour de la zone d'atterrissage dans lesquels chaque parachutiste reçoit son propre point d'atterrissage, les points dégagés les plus proches d'abord (de 20 à 300)",
+ "c.a3f8c509af": "Parachutistes par joueur compté dans chaque largage d'hélicoptère, arrondi à l'entier supérieur",
+ "c.476a910753": "Poids de tirage des parachutistes VDV (Flora, look années 1990, exclus par défaut) pour chaque largage. La probabilité d'un groupe est son poids divisé par la somme des trois poids ; 0 ne le tire jamais"
 }

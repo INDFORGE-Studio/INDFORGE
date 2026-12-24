@@ -2810,7 +2810,7 @@
    {
     "key": "ParatroopersPerPlayer",
     "value": "3.0",
-    "help": "Paratroopers per counted player in each AI Airborne helicopter drop, rounded up"
+    "help": "Paratroopers per counted player in each helicopter drop, rounded up"
    },
    {
     "key": "ParatroopersMin",
@@ -2825,7 +2825,7 @@
    {
     "key": "VDVParatrooperWeight",
     "value": "0.0",
-    "help": "Draw weight of the VDV paratroopers (Flora, 1990s look, left out by default) for each AI Airborne helicopter. A group's chance is its weight divided by the sum of the three weights; 0 never draws it"
+    "help": "Draw weight of the VDV paratroopers (Flora, 1990s look, left out by default) for each drop. A group's chance is its weight divided by the sum of the three weights; 0 never draws it"
    },
    {
     "key": "SpetsnazParatrooperWeight",
@@ -3043,9 +3043,9 @@
     "help": "Group whose members jump, in order, starting again from the first when needed. The host may pick another one per drop"
    },
    {
-    "key": "CanopyPrefab",
-    "value": "\"{63987C6841067570}Prefabs/Vehicles/Parachutes/INDF_ParaDropCanopy.et\"",
-    "help": "Canopy a paratrooper hangs under (INDF_ParaDropCanopy entity), flown down by the server"
+    "key": "ParachutePackPrefab",
+    "value": "\"{86C18B7AF51BC6D7}Prefabs/Items/INDF_Parachute/INDF_ParachutePack_VertGris.et\"",
+    "help": "Mini-pack of INDFORGE - Parachute whose canopy the paratroopers hang under (black: INDF_ParachutePack_Noir.et, sand: INDF_ParachutePack_Sable.et, green-grey: INDF_ParachutePack_VertGris.et)"
    },
    {
     "key": "Paratroopers",
@@ -3155,7 +3155,7 @@
    {
     "key": "PilotSeatGraceSeconds",
     "value": "10.0",
-    "help": "Seconds the pilot, and each jumper under his canopy, has to take his seat after his spawn (the seat is taken a moment later). Before that, nothing counts as a lost pilot unless he was seen at the controls; a jumper still not seated after it is lost"
+    "help": "Seconds the pilot, and each man of an assault landing team, has to take his seat after his spawn (the seat is taken a moment later). Before that, nothing counts as a lost pilot unless he was seen at the controls; a man of the team still not seated after it is removed"
    },
    {
     "key": "HeliDespawnPlayerDistance",
@@ -3484,38 +3484,13 @@
    },
    {
     "key": "JumpIntervalMin",
-    "value": "0.9",
-    "help": "Fewest seconds between two jumps"
+    "value": "2.0",
+    "help": "Fewest seconds between two jumps. Under 2 the next canopy opens a few metres from the last one, which has not slowed down yet"
    },
    {
     "key": "JumpIntervalMax",
-    "value": "1.5",
+    "value": "2.6",
     "help": "Most seconds between two jumps"
-   },
-   {
-    "key": "CanopySinkRate",
-    "value": "5.0",
-    "help": "m/s of descent under canopy"
-   },
-   {
-    "key": "CanopyGlideSpeed",
-    "value": "4.0",
-    "help": "m/s of glide towards the landing point of the jumper"
-   },
-   {
-    "key": "CanopyOpenSeconds",
-    "value": "2.0",
-    "help": "Seconds for the canopy to brake the speed of the helicopter down to its own"
-   },
-   {
-    "key": "CanopyLandHeight",
-    "value": "0.8",
-    "help": "Metres above the ground where the jumper lands and leaves his canopy"
-   },
-   {
-    "key": "CanopyMaxSeconds",
-    "value": "180.0",
-    "help": "A canopy still in the air after this long sets its jumper down where it is"
    },
    {
     "key": "LandingDistanceMin",
@@ -3534,8 +3509,13 @@
    },
    {
     "key": "LandingSpread",
-    "value": "60.0",
-    "help": "Metres either side of the landing zone, along the drop line, over which the landing points of the stick are spread"
+    "value": "120.0",
+    "help": "Metres around the landing zone within which each paratrooper gets his own landing point, the nearest clear ones first (20 to 300)"
+   },
+   {
+    "key": "LandingSpacing",
+    "value": "40.0",
+    "help": "Metres between two landing points; the canopies circle over them and need about 40 to keep clear of each other (25 to 100)"
    },
    {
     "key": "LandingMaxRelief",
@@ -3626,11 +3606,6 @@
     "key": "ReportSeconds",
     "value": "300.0",
     "help": "Seconds between two summary lines in the server log (0: none)"
-   },
-   {
-    "key": "ReplaceAIAirborne",
-    "value": "true",
-    "help": "true: the drops of AI Airborne stay home while this para drop runs (they are replaced by it)"
    },
    {
     "key": "HQDropChance",

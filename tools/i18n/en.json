@@ -433,6 +433,10 @@
     "<b>Garrisons</b> in Enhanced Compositions buildings."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.6.0, our own parachute:</b> INDFORGE - Parachute comes with the mission. Take a mini-pack from the arsenal, put it in your backpack and jump from anywhere.",
+    "<b>Enemy paratroopers</b> now jump under the same canopy: they steer, flare and each land on their own clear spot.",
+    "<b>The FILBE radio backpack is the respawn radio:</b> it holds as much as a normal FILBE, reaches 15 km, and its content stays with it, whether worn, on the ground or deployed.",
+    "<b>Server admins, 2.6.0:</b> the mod list changes. Add INDFORGE - Parachute; remove kuka Parachute, AI Airborne and SHS Backpacks. Before the update, tell your players to empty their FILBE radio backpacks. Details in the changelog of the build, below.",
     "<b>Version 2.5.0, a complete map of Everon:</b> the 2D map now shows what the mission adds to the island: forests, the two bridges, castles, ramparts, the oil rig and other buildings, drawn in the style of the original map. The RHS GPS watch and one drone screen keep their own picture of the island, without these additions.",
     "<b>Place names in your language:</b> the bases, relays and places of Everon now have their names in the 13 languages of Arma Reforger. Long Japanese and Chinese texts also break properly at the end of a line.",
     "<b>Server admins, 2.5.0:</b> nothing to do. No new setting, no new dependency, same mod list as 2.4.0.",
@@ -467,16 +471,15 @@
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): scenario base (its mortars are replaced by ours)",
     "<b>NBS C-RAM</b> (Punkster): drone and infantry engagement, quieter sounds, with permission",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): supply settings, with permission",
-    "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): Conflict tweaks",
+    "<b>M777 Howitzer</b> (PandaMods): Conflict tweaks",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): INDFORGE hunter squads",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): drones in saved loadouts",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): jammer bag models",
     "<b>AI Use Drones</b>: US drone operators",
     "<b>MM Vepr-12</b> (Yumango): shotguns of the enemy grenadiers and of the US arsenal",
-    "<b>kuka Parachute</b> (kuka-): canopies of the enemy paratroopers",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): Geran launcher trucks, FP-1 drone truck",
     "<b>WCS suite</b>: arsenal and vehicle tweaks",
-    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) and other item mods: back in the US arsenal",
+    "<b>ACE Wirecutters Dev</b> (acemod) and other item mods: back in the US arsenal",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): generator capture, garrisons, Golden Shovel, faster builds"
   ],
   "m.conflict-pve.builtin_h": "Built in (no longer required)",
@@ -516,7 +519,7 @@
     "<b>Fewer dependencies:</b> Thomoskis Modernised FIA and AWM - Summer Version are no longer required.",
     "<b>Workshop dependency list restored.</b>"
   ],
-  "m.forest.new_note": "The Conflict PvE changes in this list came with its version 2.1.0. Those of Conflict PvE 2.2 to 2.5 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
+  "m.forest.new_note": "The Conflict PvE changes in this list came with its version 2.1.0. Those of Conflict PvE 2.2 to 2.6 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
   "m.forest.admin": [
     "Same server profile files as Conflict PvE: the settings and commands of the admin console apply here too.",
     "Set <code>game.scenarioId</code> to the scenario ID above and use the full mods block below: Forest, Conflict PvE and its dependencies, Belleau Wood and the two railway mods."
@@ -1088,7 +1091,7 @@
   "log.later": "This list is the one of the build. The list to use today, for {m} {v}, is in the Dependencies section. Added since: {a}; removed: {r}.",
   "cmd.paradrop": "Helicopter raids of the enemy HQ: status (raids under way, men out, landed or lost), on, off (no new raid), clear (ends the raids under way and removes their helicopters and men at once), or here: a raid on the admin's own position, for tests. Optional: a helicopter name (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), and para (parachute jump) or land (assault landing).",
   "cfg.attackheli": "New in Conflict PvE 2.3.0: the enemy attack helicopter, which replaces the MBS waves. When it comes, where it patrols, its crew, its flight and its wreck. Read once at each server start.",
-  "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. They replace the drops of AI Airborne. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. Since 2.6.0, the paratroopers jump under the canopy of INDFORGE - Parachute. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Enemy helicopters",
   "m.rcd-wcs.new": [
     "<b>Version 1.0.6, Game Master:</b> the buildable Drone Jammer now shows the US faction emblem on its card, like the other US base buildings.",

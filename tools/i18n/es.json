@@ -433,6 +433,10 @@
     "<b>Guarniciones</b> en los edificios de Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versión 2.6.0, nuestro propio paracaídas:</b> INDFORGE - Parachute viene con la misión. Coge una minimochila en el arsenal, métela en tu mochila y salta desde donde quieras.",
+    "<b>Los paracaidistas enemigos</b> saltan ahora con la misma campana: se dirigen, frenan antes de tocar el suelo y cada uno aterriza en su propio punto despejado.",
+    "<b>La mochila de radio FILBE es ahora la radio de reaparición:</b> tiene la misma capacidad que una FILBE normal, alcanza 15 km y conserva su contenido, tanto si se lleva puesta como en el suelo o desplegada.",
+    "<b>Administradores de servidor, 2.6.0:</b> la lista de mods cambia. Añadid INDFORGE - Parachute; quitad kuka Parachute, AI Airborne y SHS Backpacks. Antes de actualizar, pedid a vuestros jugadores que vacíen sus mochilas de radio FILBE. Detalles en el registro de cambios del build, más abajo.",
     "<b>Versión 2.5.0, el mapa completo de Everon:</b> el mapa 2D muestra ahora lo que la misión añade a la isla: bosques, los dos puentes, castillos, murallas, la plataforma petrolífera y otros edificios, dibujados con el estilo del mapa original. El reloj GPS de RHS y una pantalla de dron conservan su propia imagen de la isla, sin estos añadidos.",
     "<b>Los lugares en tu idioma:</b> las bases, los relés y los lugares de Everon tienen ahora su nombre en los 13 idiomas de Arma Reforger. Además, los textos largos en japonés y chino cambian bien de línea.",
     "<b>Administradores de servidor, 2.5.0:</b> nada que hacer. Ningún ajuste nuevo, ninguna dependencia nueva, la misma lista de mods que en 2.4.0.",
@@ -467,16 +471,15 @@
     "<b>ConflictPVERemixedVanilla2.0</b> (Gramps303): base del escenario (sus morteros se sustituyen por los nuestros)",
     "<b>NBS C-RAM</b> (Punkster): enfrentamiento a drones e infantería, sonidos más discretos, con permiso",
     "<b>REAPER NH-90 HQ</b> &amp; <b>RHIB</b> (r34p3r): ajustes de suministros, con permiso",
-    "<b>AI Airborne</b> (streetone), <b>M777 Howitzer</b> (PandaMods): ajustes para Conflict",
+    "<b>M777 Howitzer</b> (PandaMods): ajustes para Conflict",
     "<b>Constant Enemy Threat</b> (WhiskeyDreamzZz, APL): escuadras de cazadores de INDFORGE",
     "<b>Realistic Combat Drones</b> (SalamiBoiDev): drones en los equipamientos guardados",
     "<b>TFO Drone Jammer Backpacks</b> &amp; <b>Drone Detector</b> (TFO): modelos de mochilas inhibidoras",
     "<b>AI Use Drones</b>: operadores de drones US",
     "<b>MM Vepr-12</b> (Yumango): escopetas de los granaderos enemigos y del arsenal US",
-    "<b>kuka Parachute</b> (kuka-): campanas de los paracaidistas enemigos",
     "<b>S&amp;D Fixed Wing</b> &amp; <b>S&amp;D Drone Systems</b> (SammyS_): camiones lanzadores de Geran, camión de drones FP-1",
     "<b>Paquete WCS</b>: ajustes del arsenal y de los vehículos",
-    "<b>ACE Wirecutters Dev</b> (acemod), <b>SHS Backpacks</b> (Shadow_Haven_Studios) y otros mods de objetos: de vuelta en el arsenal US",
+    "<b>ACE Wirecutters Dev</b> (acemod) y otros mods de objetos: de vuelta en el arsenal US",
     "<b>Realistic Combat Drones - WCS</b> &amp; <b>Enhanced Compositions</b> (INDFORGE Studio): captura de generador, guarniciones, Pala de oro, construcciones más rápidas"
   ],
   "m.conflict-pve.builtin_h": "Integrados (ya no necesarios)",
@@ -516,7 +519,7 @@
     "<b>Menos dependencias:</b> Thomoskis Modernised FIA y AWM - Summer Version ya no son necesarios.",
     "<b>Lista de dependencias del Workshop restablecida.</b>"
   ],
-  "m.forest.new_note": "Los cambios de Conflict PvE de esta lista llegaron con su versión 2.1.0. Los de Conflict PvE 2.2 a 2.5 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
+  "m.forest.new_note": "Los cambios de Conflict PvE de esta lista llegaron con su versión 2.1.0. Los de Conflict PvE 2.2 a 2.6 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
   "m.forest.admin": [
     "Mismos archivos de perfil de servidor que Conflict PvE: los ajustes y comandos de la consola de admin se aplican también aquí.",
     "Pon en <code>game.scenarioId</code> el ID de escenario indicado arriba y usa el bloque de mods completo de abajo: Forest, Conflict PvE y sus dependencias, Belleau Wood y los dos mods de ferrocarril."
@@ -1088,7 +1091,7 @@
   "log.later": "Esta lista es la del build. La lista que hay que usar hoy, para {m} {v}, está en la sección Dependencias. Añadidos desde entonces: {a}; retirados: {r}.",
   "cmd.paradrop": "Incursiones en helicóptero del cuartel general enemigo: status (incursiones en curso, hombres fuera, en tierra o perdidos), on, off (ninguna incursión nueva), clear (termina las incursiones en curso y retira al instante sus helicópteros y sus hombres), o here: una incursión sobre la propia posición del admin, para pruebas. Opcional: un nombre de helicóptero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), y para (salto en paracaídas) o land (aterrizaje de asalto).",
   "cfg.attackheli": "Nuevo en Conflict PvE 2.3.0: el helicóptero de ataque enemigo, que sustituye a las oleadas de MBS. Cuándo viene, dónde patrulla, su tripulación, su vuelo y sus restos. Se lee una vez en cada arranque del servidor.",
-  "cfg.paradrop": "Nuevo en Conflict PvE 2.3.0: las incursiones en helicóptero del cuartel general enemigo, en paracaídas o con aterrizaje de asalto. Sustituyen a los lanzamientos de AI Airborne. El tamaño y el uniforme del equipo se ajustan en <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando de administración: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.paradrop": "Nuevo en Conflict PvE 2.3.0: las incursiones en helicóptero del cuartel general enemigo, en paracaídas o con aterrizaje de asalto. Desde la 2.6.0, los paracaidistas saltan con la campana de INDFORGE - Parachute. El tamaño y el uniforme del equipo se ajustan en <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando de administración: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
   "intel.heli": "Helicópteros enemigos",
   "m.rcd-wcs.new": [
     "<b>Versión 1.0.6, Game Master:</b> el Inhibidor de drones construible muestra ahora el emblema de la facción US en su ficha, como los demás edificios de base US.",
