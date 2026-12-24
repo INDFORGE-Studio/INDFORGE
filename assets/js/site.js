@@ -1057,15 +1057,23 @@
       if (!w) build();
       hush(); say(); w.showModal();
     });
-    /* the thank-you note opens by itself once a day, for ten seconds; a click or tap closes it */
-    var note = null;
+    /* the thank-you note: with a mouse or the keyboard it follows the button (shown on it, gone off it, every time);
+       on a touch screen, where nothing hovers, it opens by itself once a day, for ten seconds, and a tap closes it */
+    var note = null, box = $(".home-top"), day = new Date().toDateString();
     function hush() { if (note) { note.remove(); note = null; } }
-    var day = new Date().toDateString(), box = $(".home-top");
-    if (box && store("ifg-cafe") !== day) setTimeout(function () {
-      var m = plain(tr("cafe.p", "")); if (!m || (w && w.open)) return;
+    function thank(role) {
+      var m = plain(tr("cafe.p", "")); if (!box || !m || note || (w && w.open)) return;
+      note = el("p", "cafe-m", box); note.setAttribute("role", role); note.textContent = m;
+    }
+    a.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") thank("tooltip"); });
+    a.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") hush(); });
+    a.addEventListener("focus", function () { if (a.matches(":focus-visible")) thank("tooltip"); });
+    a.addEventListener("blur", hush);
+    a.addEventListener("keydown", function (e) { if (e.key === "Escape") hush(); });
+    if (window.matchMedia("(hover: none)").matches && store("ifg-cafe") !== day) setTimeout(function () {
+      thank("status"); if (!note) return;
       store("ifg-cafe", day);
-      note = el("p", "cafe-m", box); note.setAttribute("role", "status"); note.textContent = m;
-      note.addEventListener("click", hush); setTimeout(hush, 10000);
+      var shown = note; note.addEventListener("click", hush); setTimeout(function () { if (note === shown) hush(); }, 10000);
     }, 2500); // after the boot sequence
   }
 
