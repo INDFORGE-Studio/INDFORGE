@@ -1031,14 +1031,12 @@
       var top = el("div", "cafe-t", w), h = el("h2", "", top), x = el("button", "cafe-x", top);
       h.id = "cafe-h"; x.type = "button"; x.textContent = "×"; x.addEventListener("click", function () { w.close(); });
       el("p", "cafe-p", top);
-      var box = el("div", "cafe-f", w); el("p", "cafe-ld", box);
-      var f = doc.createElement("iframe");
-      f.title = "Buy Me a Coffee"; f.allow = "publickey-credentials-get *; payment *";
-      f.addEventListener("load", function () { f.classList.add("on"); });
-      f.src = "https://www.buymeacoffee.com/widget/page/" + a.href.split("/").pop() + "?description=" + encodeURIComponent("Support me on Buy me a coffee!") + "&color=" + encodeURIComponent("#ffb000");
-      box.appendChild(f);
-      var b = el("p", "cafe-b", w); el("span", "", b); b.appendChild(doc.createTextNode(" "));
-      var l = el("a", "", b); l.href = a.href; l.target = "_blank"; l.rel = "noopener noreferrer";
+      // their page is never shown inside ours: they may ask "are you human?", which a browser refuses to show in another site (2026-12-24)
+      var go = el("a", "cafe-go", el("div", "cafe-f", w)); go.href = a.href; go.target = "_blank"; go.rel = "noopener noreferrer"; go.autofocus = true;
+      var ic = $("svg", a); if (ic) go.appendChild(ic.cloneNode(true));
+      el("b", "", go); el("small", "", go);
+      go.addEventListener("click", function () { w.close(); });
+      el("p", "cafe-b", w);
       // a click that starts and ends on the backdrop closes the window (the dialog itself is fully covered by its content)
       w.addEventListener("pointerdown", function (e) { down = e.target; });
       w.addEventListener("click", function (e) { if (e.target === w && down === w) w.close(); });
@@ -1046,9 +1044,9 @@
     function say() {
       $("#cafe-h", w).textContent = plain(tr("cafe.h", "Coffee resupply"));
       $(".cafe-p", w).textContent = plain(tr("cafe.p", ""));
-      $(".cafe-ld", w).textContent = plain(tr("cafe.load", "…"));
-      $(".cafe-b span", w).textContent = plain(tr("cafe.by", ""));
-      $(".cafe-b a", w).textContent = plain(tr("cafe.ext", "Buy Me a Coffee"));
+      $(".cafe-go b", w).textContent = plain(tr("cafe.btn", "Buy us a coffee"));
+      $(".cafe-go small", w).textContent = plain(tr("cafe.ext", "Open the page in a new tab"));
+      $(".cafe-b", w).textContent = plain(tr("cafe.by", ""));
       $(".cafe-x", w).setAttribute("aria-label", plain(tr("cafe.close", "Close")));
     }
     a.addEventListener("click", function (e) {

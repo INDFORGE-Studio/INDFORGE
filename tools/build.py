@@ -1651,7 +1651,7 @@ def about():
     page("about/", "about.title", body, "about")
 
 
-LEGAL_DATE = "2026-12-22"  # last change of the legal texts: update it by hand with them
+LEGAL_DATE = "2026-12-25"  # last change of the legal texts: update it by hand with them
 
 
 def legal():

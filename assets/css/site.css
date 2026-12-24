@@ -1688,8 +1688,7 @@ html.fx-off body::before { animation: none; }
 .steam { animation: steam 2.6s ease-in-out infinite; }
 @keyframes steam { 50% { opacity: .25; transform: translateY(-1px); } }
 html.fx-off .steam { animation: none; }
-/* 520 x 840: room for Buy Me a Coffee's cookie notice (500 px wide, plus a scroll bar), its buttons uncut and the form above it */
-.cafe-w { width: min(520px, calc(100vw - 32px)); height: min(840px, calc(100dvh - 32px)); max-width: none; max-height: none; margin: auto; padding: 0; overflow: hidden;
+.cafe-w { width: min(520px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 24px); margin: auto; padding: 0; overflow: auto;
   color: var(--txt); background: var(--panel2); border: 1px solid rgba(var(--amber-rgb), .55); box-shadow: 0 30px 80px rgba(0, 0, 0, .7), 0 0 40px rgba(var(--amber-rgb), .08); }
 .cafe-w[open] { display: flex; flex-direction: column; animation: palin .16s var(--ease); }
 .cafe-w::backdrop { background: rgba(2, 3, 4, .72); }
@@ -1698,15 +1697,16 @@ html.fx-off .steam { animation: none; }
 .cafe-t p { grid-column: 1 / -1; margin: 0; padding-right: 6px; font-size: .9rem; }
 .cafe-x { width: 44px; height: 44px; padding: 0; background: none; border: 1px solid var(--line2); color: var(--hi); font: 400 24px/1 var(--f-mono); cursor: pointer; }
 .cafe-x:hover, .cafe-x:focus-visible { border-color: var(--amber); color: var(--amber); }
-.cafe-f { flex: 1 1 auto; min-height: 0; display: grid; }
-.cafe-f > * { grid-area: 1 / 1; }
-.cafe-f p { place-self: center; margin: 0; font: 400 13px var(--f-mono); color: var(--mute); }
-.cafe-f iframe { width: 100%; height: 100%; border: 0; background: #fff; opacity: 0; transition: opacity .2s; }
-.cafe-f iframe.on { opacity: 1; }
-.cafe-b { flex: none; margin: 0; padding: 8px 16px 10px; border-top: 1px solid var(--line2); font-size: .8rem; color: var(--mute); }
-.cafe-b a { display: inline-block; padding: 4px 0; }
-@media (max-width: 640px) { .cafe-w { width: 100vw; height: 100dvh; border: 0; } }
-@media (max-height: 520px) { .cafe-w { width: min(640px, 100vw); height: 100dvh; } .cafe-t { padding: 4px 6px 4px 16px; } .cafe-t p { display: none; } .cafe-b { padding: 2px 16px; } .cafe-b span { display: none; } }
+/* the coffee yellow stays the same in every style of the site */
+.cafe-f { flex: none; padding: 20px 16px; }
+.cafe-go { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 2px 14px; padding: 16px 14px; text-align: center; text-decoration: none; color: #161003; background: #ffb000; border: 2px solid #ffb000; }
+.cafe-go .ico { width: 30px; height: 30px; }
+.cafe-go b { font: 700 1.25rem/1.2 var(--f-mono); color: inherit; }
+.cafe-go small { grid-column: 1 / -1; font-size: .85rem; }
+.cafe-go:hover { color: #161003; background: #ffc64d; border-color: #ffc64d; }
+.cafe-go:focus-visible { outline: 3px solid var(--hi); outline-offset: 3px; }
+.cafe-b { flex: none; margin: 0; padding: 10px 16px 12px; border-top: 1px solid var(--line2); font-size: .8rem; color: var(--mute); }
+@media (max-height: 420px) { .cafe-f { padding: 10px 16px; } .cafe-go { padding: 8px 14px; } }
 @media print {
   .hfx { display: none; }
   body::after, .hud, .foot, .copy, .totop { display: none !important; }

@@ -926,10 +926,9 @@
   "cafe.btn": "Offrir un café",
   "cafe.h": "Ravitaillement en café",
   "cafe.p": "Un immense merci pour ton soutien : cela permet de financer le serveur de jeu, ce qui profite à tout le monde. RESPECT pour ça !",
-  "cafe.by": "Don libre, sans aucun avantage en jeu. Fenêtre fournie par Buy Me a Coffee, qui gère le paiement.",
+  "cafe.by": "Don libre, sans aucun avantage en jeu. Buy Me a Coffee gère le paiement sur sa propre page.",
   "cafe.ext": "Ouvrir la page dans un nouvel onglet",
   "cafe.close": "Fermer",
-  "cafe.load": "Ouverture du canal…",
   "legal.title": "Mentions légales",
   "legal.kicker": "Règles d'engagement",
   "legal.h1": "Mentions légales",
@@ -972,7 +971,7 @@
     "<b>GitHub (hébergeur).</b> GitHub enregistre l'adresse IP des visiteurs pour des raisons de sécurité. Voir la <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">politique de confidentialité de GitHub</a>.",
     "<b>Google Fonts.</b> Les polices viennent des serveurs de Google, qui reçoivent donc votre adresse IP. Voir les <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">règles de confidentialité de Google</a>.",
     "<b>État du serveur de test.</b> Sur l'accueil, votre navigateur demande à <a href=\"https://gamemonitoring.net\" target=\"_blank\" rel=\"noopener noreferrer\">gamemonitoring.net</a> si le serveur est en ligne. Ce service voit votre adresse IP ; aucun cookie ne lui est envoyé.",
-    "<b>Buy Me a Coffee.</b> Rien ne lui est envoyé tant que vous ne cliquez pas sur le bouton café. Sa fenêtre vous demande ensuite votre choix pour ses propres cookies. Voir sa <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">politique de confidentialité</a>."
+    "<b>Buy Me a Coffee.</b> Rien ne lui est envoyé tant que vous n'ouvrez pas sa page, dans un nouvel onglet. Cette page vous demande ensuite votre choix pour ses propres cookies. Voir sa <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">politique de confidentialité</a>."
   ],
   "legal.right": "Vous avez des droits sur vos données personnelles (accès, rectification, effacement, opposition). Pour les données détenues par ces services, adressez-vous directement à eux. En France, vous pouvez aussi déposer une plainte auprès de la <a href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">CNIL</a>.",
   "legal.resp_h": "Responsabilité",

@@ -926,10 +926,9 @@
   "cafe.btn": "Postaw nam kawę",
   "cafe.h": "Dostawa kawy",
   "cafe.p": "Ogromne dzięki za Twoje wsparcie: pomaga opłacić serwer gry, z czego korzystają wszyscy. SZACUNEK za to!",
-  "cafe.by": "Dobrowolny datek, bez żadnych korzyści w grze. Okno serwisu Buy Me a Coffee, który obsługuje płatność.",
+  "cafe.by": "Dobrowolny datek, bez żadnych korzyści w grze. Buy Me a Coffee obsługuje płatność na własnej stronie.",
   "cafe.ext": "Otwórz stronę w nowej karcie",
   "cafe.close": "Zamknij",
-  "cafe.load": "Otwieranie kanału…",
   "legal.title": "Nota prawna",
   "legal.kicker": "Zasady użycia siły",
   "legal.h1": "Nota prawna",
@@ -972,7 +971,7 @@
     "<b>GitHub (hosting).</b> GitHub zapisuje adresy IP odwiedzających ze względów bezpieczeństwa. Zobacz <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">politykę prywatności GitHub</a>.",
     "<b>Google Fonts.</b> Czcionki pochodzą z serwerów Google, które otrzymują więc Twój adres IP. Zobacz <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">politykę prywatności Google</a>.",
     "<b>Stan serwera testowego.</b> Na stronie głównej przeglądarka pyta <a href=\"https://gamemonitoring.net\" target=\"_blank\" rel=\"noopener noreferrer\">gamemonitoring.net</a>, czy serwer jest online. Ta usługa widzi Twój adres IP; nie wysyłamy do niej żadnych plików cookie.",
-    "<b>Buy Me a Coffee.</b> Nic nie jest tam wysyłane, dopóki nie klikniesz przycisku kawy. Okno serwisu zapyta wtedy o Twój wybór w sprawie jego własnych plików cookie. Zobacz jego <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">politykę prywatności</a>."
+    "<b>Buy Me a Coffee.</b> Nic nie jest tam wysyłane, dopóki nie otworzysz strony serwisu w nowej karcie. Ta strona zapyta wtedy o Twój wybór w sprawie własnych plików cookie. Zobacz jego <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">politykę prywatności</a>."
   ],
   "legal.right": "Masz prawa do swoich danych osobowych (dostęp, sprostowanie, usunięcie, sprzeciw). W sprawie danych przechowywanych przez te usługi zwróć się bezpośrednio do nich. We Francji możesz też złożyć skargę do <a href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">CNIL</a>.",
   "legal.resp_h": "Odpowiedzialność",
