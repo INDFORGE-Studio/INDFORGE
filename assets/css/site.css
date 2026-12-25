@@ -1678,7 +1678,7 @@ html.fx-off body::before { animation: none; }
 .srv-w[style] .srv-name { min-width: calc(var(--nm) * (1ch + .06em) + 20px); text-align: center; }
 @media (max-width: 560px) { .srv-w[style] .srv-name { min-width: min(100%, calc(var(--nm) * (1ch + .06em) + 20px)); } }
 @media (max-width: 400px) { .srv-w[style] .srv-name { padding-inline: 4px; font-size: 12.5px; letter-spacing: .01em; } }
-@media (min-width: 1100px) and (max-height: 700px) { .srv { padding-block: 6px; } .srv-w + .srv-w .srv { margin-top: 5px; } .home-news { padding-block: 16px; } }
+@media (min-width: 1100px) and (max-height: 700px) { .srv { padding-block: 6px; } .srv-w + .srv-w .srv { margin-top: 5px; } .home-news { padding-block: 12px; } .home-news .kicker { margin-bottom: 6px; } }
 @media (max-width: 340px) { .srv-w[style] .srv-name { font-size: 12px; letter-spacing: 0; } }
 /* coffee (home, server strip): a plain link to the support page; site.js opens its window over the site instead */
 .srv-r { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
