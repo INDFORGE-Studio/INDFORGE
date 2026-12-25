@@ -487,7 +487,7 @@
     live.innerHTML = '<span class="srv-cnt" aria-hidden="true"><b></b><i>/</i><b></b></span>' +
       '<span class="srv-slots" aria-hidden="true"></span><span class="srv-age"></span><span class="srv-sr"></span>';
     var mid = $(".srv-mid", box); mid.insertBefore(live, $(".srv-meta", mid));
-    var meta = $(".srv-meta", mid);
+    var meta = $(".srv-meta", mid), META = meta ? meta.innerHTML : ""; // the page's own text
     var lbl = $(".srv-k", box);
     var cnt = $$(".srv-cnt b", live), slots = $(".srv-slots", live), age = $(".srv-age", live), sr = $(".srv-sr", live);
 
@@ -500,9 +500,9 @@
     function render(d) {
       var since = d ? Math.max(0, (Date.now() - d.at) / 1000) : 0, old = d ? d.age + since : 0; // since our reading, since the server's message
       var known = d && d.known && (OWN ? since < SILENT && old < 172800 : old < 1800), on = known && d.up && (!OWN || old <= SILENT);
-      if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", meta.textContent, SLOTS); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
+      if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", META, SLOTS); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
       box.classList.toggle("srv-on", on); box.classList.toggle("srv-off", !on);
-      if (meta) say(meta, on ? "srv.meta_live" : "srv.meta", meta.textContent, SLOTS); // the counter already gives the slots
+      if (meta) say(meta, on ? "srv.meta_live" : "srv.meta", on ? "Everon · no password" : META, SLOTS); // the counter already gives the slots; English texts may come later
       if (lbl) say(lbl, "srv.h_live", "Server"); // the badge says the rest
       say(st, on ? "srv.on" : "srv.off", on ? "ON-LINE" : "OFF-LINE"); st.hidden = false;
       if (!on) { live.hidden = true; prevN = -1; return; }
