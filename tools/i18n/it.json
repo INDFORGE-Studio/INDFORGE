@@ -417,6 +417,7 @@
     "<b>Dottrina IA.</b> Disciplina di fuoco, ritirata tattica, distanze di ingaggio basate su postura, movimento, meteo e notte.",
     "<b>Elicottero d'attacco nemico:</b> un Mi-8 armato con il suo equipaggio pattuglia vicino al gruppo di giocatori più numeroso, uno alla volta.",
     "<b>Raid in elicottero del QG nemico</b> solo su informazioni: lancio con paracadute o atterraggio d'assalto, poi la squadra ti dà la caccia.",
+    "<b>Convogli di rifornimento nemici:</b> un veicolo armato e uno o due camion carichi sulle strade tra le basi nemiche, un solo convoglio alla volta. Tendi un'imboscata o ruba un camion: i suoi rifornimenti sono tuoi.",
     "<b>Mortai nemici</b> con osservatori avanzati, balistica reale e gioco di controbatteria.",
     "<b>Squadre cecchino Overwatch</b>: un cecchino Spetsnaz con osservatore, o da solo.",
     "<b>Guerra dei droni.</b> Droni nemici da cui puoi nasconderti (postura, vegetazione), jammer, droni conservati negli equipaggiamenti salvati.",
@@ -433,6 +434,9 @@
     "<b>Guarnigioni</b> negli edifici di Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versione 2.7.0, convogli di rifornimento nemici:</b> un veicolo armato e uno o due camion carichi percorrono le strade da una base nemica a un'altra. Tendi loro un'imboscata, oppure ruba un camion e porta a casa i suoi 1200 rifornimenti.",
+    "<b>Mantengono la colonna:</b> aprono i cancelli lungo la strada, si aspettano e cambiano base quando cade quella di destinazione. Nessuno parte a meno di 1000 m dalla tua base principale.",
+    "<b>Amministratori di server, 2.7.0:</b> stessa lista delle mod della 2.6.0. Due nuovi file di impostazioni, <code>INDFORGE_SupplyConvoy</code> e <code>INDFORGE_ServerStatus</code>, e il comando <code>#convoy</code>. Dettagli nel changelog della build, più sotto.",
     "<b>Versione 2.6.0, il nostro paracadute:</b> INDFORGE - Parachute è incluso nella missione. Prendi un mini-zaino dall'arsenale, mettilo nel tuo zaino e lanciati da dove vuoi.",
     "<b>I paracadutisti nemici</b> si lanciano ora con la stessa vela: si dirigono, frenano prima di toccare terra e atterrano ciascuno sul proprio punto libero.",
     "<b>Lo zaino radio FILBE è ora la radio di rientro:</b> contiene quanto un FILBE normale, ha 15 km di portata e conserva il suo contenuto, indossato, a terra o schierato.",
@@ -460,7 +464,7 @@
     "<b>Amministratori di server:</b> la lista delle mod è cambiata, prendi il blocco completo qui sotto. Enhanced Compositions 1.2.0 è obbligatoria."
   ],
   "m.conflict-pve.admin": [
-    "I nostri sistemi si impostano nei file <code>$profile:INDFORGE_*/config.json</code>: dottrina dell'IA, QG nemico, elicottero d'attacco, raid in elicottero, mortai, cattura del generatore, dimensione dei cacciatori, vista dei droni, targhette dei nomi, camion di pattuglia, pala, rapporto di sessione e altro. La console admin elenca ogni chiave con il suo testo di aiuto.",
+    "I nostri sistemi si impostano nei file <code>$profile:INDFORGE_*/config.json</code>: dottrina dell'IA, QG nemico, elicottero d'attacco, raid in elicottero, mortai, cattura del generatore, dimensione dei cacciatori, vista dei droni, targhette dei nomi, camion di pattuglia, convogli di rifornimento, pala, rapporto di sessione e altro. La console admin elenca ogni chiave con il suo testo di aiuto.",
     "I sistemi di terzi mantengono i propri file: <code>$profile:CET/CETConfig.json</code> (cacciatori), <code>$profile:EnhancedCompositions/Garrison.json</code> (guarnigioni, da attivare).",
     "Il server esegue la versione pubblicata sul Workshop: un aggiornamento arriva solo dopo la ripubblicazione."
   ],
@@ -519,7 +523,7 @@
     "<b>Meno dipendenze:</b> Thomoskis Modernised FIA e AWM - Summer Version non sono più necessarie.",
     "<b>Lista delle dipendenze sul Workshop ripristinata.</b>"
   ],
-  "m.forest.new_note": "Le novità di Conflict PvE in questa lista sono arrivate con la sua versione 2.1.0. Quelle di Conflict PvE dalla 2.2 alla 2.6 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
+  "m.forest.new_note": "Le novità di Conflict PvE in questa lista sono arrivate con la sua versione 2.1.0. Quelle di Conflict PvE dalla 2.2 alla 2.7 raggiungono Forest allo stesso modo, tramite la sua dipendenza. Su Belleau Wood non sono ancora state verificate in gioco, meteo e QG nemico compresi.",
   "m.forest.admin": [
     "Stessi file di profilo server di Conflict PvE: le impostazioni e i comandi della console admin valgono anche qui.",
     "Imposta <code>game.scenarioId</code> sull'ID scenario indicato sopra e usa il blocco mod completo qui sotto: Forest, Conflict PvE e le sue dipendenze, Belleau Wood e le due mod ferroviarie."
@@ -1091,8 +1095,11 @@
   ],
   "log.later": "Questa lista è quella del build. La lista da usare oggi, per {m} {v}, è nella sezione Dipendenze. Aggiunte da allora: {a}; rimosse: {r}.",
   "cmd.paradrop": "Raid in elicottero del QG nemico: status (raid in corso, uomini usciti, atterrati o persi), on, off (nessun nuovo raid), clear (termina i raid in corso e ne rimuove subito elicotteri e uomini), oppure here: un raid sulla posizione dell'admin, per i test. Facoltativi: un nome di elicottero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) e para (lancio con paracadute) o land (atterraggio d'assalto).",
+  "cmd.convoy": "Convogli di rifornimento nemici: status (il convoglio in strada, o il tempo prima del prossimo), now (ne invia subito uno, su un percorso che passa vicino all'admin se ce n'è uno), stop (conclude quello in strada; il successivo arriverà comunque).",
   "cfg.attackheli": "Nuovo in Conflict PvE 2.3.0: l'elicottero d'attacco nemico, che sostituisce le ondate di MBS. Quando arriva, dove pattuglia, il suo equipaggio, il suo volo e il suo relitto. Letto una volta a ogni avvio del server.",
   "cfg.paradrop": "Nuovo in Conflict PvE 2.3.0: i raid in elicottero del QG nemico, con paracadute o con atterraggio d'assalto. Dalla 2.6.0, i paracadutisti si lanciano con la vela di INDFORGE - Parachute. La dimensione e la tenuta della squadra si impostano in <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando admin: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.supplyconvoy": "Nuovo in Conflict PvE 2.7.0: i convogli di rifornimento nemici. Letto a ogni inizio di sessione. Comando admin: <code>#convoy status | now | stop</code>.",
+  "cfg.serverstatus": "Nuovo in Conflict PvE 2.7.0, disattivato per impostazione predefinita. Per gli admin che hanno un proprio relay di stato: un server dedicato gli comunica ogni minuto se è aperto, i suoi giocatori e i suoi posti. Non viene inviato altro. Questa cartella contiene la vostra chiave: tenetela privata.",
   "intel.heli": "Elicotteri nemici",
   "m.rcd-wcs.new": [
     "<b>Versione 1.0.6, Game Master:</b> il Disturbatore di droni costruibile mostra ora l'emblema della fazione US sulla sua scheda, come gli altri edifici della base US.",

@@ -417,6 +417,7 @@
     "<b>AI doctrine.</b> Fire discipline, tactical withdrawal, engagement ranges based on posture, movement, weather and night.",
     "<b>Enemy attack helicopter:</b> an armed Mi-8 with its crew patrols near the biggest group of players, one at a time.",
     "<b>Enemy HQ helicopter raids</b> on intelligence only: parachute jump or assault landing, then the team hunts you.",
+    "<b>Enemy supply convoys:</b> an armed vehicle and one or two loaded trucks on the roads between enemy bases, one convoy at a time. Ambush them or steal a truck: its supplies are yours.",
     "<b>Enemy mortars</b> with forward observers, real ballistics and counter-battery play.",
     "<b>Overwatch</b> sniper teams: a Spetsnaz sniper with a spotter, or alone.",
     "<b>Drone warfare.</b> Enemy drones you can hide from (posture, foliage), jammers, drones kept in saved loadouts.",
@@ -433,6 +434,9 @@
     "<b>Garrisons</b> in Enhanced Compositions buildings."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.7.0, enemy supply convoys:</b> an armed vehicle and one or two loaded trucks drive the roads from one enemy base to another. Ambush them, or steal a truck and bring its 1200 supplies home.",
+    "<b>They hold their column:</b> they open the gates on their way, wait for each other, and turn to another base when the one they drive to falls. None ever starts within 1000 m of your main base.",
+    "<b>Server admins, 2.7.0:</b> same mod list as 2.6.0. Two new settings files, <code>INDFORGE_SupplyConvoy</code> and <code>INDFORGE_ServerStatus</code>, and the <code>#convoy</code> command. Details in the changelog of the build, below.",
     "<b>Version 2.6.0, our own parachute:</b> INDFORGE - Parachute comes with the mission. Take a mini-pack from the arsenal, put it in your backpack and jump from anywhere.",
     "<b>Enemy paratroopers</b> now jump under the same canopy: they steer, flare and each land on their own clear spot.",
     "<b>The FILBE radio backpack is the respawn radio:</b> it holds as much as a normal FILBE, reaches 15 km, and its content stays with it, whether worn, on the ground or deployed.",
@@ -460,7 +464,7 @@
     "<b>Server admins:</b> the mod list changed, take the full block below. Enhanced Compositions 1.2.0 is required."
   ],
   "m.conflict-pve.admin": [
-    "Our systems are set from <code>$profile:INDFORGE_*/config.json</code> files: AI doctrine, enemy HQ, attack helicopter, helicopter raids, mortars, generator capture, hunter size, drone sight, name tags, patrol trucks, shovel, session report, and more. The admin console lists every key with its help text.",
+    "Our systems are set from <code>$profile:INDFORGE_*/config.json</code> files: AI doctrine, enemy HQ, attack helicopter, helicopter raids, mortars, generator capture, hunter size, drone sight, name tags, patrol trucks, supply convoys, shovel, session report, and more. The admin console lists every key with its help text.",
     "Third-party systems keep their own files: <code>$profile:CET/CETConfig.json</code> (hunters), <code>$profile:EnhancedCompositions/Garrison.json</code> (garrisons, to switch on).",
     "The server runs the version published on the Workshop: an update arrives only after it is republished."
   ],
@@ -519,7 +523,7 @@
     "<b>Fewer dependencies:</b> Thomoskis Modernised FIA and AWM - Summer Version are no longer required.",
     "<b>Workshop dependency list restored.</b>"
   ],
-  "m.forest.new_note": "The Conflict PvE changes in this list came with its version 2.1.0. Those of Conflict PvE 2.2 to 2.6 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
+  "m.forest.new_note": "The Conflict PvE changes in this list came with its version 2.1.0. Those of Conflict PvE 2.2 to 2.7 reach Forest the same way, through its dependency. On Belleau Wood they have not been checked in game yet, weather and enemy HQ included.",
   "m.forest.admin": [
     "Same server profile files as Conflict PvE: the settings and commands of the admin console apply here too.",
     "Set <code>game.scenarioId</code> to the scenario ID above and use the full mods block below: Forest, Conflict PvE and its dependencies, Belleau Wood and the two railway mods."
@@ -1091,8 +1095,11 @@
   ],
   "log.later": "This list is the one of the build. The list to use today, for {m} {v}, is in the Dependencies section. Added since: {a}; removed: {r}.",
   "cmd.paradrop": "Helicopter raids of the enemy HQ: status (raids under way, men out, landed or lost), on, off (no new raid), clear (ends the raids under way and removes their helicopters and men at once), or here: a raid on the admin's own position, for tests. Optional: a helicopter name (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), and para (parachute jump) or land (assault landing).",
+  "cmd.convoy": "Enemy supply convoys: status (the convoy on the road, or the time before the next one), now (sends one at once, by a route that passes near the admin when there is one), stop (ends the one on the road; the next will still come).",
   "cfg.attackheli": "New in Conflict PvE 2.3.0: the enemy attack helicopter, which replaces the MBS waves. When it comes, where it patrols, its crew, its flight and its wreck. Read once at each server start.",
   "cfg.paradrop": "New in Conflict PvE 2.3.0: the helicopter raids of the enemy HQ, by parachute or assault landing. Since 2.6.0, the paratroopers jump under the canopy of INDFORGE - Parachute. The size and the outfit of the team are set in <code>$profile:INDFORGE_HunterSize/config.json</code>. Admin command: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.supplyconvoy": "New in Conflict PvE 2.7.0: the enemy supply convoys. Read at each session start. Admin command: <code>#convoy status | now | stop</code>.",
+  "cfg.serverstatus": "New in Conflict PvE 2.7.0, off by default. For admins who run a status relay of their own: a dedicated server tells it every minute whether it is open, its players and its slots. Nothing else is sent. This folder holds your key: keep it private.",
   "intel.heli": "Enemy helicopters",
   "m.rcd-wcs.new": [
     "<b>Version 1.0.6, Game Master:</b> the buildable Drone Jammer now shows the US faction emblem on its card, like the other US base buildings.",

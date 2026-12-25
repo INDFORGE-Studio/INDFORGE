@@ -417,6 +417,7 @@
     "<b>Doctrina de la IA.</b> Disciplina de fuego, retirada táctica, alcances de combate según la postura, el movimiento, el clima y la noche.",
     "<b>Helicóptero de ataque enemigo:</b> un Mi-8 armado con su tripulación patrulla cerca del grupo más grande de jugadores, uno solo a la vez.",
     "<b>Incursiones en helicóptero del cuartel general enemigo</b>, solo con inteligencia: salto en paracaídas o aterrizaje de asalto, y luego el equipo te da caza.",
+    "<b>Convoyes de suministros enemigos:</b> un vehículo armado y uno o dos camiones cargados por las carreteras entre bases enemigas, un solo convoy a la vez. Embóscalos o roba un camión: sus suministros son tuyos.",
     "<b>Morteros enemigos</b> con observadores avanzados, balística real y juego de contrabatería.",
     "Equipos de francotiradores <b>Overwatch</b>: un francotirador Spetsnaz con observador, o en solitario.",
     "<b>Guerra de drones.</b> Drones enemigos de los que puedes ocultarte (postura, follaje), inhibidores, drones conservados en los equipamientos guardados.",
@@ -433,6 +434,9 @@
     "<b>Guarniciones</b> en los edificios de Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Versión 2.7.0, convoyes de suministros enemigos:</b> un vehículo armado y uno o dos camiones cargados recorren las carreteras de una base enemiga a otra. Tiéndeles una emboscada, o roba un camión y llévate a casa sus 1200 suministros.",
+    "<b>Mantienen la columna:</b> abren las puertas a su paso, se esperan unos a otros y cambian de base cuando cae la de destino. Ninguno sale a menos de 1000 m de tu base principal.",
+    "<b>Administradores de servidor, 2.7.0:</b> la misma lista de mods que en 2.6.0. Dos nuevos archivos de ajustes, <code>INDFORGE_SupplyConvoy</code> e <code>INDFORGE_ServerStatus</code>, y el comando <code>#convoy</code>. Detalles en el registro de cambios del build, más abajo.",
     "<b>Versión 2.6.0, nuestro propio paracaídas:</b> INDFORGE - Parachute viene con la misión. Coge una minimochila en el arsenal, métela en tu mochila y salta desde donde quieras.",
     "<b>Los paracaidistas enemigos</b> saltan ahora con la misma campana: se dirigen, frenan antes de tocar el suelo y cada uno aterriza en su propio punto despejado.",
     "<b>La mochila de radio FILBE es ahora la radio de reaparición:</b> tiene la misma capacidad que una FILBE normal, alcanza 15 km y conserva su contenido, tanto si se lleva puesta como en el suelo o desplegada.",
@@ -460,7 +464,7 @@
     "<b>Administradores de servidor:</b> la lista de mods ha cambiado, toma el bloque completo de abajo. Se requiere Enhanced Compositions 1.2.0."
   ],
   "m.conflict-pve.admin": [
-    "Nuestros sistemas se ajustan en archivos <code>$profile:INDFORGE_*/config.json</code>: doctrina de la IA, cuartel general enemigo, helicóptero de ataque, incursiones en helicóptero, morteros, captura de generador, tamaño de los grupos de cazadores, visión de los drones, etiquetas de nombre, camiones de patrulla, pala, informe de sesión y más. La consola de admin muestra cada clave con su texto de ayuda.",
+    "Nuestros sistemas se ajustan en archivos <code>$profile:INDFORGE_*/config.json</code>: doctrina de la IA, cuartel general enemigo, helicóptero de ataque, incursiones en helicóptero, morteros, captura de generador, tamaño de los grupos de cazadores, visión de los drones, etiquetas de nombre, camiones de patrulla, convoyes de suministros, pala, informe de sesión y más. La consola de admin muestra cada clave con su texto de ayuda.",
     "Los sistemas de terceros conservan sus propios archivos: <code>$profile:CET/CETConfig.json</code> (cazadores), <code>$profile:EnhancedCompositions/Garrison.json</code> (guarniciones, por activar).",
     "El servidor ejecuta la versión publicada en el Workshop: una actualización llega solo después de republicarse."
   ],
@@ -519,7 +523,7 @@
     "<b>Menos dependencias:</b> Thomoskis Modernised FIA y AWM - Summer Version ya no son necesarios.",
     "<b>Lista de dependencias del Workshop restablecida.</b>"
   ],
-  "m.forest.new_note": "Los cambios de Conflict PvE de esta lista llegaron con su versión 2.1.0. Los de Conflict PvE 2.2 a 2.6 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
+  "m.forest.new_note": "Los cambios de Conflict PvE de esta lista llegaron con su versión 2.1.0. Los de Conflict PvE 2.2 a 2.7 llegan a Forest de la misma forma, a través de su dependencia. En Belleau Wood aún no se han comprobado en el juego, clima y cuartel general enemigo incluidos.",
   "m.forest.admin": [
     "Mismos archivos de perfil de servidor que Conflict PvE: los ajustes y comandos de la consola de admin se aplican también aquí.",
     "Pon en <code>game.scenarioId</code> el ID de escenario indicado arriba y usa el bloque de mods completo de abajo: Forest, Conflict PvE y sus dependencias, Belleau Wood y los dos mods de ferrocarril."
@@ -1091,8 +1095,11 @@
   ],
   "log.later": "Esta lista es la del build. La lista que hay que usar hoy, para {m} {v}, está en la sección Dependencias. Añadidos desde entonces: {a}; retirados: {r}.",
   "cmd.paradrop": "Incursiones en helicóptero del cuartel general enemigo: status (incursiones en curso, hombres fuera, en tierra o perdidos), on, off (ninguna incursión nueva), clear (termina las incursiones en curso y retira al instante sus helicópteros y sus hombres), o here: una incursión sobre la propia posición del admin, para pruebas. Opcional: un nombre de helicóptero (Mi8MT, Mi8MTT_Black, MH6M_OPFOR), y para (salto en paracaídas) o land (aterrizaje de asalto).",
+  "cmd.convoy": "Convoyes de suministros enemigos: status (el convoy en la carretera, o el tiempo hasta el siguiente), now (envía uno de inmediato, por una ruta que pase cerca del admin si la hay), stop (termina el que está en la carretera; el siguiente vendrá igualmente).",
   "cfg.attackheli": "Nuevo en Conflict PvE 2.3.0: el helicóptero de ataque enemigo, que sustituye a las oleadas de MBS. Cuándo viene, dónde patrulla, su tripulación, su vuelo y sus restos. Se lee una vez en cada arranque del servidor.",
   "cfg.paradrop": "Nuevo en Conflict PvE 2.3.0: las incursiones en helicóptero del cuartel general enemigo, en paracaídas o con aterrizaje de asalto. Desde la 2.6.0, los paracaidistas saltan con la campana de INDFORGE - Parachute. El tamaño y el uniforme del equipo se ajustan en <code>$profile:INDFORGE_HunterSize/config.json</code>. Comando de administración: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.supplyconvoy": "Nuevo en Conflict PvE 2.7.0: los convoyes de suministros enemigos. Se lee al inicio de cada sesión. Comando de administración: <code>#convoy status | now | stop</code>.",
+  "cfg.serverstatus": "Nuevo en Conflict PvE 2.7.0, desactivado por defecto. Para administradores con su propio relé de estado: un servidor dedicado le comunica cada minuto si está abierto, sus jugadores y sus plazas. No se envía nada más. Esta carpeta contiene vuestra clave: mantenedla en privado.",
   "intel.heli": "Helicópteros enemigos",
   "m.rcd-wcs.new": [
     "<b>Versión 1.0.6, Game Master:</b> el Inhibidor de drones construible muestra ahora el emblema de la facción US en su ficha, como los demás edificios de base US.",

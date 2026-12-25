@@ -417,6 +417,7 @@
     "<b>Doktryna AI.</b> Dyscyplina ognia, wycofanie taktyczne, zasięgi walki zależne od postawy, ruchu, pogody i nocy.",
     "<b>Wrogi śmigłowiec szturmowy:</b> uzbrojony Mi-8 z załogą patroluje w pobliżu największej grupy graczy, jeden naraz.",
     "<b>Rajdy śmigłowcowe dowództwa wroga</b> tylko na podstawie wywiadu: skok ze spadochronem lub lądowanie szturmowe, a potem zespół na ciebie poluje.",
+    "<b>Wrogie konwoje zaopatrzeniowe:</b> uzbrojony pojazd i jedna lub dwie załadowane ciężarówki na drogach między bazami wroga, jeden konwój naraz. Urządź zasadzkę lub ukradnij ciężarówkę: jej zaopatrzenie jest twoje.",
     "<b>Moździerze wroga</b> z wysuniętymi obserwatorami, prawdziwą balistyką i walką kontrbateryjną.",
     "Zespoły snajperskie <b>Overwatch</b>: snajper Spetsnaz z obserwatorem lub sam.",
     "<b>Wojna dronów.</b> Drony wroga, przed którymi można się ukryć (postawa, listowie), zakłócacze, drony przechowywane w zapisanych zestawach.",
@@ -433,6 +434,9 @@
     "<b>Garnizony</b> w budynkach Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Wersja 2.7.0, wrogie konwoje zaopatrzeniowe:</b> uzbrojony pojazd i jedna lub dwie załadowane ciężarówki jeżdżą drogami z jednej bazy wroga do drugiej. Urządź zasadzkę albo ukradnij ciężarówkę i przywieź jej 1200 zaopatrzenia do domu.",
+    "<b>Trzymają kolumnę:</b> otwierają bramy na swojej drodze, czekają na siebie i skręcają do innej bazy, gdy ta docelowa upadnie. Żaden nie wyrusza bliżej niż 1000 m od waszej głównej bazy.",
+    "<b>Administratorzy serwerów, 2.7.0:</b> ta sama lista modów co w 2.6.0. Dwa nowe pliki ustawień, <code>INDFORGE_SupplyConvoy</code> i <code>INDFORGE_ServerStatus</code>, oraz polecenie <code>#convoy</code>. Szczegóły w liście zmian buildu poniżej.",
     "<b>Wersja 2.6.0, nasz własny spadochron:</b> INDFORGE - Parachute jest częścią misji. Weź miniplecak z arsenału, włóż go do plecaka i skacz, skąd chcesz.",
     "<b>Wrodzy spadochroniarze</b> skaczą teraz pod taką samą czaszą: sterują nią, hamują przed przyziemieniem i każdy ląduje we własnym wolnym miejscu.",
     "<b>Plecak radiowy FILBE to teraz radiostacja odradzania:</b> mieści tyle co zwykły FILBE, ma 15 km zasięgu i zachowuje zawartość, gdy jest noszony, leży na ziemi lub jest rozstawiony.",
@@ -460,7 +464,7 @@
     "<b>Administratorzy serwerów:</b> lista modów się zmieniła, weź cały blok poniżej. Wymagane jest Enhanced Compositions 1.2.0."
   ],
   "m.conflict-pve.admin": [
-    "Nasze systemy ustawia się w plikach <code>$profile:INDFORGE_*/config.json</code>: doktryna AI, dowództwo wroga, śmigłowiec szturmowy, rajdy śmigłowcowe, moździerze, przejęcie generatora, wielkość łowców, widoczność dronów, znaczniki nazw, ciężarówki patrolowe, łopata, raport sesji i więcej. Konsola admina wymienia każdy klucz z tekstem pomocy.",
+    "Nasze systemy ustawia się w plikach <code>$profile:INDFORGE_*/config.json</code>: doktryna AI, dowództwo wroga, śmigłowiec szturmowy, rajdy śmigłowcowe, moździerze, przejęcie generatora, wielkość łowców, widoczność dronów, znaczniki nazw, ciężarówki patrolowe, konwoje zaopatrzeniowe, łopata, raport sesji i więcej. Konsola admina wymienia każdy klucz z tekstem pomocy.",
     "Systemy innych autorów mają własne pliki: <code>$profile:CET/CETConfig.json</code> (łowcy), <code>$profile:EnhancedCompositions/Garrison.json</code> (garnizony, do włączenia).",
     "Serwer uruchamia wersję opublikowaną w Workshop: aktualizacja dociera dopiero po ponownej publikacji."
   ],
@@ -519,7 +523,7 @@
     "<b>Mniej zależności:</b> Thomoskis Modernised FIA i AWM - Summer Version nie są już wymagane.",
     "<b>Przywrócona lista zależności w Workshop.</b>"
   ],
-  "m.forest.new_note": "Nowości Conflict PvE z tej listy przyszły z jego wersją 2.1.0. Zmiany z Conflict PvE od 2.2 do 2.6 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
+  "m.forest.new_note": "Nowości Conflict PvE z tej listy przyszły z jego wersją 2.1.0. Zmiany z Conflict PvE od 2.2 do 2.7 trafiają do Forest w ten sam sposób, przez jego zależność. Na Belleau Wood nie zostały jeszcze sprawdzone w grze, łącznie z pogodą i dowództwem wroga.",
   "m.forest.admin": [
     "Te same pliki profilu serwera co w Conflict PvE: ustawienia i komendy konsoli admina obowiązują także tutaj.",
     "Ustaw <code>game.scenarioId</code> na ID scenariusza podane wyżej i użyj pełnego bloku modów poniżej: Forest, Conflict PvE wraz z zależnościami, Belleau Wood i dwa mody kolejowe."
@@ -1091,8 +1095,11 @@
   ],
   "log.later": "Ta lista pochodzi z buildu. Lista, której należy używać dzisiaj dla {m} {v}, znajduje się w sekcji Zależności. Od tego czasu dodano: {a}; usunięto: {r}.",
   "cmd.paradrop": "Rajdy śmigłowcowe dowództwa wroga: status (trwające rajdy, żołnierze, którzy wysiedli, wylądowali lub przepadli), on, off (żadnego nowego rajdu), clear (kończy trwające rajdy i od razu usuwa ich śmigłowce i żołnierzy) lub here: rajd na pozycję admina, do testów. Opcjonalnie: nazwa śmigłowca (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) oraz para (skok ze spadochronem) lub land (lądowanie szturmowe).",
+  "cmd.convoy": "Wrogie konwoje zaopatrzeniowe: status (konwój w drodze albo czas do następnego), now (wysyła konwój od razu, trasą przebiegającą blisko admina, jeśli taka jest), stop (kończy ten, który jest w drodze; następny i tak przyjedzie).",
   "cfg.attackheli": "Nowość w Conflict PvE 2.3.0: wrogi śmigłowiec szturmowy, który zastępuje fale MBS. Kiedy przylatuje, gdzie patroluje, jego załoga, lot i wrak. Odczytywany raz przy każdym starcie serwera.",
   "cfg.paradrop": "Nowość w Conflict PvE 2.3.0: rajdy śmigłowcowe dowództwa wroga, na spadochronach lub z lądowaniem szturmowym. Od wersji 2.6.0 spadochroniarze skaczą pod czaszą z INDFORGE - Parachute. Wielkość i wyposażenie zespołu ustawia się w <code>$profile:INDFORGE_HunterSize/config.json</code>. Polecenie admina: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.supplyconvoy": "Nowość w Conflict PvE 2.7.0: wrogie konwoje zaopatrzeniowe. Odczytywane na początku każdej sesji. Polecenie admina: <code>#convoy status | now | stop</code>.",
+  "cfg.serverstatus": "Nowość w Conflict PvE 2.7.0, domyślnie wyłączone. Dla adminów z własnym przekaźnikiem stanu: serwer dedykowany co minutę podaje mu, czy jest otwarty, liczbę graczy i miejsc. Nic więcej nie jest wysyłane. Ten folder zawiera wasz klucz: zachowajcie go w tajemnicy.",
   "intel.heli": "Wrogie śmigłowce",
   "m.rcd-wcs.new": [
     "<b>Wersja 1.0.6, Game Master:</b> Zagłuszarka dronów do zbudowania ma teraz na swojej karcie emblemat frakcji US, tak jak inne budynki bazy US.",

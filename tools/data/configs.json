@@ -4256,6 +4256,28 @@
   ]
  },
  {
+  "profile": "$profile:INDFORGE_ServerStatus/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Enabled",
+    "value": "false",
+    "help": "true: a dedicated server says every minute to the address in Url whether it is open, how many players are on it and how many slots it has. Nothing else is sent"
+   },
+   {
+    "key": "Url",
+    "value": "\"\"",
+    "help": "Address of the status relay, https:// only"
+   },
+   {
+    "key": "Key",
+    "value": "\"\"",
+    "help": "Secret of the relay, letters and digits only. It is never written in the log. Keep this folder private"
+   }
+  ]
+ },
+ {
   "profile": "$profile:INDFORGE_SessionReport/config.json",
   "mod": "conflict-pve",
   "readme": null,
@@ -4286,6 +4308,123 @@
     "key": "StumpRemovalSeconds",
     "value": "20.0",
     "help": "Seconds between the cut and the stump removal; the falling trunk despawns about 20 s after the cut"
+   }
+  ]
+ },
+ {
+  "profile": "$profile:INDFORGE_SupplyConvoy/config.json",
+  "mod": "conflict-pve",
+  "readme": null,
+  "rows": [
+   {
+    "key": "Enabled",
+    "value": "true",
+    "help": "Enemy supply convoys: one light armed vehicle and supply trucks drive from one base of the enemy to another, by road"
+   },
+   {
+    "key": "FirstDelaySeconds",
+    "value": "600",
+    "help": "Seconds from the start of the session to the first convoy"
+   },
+   {
+    "key": "IntervalMinSeconds",
+    "value": "900",
+    "help": "A new convoy leaves this long after the last one is over, at random between Min and Max. Never two convoys at once"
+   },
+   {
+    "key": "IntervalMaxSeconds",
+    "value": "1800",
+    "help": null
+   },
+   {
+    "key": "TrucksMin",
+    "value": "1",
+    "help": "Supply trucks behind the armed vehicle, at random between Min and Max (1 to 4)"
+   },
+   {
+    "key": "TrucksMax",
+    "value": "2",
+    "help": null
+   },
+   {
+    "key": "PassengersPerVehicle",
+    "value": "1",
+    "help": "Soldiers in each vehicle beside its driver and its gunner (0 to 4, as far as it has free seats outside the loaded bed)"
+   },
+   {
+    "key": "TruckSupplies",
+    "value": "1200",
+    "help": "Supplies in each truck, as far as its bed has room (1500 in the default ones). 0: empty trucks, soldiers may ride in the back"
+   },
+   {
+    "key": "RouteMinDistance",
+    "value": "1500",
+    "help": "Straight distance between the base a convoy leaves and the base it drives to, in meters"
+   },
+   {
+    "key": "RouteMaxDistance",
+    "value": "6000",
+    "help": null
+   },
+   {
+    "key": "SpawnPlayerDistance",
+    "value": "900",
+    "help": "A convoy never appears nearer than this to a player, in meters"
+   },
+   {
+    "key": "SpawnMainBaseDistance",
+    "value": "1000",
+    "help": "A convoy never appears nearer than this to the main base of the players, in meters: its air defense (MANTIS) fires at ground vehicles"
+   },
+   {
+    "key": "TowardPlayersChance",
+    "value": "0.5",
+    "help": "0 to 1. Chance that the route is picked among those that pass within TowardPlayersDistance meters of a player, when there is one; otherwise any route"
+   },
+   {
+    "key": "TowardPlayersDistance",
+    "value": "1200",
+    "help": null
+   },
+   {
+    "key": "CruiseSpeedKmh",
+    "value": "35",
+    "help": "Speed of the vehicle at the head, in km/h. The ones behind go faster or slower to keep their distance"
+   },
+   {
+    "key": "GapMeters",
+    "value": "35",
+    "help": "Distance kept between two vehicles, in meters"
+   },
+   {
+    "key": "StuckSeconds",
+    "value": "120",
+    "help": "A vehicle that has not moved for this long, with no player near, is sent on again, set back on the road when it needs it, twice at most, then is given up"
+   },
+   {
+    "key": "MaxDurationSeconds",
+    "value": "3600",
+    "help": "A convoy still on the road after this long is over, so the next one can leave"
+   },
+   {
+    "key": "CleanupPlayerDistance",
+    "value": "700",
+    "help": "A convoy that is over is removed once no player is nearer than this, in meters. A vehicle the players took stays theirs"
+   },
+   {
+    "key": "AbandonedSeconds",
+    "value": "900",
+    "help": "A vehicle that drops out of its convoy (shot to a stop, driver killed, stuck for good) stays at least this long with its load, so players who fired from far away can reach it"
+   },
+   {
+    "key": "RespectMapBudget",
+    "value": "true",
+    "help": "true: no convoy leaves while the AI budget of the map (INDFORGE_AIBudget) has no room for its soldiers"
+   },
+   {
+    "key": "Columns",
+    "value": "{\"USSR\": {\"Escorts\": [\"{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et\"…",
+    "help": "Vehicles and soldiers per faction, picked at random: Escorts (light armed vehicle at the head), Trucks (supply trucks), Soldiers (crews)"
    }
   ]
  },

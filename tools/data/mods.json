@@ -7,10 +7,10 @@
    "title": "INDFORGE - Conflict PvE",
    "workshop": true,
    "name": "INDFORGE - Conflict PvE",
-   "version": "2.6.0",
-   "size": 427437391,
+   "version": "2.7.0",
+   "size": 478288929,
    "created": "2026-07-02",
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "game": "1.9.0.42",
    "license": "Arma Public License No Derivatives (APL-ND)",
    "author": "INDFORGE Studio",
@@ -27,6 +27,10 @@
    ],
    "unlisted": false,
    "versions": [
+    [
+     "2.7.0",
+     "2026-12-25"
+    ],
     [
      "2.6.0",
      "2026-12-24"
@@ -104,7 +108,7 @@
      "2026-11-11"
     ]
    ],
-   "changelog": "- Our own parachute is here: INDFORGE - Parachute comes with the mission. Take a mini-pack from the arsenal, put it in your backpack and jump from anywhere.\n- Enemy paratroopers now jump under the same canopy: they steer, flare and each land on their own clear spot.\n- The FILBE radio backpack is now the respawn radio: it holds as much as a normal FILBE, 15 km of range, and its content stays with it, worn, on the ground or deployed.\n- Kuka Parachute, AI Airborne and SHS Backpacks are removed. A saved loadout that used an SHS backpack only loses that backpack: pick an RHS or WCS one and save again.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
+   "changelog": "- Enemy supply convoys: an armed vehicle and one or two loaded trucks now drive the roads from one enemy base to another. Ambush them, or steal a truck and bring its 1200 supplies home.\n- They drive in column, open the gates on their way, wait for each other, and turn to another base when the one they drive to falls.\n- No convoy ever starts within 1000 m of your main base.\n\nFull changelog, server admin notes and the complete mod list:\nhttps://indforge-studio.github.io/INDFORGE/workshop/conflict-pve/",
    "scenarios": [
     "Gramps303's Everon Conflict"
    ],
@@ -841,7 +845,7 @@
    ],
    "stats": {
     "subs": 1,
-    "downloads": 457,
+    "downloads": 465,
     "rating": 100,
     "votes": 6
    }
@@ -1437,7 +1441,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 526,
+    "downloads": 529,
     "rating": 100,
     "votes": 2
    }
@@ -1482,9 +1486,9 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 7,
+    "downloads": 102,
     "rating": 100,
-    "votes": 2
+    "votes": 8
    }
   },
   {
@@ -1619,7 +1623,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 5090,
+    "downloads": 5100,
     "rating": 91,
     "votes": 23
    }
@@ -1842,7 +1846,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 4605,
+    "downloads": 4611,
     "rating": 93,
     "votes": 56
    }
@@ -2305,7 +2309,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 2188,
+    "downloads": 2189,
     "rating": 100,
     "votes": 15
    }
@@ -3117,7 +3121,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 5123,
+    "downloads": 5124,
     "rating": 96,
     "votes": 24
    }
@@ -3225,7 +3229,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 6612,
+    "downloads": 6618,
     "rating": 96,
     "votes": 46
    }
@@ -3342,7 +3346,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 2,
-    "downloads": 50177,
+    "downloads": 50203,
     "rating": 91,
     "votes": 70
    }
@@ -3573,7 +3577,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 1,
-    "downloads": 60743,
+    "downloads": 60786,
     "rating": 91,
     "votes": 47
    }
@@ -3651,7 +3655,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 6,
-    "downloads": 1026705,
+    "downloads": 1027964,
     "rating": 91,
     "votes": 23
    }
@@ -3750,7 +3754,7 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 23930,
+    "downloads": 23938,
     "rating": 90,
     "votes": 62
    }
@@ -3830,7 +3834,7 @@
    ],
    "stats": {
     "subs": 0,
-    "downloads": 4715,
+    "downloads": 4717,
     "rating": 93,
     "votes": 29
    }
@@ -3907,11 +3911,11 @@
    "scenarioIds": [],
    "stats": {
     "subs": 0,
-    "downloads": 12608,
+    "downloads": 12611,
     "rating": 100,
     "votes": 18
    }
   }
  ],
- "stats_date": "2026-12-24"
+ "stats_date": "2026-12-25"
 }

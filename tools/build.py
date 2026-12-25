@@ -106,6 +106,7 @@ COMMANDS = [
     ("#enemyhq strike glide | missile | flyby | chase | geran2 | geran4", "cmd.enemyhq_strike", "in"),
     ("#enemyhq learning [plan | ambush] [key] | reset [plan | ambush | all] | on | off\n#enemyhq learning test <plan | ambush> <arm> <key> <score>", "cmd.enemyhq_learn", "in"),
     ("#paradrop status | on | off | clear | here [profile] [para | land]", "cmd.paradrop", "in"),
+    ("#convoy status | now | stop", "cmd.convoy", "in"),
     ("#firesupport status | on | off | reload | here", "cmd.firesupport", "in"),
     ("#weather status | next [episode] | hold fog= height= rain= wind= dir= sky= | resume | cycle [stop] | ambiance [episode | stop] | off | on", "cmd.weather", "in"),
     ("#weather thundersync [on|off] | soundspeed [on|off] | rainthunder [on|off|test]", "cmd.weather_thunder", "in"),
@@ -122,7 +123,7 @@ CFG_INCOMING = set()
 CFG_NOTES = {"INDFORGE_AIBudget": "cfg.aibudget", "INDFORGE_EnemyHQ": "cfg.enemyhq", "INDFORGE_RadarTruck": "cfg.radartruck",
              "INDFORGE_AlliedHQ": "cfg.alliedhq", "INDFORGE_AmbientVehicles": "cfg.ambientvehicles",
              "INDFORGE_VehicleUnstuck": "cfg.vehicleunstuck", "INDFORGE_AttackHeli": "cfg.attackheli",
-             "INDFORGE_ParaDrop": "cfg.paradrop"}
+             "INDFORGE_ParaDrop": "cfg.paradrop", "INDFORGE_SupplyConvoy": "cfg.supplyconvoy", "INDFORGE_ServerStatus": "cfg.serverstatus"}
 
 # News sections about features merged after the current Conflict PvE Workshop release (shown as Incoming).
 # Emptied when Conflict PvE 2.1.0 shipped them all (light, plans, ambush, air, weather, night, radio).
@@ -432,11 +433,11 @@ CFG_KEYS = sum(len(f["rows"]) for f in CONFIGS)
 # one must match the dependency list shown on the page.
 BUILDS = {"conflict-pve": [("77bd6c4", "2.0.6", "2.1.0"), ("7897b5d", "2.1.0", "2.2.0"), ("bdb895f", "2.2.1", "2.3.0"),
                            ("4199544", "2.3.1", "2.3.2"), ("d03d649", "2.3.2", "2.4.0"), ("8cb344d", "2.4.0", "2.5.0"),
-                           ("7806c51", "2.5.0", "2.6.0")],
+                           ("7806c51", "2.5.0", "2.6.0"), ("6962001", "2.6.0", "2.7.0")],
           "forest": [("b2e7e63", "0.0.2", "0.0.3"), ("0a79f51", "0.0.4", "0.0.5")]}
 # Latest builds whose server mod list is no longer the page's dependency list, because a later version changed it:
 # (slug, build) -> (slug of the mod that changed the list, its version). The mods added and removed are worked out.
-LATER_LIST = {("forest", "0a79f51"): ("conflict-pve", "2.6.0")}
+LATER_LIST = {("forest", "0a79f51"): ("conflict-pve", "2.7.0")}
 # The introduction of Conflict PvE gives its number of mods: it follows the dependency list.
 for _l in SRC:
     assert " %d " % len(MODS["conflict-pve"]["deps"]) in SRC[_l]["m.conflict-pve.intro"][1], "m.conflict-pve.intro: number of mods (%s)" % _l
@@ -463,7 +464,7 @@ CREDIT_LINKS = {"enhanced-compositions": {
                   2: [("https://github.com/BohemiaInteractive/Arma-Reforger-Samples", "Arma-Reforger-Samples")],
                   5: [("https://www.bohemia.net/en/licenses/arma-public-license-nd", "APL-ND")]}}
 # Builds whose notes carry the settings-files tip for server admins (cfg_tip).
-CFG_TIP_BUILDS = {("conflict-pve", "7806c51"), ("conflict-pve", "d03d649"), ("conflict-pve", "4199544"), ("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
+CFG_TIP_BUILDS = {("conflict-pve", "6962001"), ("conflict-pve", "7806c51"), ("conflict-pve", "d03d649"), ("conflict-pve", "4199544"), ("conflict-pve", "bdb895f"), ("conflict-pve", "7897b5d"), ("forest", "b2e7e63")}
 # Mods that need RHS - Status Quo and link its EULA in their credits.
 RHS_EULA_MODS = ("conflict-pve", "forest")
 RHS_EULA = "https://docs.rhsmods.org/rhs-status-quo-user-documentation/arma-reforger/rhs-status-quo/eula"
@@ -1175,7 +1176,7 @@ def mod_page(slug):
                          '%s<blockquote class="quote-log"><p class="mono dim">v%s // %s</p>%s</blockquote>' % (
                              t("log.workshop_note", "p", "dim"), H(m["version"]), H(m["updated"]), t(log_id(m["changelog"].strip()), "div", "log-txt")), "06B" if build else "06"))
     for j, (bid, after, pub) in enumerate(older):
-        parts.append(build_sec(m, bid, after, pub, "06" + "CDEFGH"[j], latest=False))
+        parts.append(build_sec(m, bid, after, pub, "06" + chr(ord("C") + j), latest=False))
     if m["versions"]:
         lis = "".join('<li%s><span class="mono">v%s</span><span class="dim mono">%s</span>%s</li>' % (
             ' class="vlist-cur"' if j == 0 else "", H(v), H(d), ('<span class="vcur" role="img" aria-label="%s" title="%s" data-i18n-attr="aria-label=ui.current;title=ui.current">★</span>' % (H(E["ui.current"]), H(E["ui.current"]))) if j == 0 else "") for j, (v, d) in enumerate(m["versions"]))

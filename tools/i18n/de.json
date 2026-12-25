@@ -417,6 +417,7 @@
     "<b>KI-Doktrin.</b> Feuerdisziplin, taktischer Rückzug, Gefechtsreichweiten nach Haltung, Bewegung, Wetter und Nacht.",
     "<b>Feindlicher Kampfhubschrauber:</b> Eine bewaffnete Mi-8 mit Besatzung patrouilliert nahe der größten Spielergruppe, immer nur eine.",
     "<b>Luftlandeangriffe des feindlichen HQ</b> nur nach Aufklärung: Fallschirmabsprung oder Sturmlandung, dann jagt dich das Team.",
+    "<b>Feindliche Nachschubkonvois:</b> ein bewaffnetes Fahrzeug und ein oder zwei beladene Trucks auf den Straßen zwischen feindlichen Basen, immer nur ein Konvoi. Lauert ihnen auf oder stehlt einen Truck: Seine Vorräte gehören euch.",
     "<b>Feindliche Mörser</b> mit vorgeschobenen Beobachtern, echter Ballistik und Gegenbatteriefeuer.",
     "<b>Overwatch</b>-Scharfschützenteams: ein Spetsnaz-Scharfschütze mit Beobachter oder allein.",
     "<b>Drohnenkrieg.</b> Feindliche Drohnen, vor denen du dich verstecken kannst (Haltung, Bewuchs), Störsender, Drohnen in gespeicherten Loadouts.",
@@ -433,6 +434,9 @@
     "<b>Garnisonen</b> in Gebäuden von Enhanced Compositions."
   ],
   "m.conflict-pve.new": [
+    "<b>Version 2.7.0, feindliche Nachschubkonvois:</b> Ein bewaffnetes Fahrzeug und ein oder zwei beladene Trucks fahren auf der Straße von einer feindlichen Basis zur anderen. Lauert ihnen auf, oder stehlt einen Truck und bringt seine 1200 Vorräte nach Hause.",
+    "<b>Sie halten ihre Kolonne:</b> Sie öffnen Tore auf ihrem Weg, warten aufeinander und steuern eine andere Basis an, wenn ihr Ziel fällt. Keiner startet näher als 1000 m an eurer Hauptbasis.",
+    "<b>Server-Admins, 2.7.0:</b> dieselbe Mod-Liste wie 2.6.0. Zwei neue Einstellungsdateien, <code>INDFORGE_SupplyConvoy</code> und <code>INDFORGE_ServerStatus</code>, und der Befehl <code>#convoy</code>. Details im Changelog des Builds weiter unten.",
     "<b>Version 2.6.0, unser eigener Fallschirm:</b> INDFORGE - Parachute gehört jetzt zur Mission. Nimm einen Minirucksack aus dem Arsenal, steck ihn in deinen Rucksack und spring ab, wo du willst.",
     "<b>Feindliche Fallschirmjäger</b> springen jetzt mit demselben Schirm: Sie lenken, bremsen vor dem Aufsetzen ab und landen jeder auf einem eigenen freien Punkt.",
     "<b>Der FILBE-Funkrucksack ist jetzt das Respawn-Funkgerät:</b> Er fasst so viel wie ein normaler FILBE, reicht 15 km weit und behält seinen Inhalt, ob getragen, am Boden oder aufgestellt.",
@@ -460,7 +464,7 @@
     "<b>Server-Admins:</b> Die Mod-Liste hat sich geändert, nimm den vollständigen Block unten. Enhanced Compositions 1.2.0 ist erforderlich."
   ],
   "m.conflict-pve.admin": [
-    "Unsere Systeme werden über Dateien <code>$profile:INDFORGE_*/config.json</code> eingestellt: KI-Doktrin, feindliches HQ, Kampfhubschrauber, Luftlandeangriffe per Hubschrauber, Mörser, Generator-Eroberung, Jägerstärke, Drohnensicht, Namensschilder, Patrouillentrucks, Spaten, Sitzungsbericht und mehr. Die Admin-Konsole listet jeden Schlüssel mit seinem Hilfetext.",
+    "Unsere Systeme werden über Dateien <code>$profile:INDFORGE_*/config.json</code> eingestellt: KI-Doktrin, feindliches HQ, Kampfhubschrauber, Luftlandeangriffe per Hubschrauber, Mörser, Generator-Eroberung, Jägerstärke, Drohnensicht, Namensschilder, Patrouillentrucks, Nachschubkonvois, Spaten, Sitzungsbericht und mehr. Die Admin-Konsole listet jeden Schlüssel mit seinem Hilfetext.",
     "Systeme von Drittanbietern behalten ihre eigenen Dateien: <code>$profile:CET/CETConfig.json</code> (Jäger), <code>$profile:EnhancedCompositions/Garrison.json</code> (Garnisonen, zum Einschalten).",
     "Der Server führt die im Workshop veröffentlichte Version aus: Ein Update kommt erst an, wenn es neu veröffentlicht wurde."
   ],
@@ -519,7 +523,7 @@
     "<b>Weniger Abhängigkeiten:</b> Thomoskis Modernised FIA und AWM - Summer Version werden nicht mehr benötigt.",
     "<b>Abhängigkeitsliste im Workshop wiederhergestellt.</b>"
   ],
-  "m.forest.new_note": "Die Neuerungen von Conflict PvE in dieser Liste kamen mit dessen Version 2.1.0. Die von Conflict PvE 2.2 bis 2.6 gelangen auf dieselbe Weise in Forest, über seine Abhängigkeit. Auf Belleau Wood wurden sie noch nicht im Spiel geprüft, Wetter und feindliches HQ eingeschlossen.",
+  "m.forest.new_note": "Die Neuerungen von Conflict PvE in dieser Liste kamen mit dessen Version 2.1.0. Die von Conflict PvE 2.2 bis 2.7 gelangen auf dieselbe Weise in Forest, über seine Abhängigkeit. Auf Belleau Wood wurden sie noch nicht im Spiel geprüft, Wetter und feindliches HQ eingeschlossen.",
   "m.forest.admin": [
     "Dieselben Server-Profildateien wie Conflict PvE: Die Einstellungen und Befehle der Admin-Konsole gelten auch hier.",
     "Setze <code>game.scenarioId</code> auf die oben genannte Szenario-ID und nutze den kompletten Mods-Block unten: Forest, Conflict PvE samt Abhängigkeiten, Belleau Wood und die beiden Eisenbahn-Mods."
@@ -1091,8 +1095,11 @@
   ],
   "log.later": "Diese Liste ist die des Builds. Die heute für {m} {v} zu verwendende Liste steht im Abschnitt Abhängigkeiten. Seitdem hinzugefügt: {a}; entfernt: {r}.",
   "cmd.paradrop": "Luftlandeangriffe des feindlichen HQ per Hubschrauber: status (laufende Angriffe, ausgestiegene, gelandete oder verlorene Soldaten), on, off (kein neuer Angriff), clear (beendet die laufenden Angriffe und entfernt ihre Hubschrauber und Soldaten sofort) oder here: ein Angriff auf die Position des Admins, zum Testen. Optional: ein Hubschraubername (Mi8MT, Mi8MTT_Black, MH6M_OPFOR) und para (Fallschirmabsprung) oder land (Sturmlandung).",
+  "cmd.convoy": "Feindliche Nachschubkonvois: status (der Konvoi auf der Straße oder die Zeit bis zum nächsten), now (schickt sofort einen los, auf einer Route nahe am Admin, falls es eine gibt), stop (beendet den Konvoi auf der Straße; der nächste kommt trotzdem).",
   "cfg.attackheli": "Neu in Conflict PvE 2.3.0: der feindliche Kampfhubschrauber, der die MBS-Wellen ersetzt. Wann er kommt, wo er patrouilliert, seine Besatzung, sein Flug und sein Wrack. Wird einmal bei jedem Serverstart gelesen.",
   "cfg.paradrop": "Neu in Conflict PvE 2.3.0: die Luftlandeangriffe des feindlichen HQ per Hubschrauber, mit Fallschirm oder Sturmlandung. Seit 2.6.0 springen die Fallschirmjäger mit dem Schirm von INDFORGE - Parachute. Stärke und Ausrüstung des Teams werden in <code>$profile:INDFORGE_HunterSize/config.json</code> eingestellt. Admin-Befehl: <code>#paradrop status | on | off | clear | here [profile] [para | land]</code>.",
+  "cfg.supplyconvoy": "Neu in Conflict PvE 2.7.0: die feindlichen Nachschubkonvois. Wird zu jedem Sitzungsbeginn gelesen. Admin-Befehl: <code>#convoy status | now | stop</code>.",
+  "cfg.serverstatus": "Neu in Conflict PvE 2.7.0, standardmäßig aus. Für Admins mit eigenem Status-Relay: Ein dedizierter Server meldet ihm jede Minute, ob er offen ist, seine Spieler und seine Plätze. Sonst wird nichts gesendet. Dieser Ordner enthält euren Schlüssel: Haltet ihn privat.",
   "intel.heli": "Feindliche Hubschrauber",
   "m.rcd-wcs.new": [
     "<b>Version 1.0.6, Game Master:</b> Der baubare Drohnen-Störsender zeigt jetzt das Emblem der US-Fraktion auf seiner Karte, wie die anderen US-Basisgebäude.",
