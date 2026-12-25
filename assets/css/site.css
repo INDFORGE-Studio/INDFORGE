@@ -1680,6 +1680,7 @@ html.fx-off body::before { animation: none; }
 .srv2-meta { font-weight: 500; font-size: 11px; color: var(--txt2); white-space: nowrap; }
 @media (pointer: coarse) { .srv2 .srv-copy { height: 40px; } }
 @media (max-width: 560px) { .srv2 { grid-template-columns: 1fr; justify-items: center; padding: 8px 12px; } }
+@media (min-width: 1100px) and (max-height: 700px) { .srv2 { margin-top: 4px; padding-block: 1px; } }
 /* coffee (home, server strip): a plain link to the support page; site.js opens its window over the site instead */
 .srv-r { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
 .cafe { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; white-space: nowrap; text-decoration: none;

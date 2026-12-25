@@ -1257,7 +1257,7 @@ def srv_strip():
     <span class="srv-l"><span class="srv-ping" aria-hidden="true"><i></i><i></i></span>%s</span>
     <span class="srv-mid"><span class="srv-name">%s</span>%s</span>
     <span class="srv-r"><button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>%s</span>
-  </div>%s</div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
+  </div></div>%s""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
                  ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"), second)
 
 

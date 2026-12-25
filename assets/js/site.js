@@ -1357,6 +1357,23 @@
     fit();
     if ("ResizeObserver" in window) lists.forEach(function (l) { new ResizeObserver(fit).observe(l); });
     else addEventListener("resize", fit);
+    initHomeNews();
+  }
+  /* desktop: the front-page article has a fixed height; its text gives up lines, one by one, until its button is whole
+     (long language, low screen, taller server strip). The style sheet keeps the most lines allowed. */
+  function initHomeNews() {
+    var card = $(".home-news"), btn = card && $(".btn", card), p = card && $("p[data-i18n='home.featured_p']", card), tick = 0;
+    if (!btn || !p || !("ResizeObserver" in window)) return;
+    function fit() {
+      tick = 0; p.style.webkitLineClamp = p.style.display = "";
+      var n = parseInt(getComputedStyle(p).webkitLineClamp, 10); if (!n) return; // no fixed height here
+      function cut() { return btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 14; }
+      while (n > 1 && cut()) p.style.webkitLineClamp = --n;
+      if (cut()) p.style.display = "none";
+    }
+    var ro = new ResizeObserver(function () { if (!tick) tick = requestAnimationFrame(fit); });
+    [card, $("h2", card), p, btn].forEach(function (e) { ro.observe(e); });
+    fit();
   }
 
   /* ------------------------------------------------ prefetch fallback */
