@@ -443,7 +443,7 @@ for _l in SRC:
     assert " %d " % len(MODS["conflict-pve"]["deps"]) in SRC[_l]["m.conflict-pve.intro"][1], "m.conflict-pve.intro: number of mods (%s)" % _l
 # Pictures that already carry their own corner frame and a logo at the bottom left: the site adds neither its frame nor
 # its caption, which would sit on the logo on phones.
-OWN_FRAME = {"conflict-pve", "forest", "parachute"}
+OWN_FRAME = {"conflict-pve", "forest", "parachute", "rcd-wcs"}
 HUD_CAPTION = """      <span class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
       <figcaption class="mono" aria-hidden="true">IMG // %s // %s</figcaption>
 """
