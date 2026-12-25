@@ -473,6 +473,7 @@
      Public reading from gamemonitoring.net: state, players, reading time. Nothing else is kept.
      No answer, a bad answer or an old reading leaves the static strip as it is. */
   function initLive() {
+    $$(".srv2[data-until]").forEach(function (e) { if (Date.now() > Date.parse(e.getAttribute("data-until") + "T23:59:59Z")) e.remove(); }); // temporary second server
     var box = $(".srv[data-live]"); if (!box || !window.fetch || !window.JSON) return;
     var URL = "https://api.gamemonitoring.net/servers/" + encodeURIComponent(box.getAttribute("data-live"));
     var KEY = "ifg-srv", MAXAGE = 110000, last = null, busy = false, prevN = -1;
@@ -1057,7 +1058,7 @@
     });
     /* the thank-you note: with a mouse or the keyboard it follows the button (shown on it, gone off it, every time);
        on a touch screen, where nothing hovers, it opens by itself once a day, for ten seconds, and a tap closes it */
-    var note = null, box = $(".home-top"), day = new Date().toDateString();
+    var note = null, box = $(".srv-w"), day = new Date().toDateString();
     function hush() { if (note) { note.remove(); note = null; } }
     function thank(role) {
       var m = plain(tr("cafe.p", "")); if (!box || !m || note || (w && w.open)) return;

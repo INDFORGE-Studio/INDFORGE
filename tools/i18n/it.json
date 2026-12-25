@@ -916,6 +916,8 @@
   "srv.age0": "adesso",
   "srv.players_a": "Giocatori connessi: {n} su {max}",
   "srv.src": "Rilevamento pubblico: gamemonitoring.net",
+  "srv2.h": "Secondo server",
+  "srv2.meta": "temporaneo",
   "about.giants": "Avanziamo «sulle spalle dei giganti»: le nostre creazioni si basano sul lavoro di altri creatori e ne dipendono; nulla viene ripacchettato. Ma non ci fermiamo qui: alcuni dei nostri lavori sono abbastanza solidi da reggersi da soli, senza dipendere da nient'altro… In ogni caso, unire i nostri sforzi è e resterà un'avventura eccezionale ed estremamente arricchente per la nostra squadra.",
   "news.mod": "Mod interessate",
   "statusp.board": "A che punto è ogni mod",

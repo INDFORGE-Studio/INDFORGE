@@ -1237,18 +1237,28 @@ HOME_FX = """<div class="hfx" aria-hidden="true">
 # only online/offline, players and the reading time from it.
 TEST_SERVER = "[EU] ARMA UKRAINE | PvE 1pp                   Gramps303's Everon Conflict"
 LIVE_ID = 17976932
+# Second server, open for about a month (added on 2026-12-25). site.js hides its line after SECOND_UNTIL; then set
+# SECOND_SERVER to "" and build. No live state here: nothing reliable gives it.
+SECOND_SERVER = "[EU] ARMA UKRAINE | PvE 1pp [TEST]"
+SECOND_UNTIL = "2027-01-25"
 
 
 def srv_strip():
     """Home strip in place of the old action buttons: the open public test server.
     Its name is plain text (readable without JS); the button copies the full in-game name, exact spacing kept."""
     short = " ".join(re.split(r"\s{2,}", TEST_SERVER)[0].split())
-    return """<div class="srv" data-live="%s">
+    second = """
+  <div class="srv2" data-until="%s">
+    <span class="srv-k">%s</span>
+    <span class="srv2-mid"><span class="srv-name">%s</span>%s</span>
+    <button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>
+  </div>""" % (SECOND_UNTIL, t("srv2.h"), H(SECOND_SERVER), t("srv2.meta", "span", "srv2-meta"), H(SECOND_SERVER), t("ui.copy", "span", "copy-lbl")) if SECOND_SERVER else ""
+    return """<div class="srv-w"><div class="srv" data-live="%s">
     <span class="srv-l"><span class="srv-ping" aria-hidden="true"><i></i><i></i></span>%s</span>
     <span class="srv-mid"><span class="srv-name">%s</span>%s</span>
     <span class="srv-r"><button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>%s</span>
-  </div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
-                 ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"))
+  </div>%s</div>""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
+                 ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"), second)
 
 
 def home():

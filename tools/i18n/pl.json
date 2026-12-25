@@ -916,6 +916,8 @@
   "srv.age0": "przed chwilą",
   "srv.players_a": "Gracze online: {n} z {max}",
   "srv.src": "Odczyt publiczny: gamemonitoring.net",
+  "srv2.h": "Drugi serwer",
+  "srv2.meta": "tymczasowy",
   "about.giants": "Idziemy naprzód „na ramionach olbrzymów”: nasze dzieła opierają się na pracy innych twórców i od niej zależą; niczego nie przepakowujemy. Ale na tym nie poprzestajemy: niektóre nasze prace są na tyle solidne, że mogą istnieć samodzielnie, bez zależności od czegokolwiek… Tak czy inaczej, łączenie naszych sił jest i pozostanie wyjątkową i niezwykle wzbogacającą przygodą dla naszego zespołu.",
   "news.mod": "Powiązane mody",
   "statusp.board": "Stan każdego moda",

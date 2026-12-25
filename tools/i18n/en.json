@@ -916,6 +916,8 @@
   "srv.age0": "just now",
   "srv.players_a": "Players online: {n} of {max}",
   "srv.src": "Public reading: gamemonitoring.net",
+  "srv2.h": "Second server",
+  "srv2.meta": "temporary",
   "about.giants": "We move forward “on the shoulders of giants”: our creations build on the work of other creators and depend on it; nothing is repacked. But we don't stop there: some of our work is strong enough to stand on its own, without depending on anything else… Either way, pooling our efforts is and will remain an exceptional and deeply rewarding adventure for our team.",
   "news.mod": "Mods involved",
   "statusp.board": "Where every mod stands",

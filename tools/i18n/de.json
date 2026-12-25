@@ -916,6 +916,8 @@
   "srv.age0": "gerade eben",
   "srv.players_a": "Spieler online: {n} von {max}",
   "srv.src": "Öffentliche Messung: gamemonitoring.net",
+  "srv2.h": "Zweiter Server",
+  "srv2.meta": "vorübergehend",
   "about.giants": "Wir gehen voran „auf den Schultern von Riesen“: Unsere Werke bauen auf der Arbeit anderer Ersteller auf und hängen von ihr ab; nichts wird neu verpackt. Doch dabei bleibt es nicht: Manche unserer Arbeiten sind stark genug, um für sich allein zu stehen, ohne von etwas anderem abzuhängen… So oder so ist und bleibt das Bündeln unserer Kräfte ein außergewöhnliches und äußerst bereicherndes Abenteuer für unser Team.",
   "news.mod": "Betroffene Mods",
   "statusp.board": "Stand jedes Mods",
