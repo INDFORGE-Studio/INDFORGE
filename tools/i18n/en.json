@@ -916,6 +916,7 @@
   "srv.age0": "just now",
   "srv.players_a": "Players online: {n} of {max}",
   "srv.src": "Public reading: gamemonitoring.net",
+  "srv.src_own": "Sent by the server itself, every minute",
   "about.giants": "We move forward “on the shoulders of giants”: our creations build on the work of other creators and depend on it; nothing is repacked. But we don't stop there: some of our work is strong enough to stand on its own, without depending on anything else… Either way, pooling our efforts is and will remain an exceptional and deeply rewarding adventure for our team.",
   "news.mod": "Mods involved",
   "statusp.board": "Where every mod stands",
@@ -960,7 +961,7 @@
     "<b>The mods.</b> Each mod keeps its own licence, shown on its page and on the Workshop. It is that licence that applies to the mod's files.",
     "<b>The work of other authors.</b> The mods, names and images of other creators remain their property. They are shown to present the mods and credit dependencies.",
     "<b>Fonts.</b> Oswald, IBM Plex Sans and JetBrains Mono are under the <a href=\"https://openfontlicense.org\" target=\"_blank\" rel=\"noopener noreferrer\">SIL Open Font License 1.1</a>.",
-    "<b>GitHub, Buy Me a Coffee, Discord and Google.</b> These names belong to their owners and are mentioned only to describe the services used."
+    "<b>GitHub, Cloudflare, Buy Me a Coffee, Discord and Google.</b> These names belong to their owners and are mentioned only to describe the services used."
   ],
   "legal.fic_h": "A game, nothing else",
   "legal.fic": "Files marked secret, redactions, units and radio messages are staging for a video game. The site is not linked to any army, government or armed group. The emblems are original drawings and do not reproduce real insignia.",
@@ -971,6 +972,7 @@
     "<b>GitHub (host).</b> GitHub logs visitors' IP addresses for security purposes. See the <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub privacy statement</a>.",
     "<b>Google Fonts.</b> The fonts come from Google's servers, which therefore receive your IP address. See <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google's privacy policy</a>.",
     "<b>Test server status.</b> On the home page, your browser asks <a href=\"https://gamemonitoring.net\" target=\"_blank\" rel=\"noopener noreferrer\">gamemonitoring.net</a> whether the server is online. That service sees your IP address; no cookie is sent to it.",
+    "<b>[TEST] server status.</b> On the home page, your browser asks our own small relay, hosted by <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener noreferrer\">Cloudflare</a>, whether the server is open. Cloudflare sees your IP address; no cookie is sent. The relay keeps only the last message of the server: open or closed, number of players, time.",
     "<b>Buy Me a Coffee.</b> Nothing is sent to it until you open its page, in a new tab. That page then asks for your choice about its own cookies. See its <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">privacy policy</a>."
   ],
   "legal.right": "You have rights over your personal data (access, correction, deletion, objection). For the data held by these services, contact them directly. In France, you can also lodge a complaint with the <a href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">CNIL</a>.",

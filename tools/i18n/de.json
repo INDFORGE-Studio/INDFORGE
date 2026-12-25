@@ -916,6 +916,7 @@
   "srv.age0": "gerade eben",
   "srv.players_a": "Spieler online: {n} von {max}",
   "srv.src": "Öffentliche Messung: gamemonitoring.net",
+  "srv.src_own": "Vom Server selbst gesendet, jede Minute",
   "about.giants": "Wir gehen voran „auf den Schultern von Riesen“: Unsere Werke bauen auf der Arbeit anderer Ersteller auf und hängen von ihr ab; nichts wird neu verpackt. Doch dabei bleibt es nicht: Manche unserer Arbeiten sind stark genug, um für sich allein zu stehen, ohne von etwas anderem abzuhängen… So oder so ist und bleibt das Bündeln unserer Kräfte ein außergewöhnliches und äußerst bereicherndes Abenteuer für unser Team.",
   "news.mod": "Betroffene Mods",
   "statusp.board": "Stand jedes Mods",
@@ -960,7 +961,7 @@
     "<b>Die Mods.</b> Jede Mod behält ihre eigene Lizenz, die auf ihrer Seite und im Workshop steht. Sie gilt für die Dateien der Mod.",
     "<b>Die Arbeit anderer Autoren.</b> Mods, Namen und Bilder anderer Ersteller bleiben deren Eigentum. Sie werden gezeigt, um die Mods vorzustellen und Abhängigkeiten zu nennen.",
     "<b>Schriften.</b> Oswald, IBM Plex Sans und JetBrains Mono stehen unter der <a href=\"https://openfontlicense.org\" target=\"_blank\" rel=\"noopener noreferrer\">SIL Open Font License 1.1</a>.",
-    "<b>GitHub, Buy Me a Coffee, Discord und Google.</b> Diese Namen gehören ihren Inhabern und werden nur genannt, um die genutzten Dienste zu beschreiben."
+    "<b>GitHub, Cloudflare, Buy Me a Coffee, Discord und Google.</b> Diese Namen gehören ihren Inhabern und werden nur genannt, um die genutzten Dienste zu beschreiben."
   ],
   "legal.fic_h": "Ein Spiel, sonst nichts",
   "legal.fic": "Geheimakten, geschwärzte Texte, Einheiten und Funksprüche sind die Inszenierung eines Videospiels. Die Seite steht in keiner Verbindung zu einer Armee, einer Regierung oder einer bewaffneten Gruppe. Die Embleme sind eigene Zeichnungen und bilden keine echten Abzeichen nach.",
@@ -971,6 +972,7 @@
     "<b>GitHub (Hoster).</b> GitHub protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. Siehe die <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">Datenschutzerklärung von GitHub</a>.",
     "<b>Google Fonts.</b> Die Schriften kommen von Servern von Google, die daher Ihre IP-Adresse erhalten. Siehe die <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Datenschutzerklärung von Google</a>.",
     "<b>Status des Testservers.</b> Auf der Startseite fragt Ihr Browser bei <a href=\"https://gamemonitoring.net\" target=\"_blank\" rel=\"noopener noreferrer\">gamemonitoring.net</a> nach, ob der Server online ist. Dieser Dienst sieht Ihre IP-Adresse; es wird kein Cookie an ihn gesendet.",
+    "<b>Status des Servers [TEST].</b> Auf der Startseite fragt Ihr Browser bei unserem eigenen kleinen Relais nach, das von <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener noreferrer\">Cloudflare</a> gehostet wird, ob der Server offen ist. Cloudflare sieht Ihre IP-Adresse; es wird kein Cookie gesendet. Das Relais speichert nur die letzte Nachricht des Servers: offen oder geschlossen, Spielerzahl, Uhrzeit.",
     "<b>Buy Me a Coffee.</b> Es wird nichts dorthin gesendet, solange Sie die Seite des Dienstes nicht in einem neuen Tab öffnen. Diese Seite fragt Sie dann nach Ihrer Wahl zu den eigenen Cookies. Siehe die <a href=\"https://buymeacoffee.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Datenschutzerklärung</a>."
   ],
   "legal.right": "Sie haben Rechte an Ihren personenbezogenen Daten (Auskunft, Berichtigung, Löschung, Widerspruch). Wenden Sie sich für die Daten dieser Dienste direkt an sie. In Frankreich können Sie außerdem Beschwerde bei der <a href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">CNIL</a> einlegen.",

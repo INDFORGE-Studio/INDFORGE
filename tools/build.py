@@ -1233,12 +1233,13 @@ HOME_FX = """<div class="hfx" aria-hidden="true">
 
 
 # Public test servers, one identical strip each: name as the in-game server browser shows it (never an address or a port), slots,
-# public listing on gamemonitoring.net (free, keyless, CORS open: site.js reads only online/offline, players and the reading time;
-# 0 = no listing), last day shown ("" = no end; site.js hides the strip after it).
+# live state: our own relay (Cloudflare Worker, source kept at the HQ, relais-serveur/), told every minute by the server itself, or the
+# public listing on gamemonitoring.net (a number: free, keyless, CORS open); 0 = none. Last day shown ("" = no end; site.js hides the strip after it).
 # The second one is open for about a month (2026-12-25): then remove its line and build.
+RELAY = "https://indforge-serveur.indforge-studio.workers.dev/"
 SERVERS = [
     ("[EU] ARMA UKRAINE | PvE 1pp                   Gramps303's Everon Conflict", 10, 17976932, ""),
-    ("[EU] ARMA UKRAINE | PvE 1pp [TEST]", 32, 0, "2027-01-25"),
+    ("[EU] ARMA UKRAINE | PvE 1pp [TEST]", 32, RELAY + "test", "2027-01-25"),
 ]
 
 

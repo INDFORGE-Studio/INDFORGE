@@ -1614,7 +1614,7 @@ html.fx-off body::before { animation: none; }
 @keyframes srv-sweep { 0%, 45% { transform: translateX(-120%); } 100% { transform: translateX(420%); } }
 @keyframes srv-ping { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(3.4); opacity: 0; } }
 .fx-off .srv::after, .fx-off .srv-ping i { animation: none; }
-/* live reading (site.js adds these only when gamemonitoring.net answers with a fresh reading) */
+/* live reading (site.js adds these only on a fresh reading) */
 .srv-st { flex: none; padding: 3px 7px 2px; font-size: 10.5px; line-height: 1; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap;
   color: var(--on-sec); background: var(--green); box-shadow: 0 0 12px rgba(var(--green-rgb), .55); }
 .srv-st[hidden], .srv-live[hidden] { display: none; }
@@ -1624,6 +1624,7 @@ html.fx-off body::before { animation: none; }
 .srv-cnt b + i + b { font-size: 14px; color: var(--txt2); text-shadow: none; }
 .srv-slots { display: inline-flex; gap: 3px; }
 .srv-slots i { width: 5px; height: 16px; transform: skewX(-14deg); background: rgba(var(--green-rgb), .1); border: 1px solid rgba(var(--green-rgb), .35); }
+.srv-slots.many { gap: 1px; } .srv-slots.many i { width: 4px; border-width: 1px 0 1px 1px; } /* 32 slots in the room of 16 */
 .srv-slots i.f { background: var(--green); border-color: var(--green); box-shadow: 0 0 8px rgba(var(--green-rgb), .85); }
 .srv-age { font-size: 10px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--txt2); }
 .srv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

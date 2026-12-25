@@ -470,15 +470,17 @@
   }
 
   /* ------------------------------------------------ live test server (home strip)
-     Public reading from gamemonitoring.net: state, players, reading time. Nothing else is kept.
-     No answer, a bad answer or an old reading leaves the static strip as it is. */
+     data-live = an https address: the server tells our own relay every minute that it is open, with its players; the relay gives the age
+     of the last message. Silent for more than SILENT seconds: closed. Out of reach, no message yet or two days of silence: no state.
+     data-live = a number: public listing on gamemonitoring.net. Only a fresh "online" is shown: this service also says "offline" while
+     the server is open, so its "offline" proves nothing. */
   function initLive() {
     $$(".srv-w[data-until]").forEach(function (e) { if (Date.now() > Date.parse(e.getAttribute("data-until") + "T23:59:59Z")) e.remove(); }); // temporary server
     if (window.fetch && window.JSON) $$(".srv").forEach(function (box) { if (box.getAttribute("data-live")) liveStrip(box); });
   }
   function liveStrip(box) {
-    var ID = box.getAttribute("data-live"), SLOTS = { n: +box.getAttribute("data-slots") }, URL = "https://api.gamemonitoring.net/servers/" + encodeURIComponent(ID);
-    var KEY = "ifg-srv-" + ID, MAXAGE = 110000, last = null, busy = false, prevN = -1;
+    var ID = box.getAttribute("data-live"), OWN = /^https:/.test(ID), SLOTS = { n: +box.getAttribute("data-slots") }, SILENT = 180;
+    var URL = OWN ? ID : "https://api.gamemonitoring.net/servers/" + encodeURIComponent(ID), KEY = "ifg-srv-" + ID, MAXAGE = OWN ? 50000 : 110000, last = null, busy = false, prevN = -1;
     var st = doc.createElement("span"); st.className = "srv-st"; st.hidden = true;
     $(".srv-l", box).appendChild(st);
     var live = doc.createElement("span"); live.className = "srv-live"; live.hidden = true;
@@ -496,34 +498,35 @@
     }
     function two(n) { return n < 10 ? "0" + n : String(n); }
     function render(d) {
-      var now = Date.now() / 1000;
-      // only a fresh "online" is shown: this service also says "offline" while the server is open, so its "offline" proves nothing
-      var known = d && d.on && now - d.t < 1800;
+      var since = d ? Math.max(0, (Date.now() - d.at) / 1000) : 0, old = d ? d.age + since : 0; // since our reading, since the server's message
+      var known = d && d.known && (OWN ? since < SILENT && old < 172800 : old < 1800), on = known && d.up && (!OWN || old <= SILENT);
       if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", meta.textContent, SLOTS); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
-      box.classList.toggle("srv-on", d.on); box.classList.toggle("srv-off", !d.on);
-      if (meta) say(meta, d.on ? "srv.meta_live" : "srv.meta", meta.textContent, SLOTS); // the counter already gives the slots
+      box.classList.toggle("srv-on", on); box.classList.toggle("srv-off", !on);
+      if (meta) say(meta, on ? "srv.meta_live" : "srv.meta", meta.textContent, SLOTS); // the counter already gives the slots
       if (lbl) say(lbl, "srv.h_live", "Server"); // the badge says the rest
-      say(st, d.on ? "srv.on" : "srv.off", d.on ? "ON-LINE" : "OFF-LINE"); st.hidden = false;
-      if (!d.on) { live.hidden = true; prevN = -1; return; }
+      say(st, on ? "srv.on" : "srv.off", on ? "ON-LINE" : "OFF-LINE"); st.hidden = false;
+      if (!on) { live.hidden = true; prevN = -1; return; }
       cnt[0].textContent = two(d.n); cnt[1].textContent = two(d.max);
-      if (slots.children.length !== d.max) { slots.innerHTML = new Array(d.max + 1).join("<i></i>"); prevN = -1; }
+      if (slots.children.length !== d.max) { slots.innerHTML = new Array(d.max + 1).join("<i></i>"); slots.classList.toggle("many", d.max > 16); prevN = -1; }
       Array.prototype.forEach.call(slots.children, function (s, i) {
         var f = i < d.n; if (f && !s.classList.contains("f") && prevN >= 0) { s.classList.add("nw"); s.style.animationDelay = (i - prevN) * 70 + "ms"; }
         s.classList.toggle("f", f);
       });
       if (prevN >= 0 && prevN !== d.n) { live.classList.remove("bump"); void live.offsetWidth; live.classList.add("bump"); }
       prevN = d.n;
-      var m = Math.max(0, Math.round((now - d.t) / 60));
+      var m = Math.max(0, Math.floor(old / 60));
       if (m < 1) say(age, "srv.age0", "just now"); else say(age, "srv.age", "{n} min ago", { n: m });
       say(sr, "srv.players_a", "Players online: {n} of {max}", { n: d.n, max: d.max });
-      live.title = plain(tr("srv.src", "Public reading: gamemonitoring.net"));
+      live.title = plain(OWN ? tr("srv.src_own", "Sent by the server itself, every minute") : tr("srv.src", "Public reading: gamemonitoring.net"));
       live.hidden = false;
     }
-    function keep(r) {
-      if (!r || typeof r.numplayers !== "number" || typeof r.maxplayers !== "number") throw new Error("shape");
-      var max = Math.min(64, Math.max(1, r.maxplayers | 0));
-      return { on: r.status === true, n: Math.min(max, Math.max(0, r.numplayers | 0)), max: max,
-        t: +r.last_update || 0, lo: +r.last_online || 0, at: Date.now() };
+    function keep(j) { // same shape for both sources: { known, up, n, max, age (seconds, when read), at (our clock) }
+      var r = OWN ? j : j && j.response, none = { known: false, age: 0, at: Date.now() };
+      if (OWN ? r && r.known === false : r && r.status === false) return none;
+      var n = r && (OWN ? r.n : r.numplayers), max = r && (OWN ? r.max : r.maxplayers), age = r && (OWN ? r.age : Date.now() / 1000 - (+r.last_update || 0));
+      if (typeof n !== "number" || typeof max !== "number" || typeof age !== "number" || (OWN ? r.known !== true || typeof r.up !== "boolean" : r.status !== true)) throw new Error("shape");
+      max = Math.min(64, Math.max(1, max | 0));
+      return { known: true, up: OWN ? r.up : true, n: Math.min(max, Math.max(0, n | 0)), max: max, age: Math.max(0, age), at: Date.now() };
     }
     function pull() {
       if (doc.hidden || busy) return;
@@ -534,7 +537,7 @@
       var to = setTimeout(function () { if (ctl) ctl.abort(); }, 6000);
       fetch(URL, { signal: ctl ? ctl.signal : undefined, credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store" })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then(function (j) { last = keep(j && j.response); sstore(KEY, JSON.stringify(last)); render(last); })
+        .then(function (j) { last = keep(j); sstore(KEY, JSON.stringify(last)); render(last); })
         .catch(function () { render(last); })
         .then(function () { clearTimeout(to); busy = false; });
     }
