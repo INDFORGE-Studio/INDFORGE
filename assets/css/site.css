@@ -1672,15 +1672,13 @@ html.fx-off body::before { animation: none; }
 .legal-c code { overflow-wrap: anywhere; }
 .legal a { overflow-wrap: anywhere; }
 @media (max-width: 900px) { .more-l { display: inline-flex; align-items: center; min-height: 32px; } }
-/* second server, for a while: one thin line under the strip, name and copy button only */
-.srv2 { display: grid; grid-template-columns: auto minmax(min-content, 1fr) max-content; align-items: center; gap: 6px 18px; margin-top: 6px; padding: 5px 16px; text-align: left; font: 600 12px var(--f-mono); letter-spacing: .06em;
-  border: 1px solid rgba(var(--green-rgb), .3); background: rgba(var(--bg-rgb), .72); }
-.srv2-mid { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 14px; min-width: 0; }
-.srv2 .srv-name { font-size: 13px; }
-.srv2-meta { font-weight: 500; font-size: 11px; color: var(--txt2); white-space: nowrap; }
-@media (pointer: coarse) { .srv2 .srv-copy { height: 40px; } }
-@media (max-width: 560px) { .srv2 { grid-template-columns: 1fr; justify-items: center; padding: 8px 12px; } }
-@media (min-width: 1100px) and (max-height: 700px) { .srv2 { margin-top: 4px; padding-block: 1px; } }
+/* second server: the same strip, just under the first; both names take the room of the longest one (--nm letters) */
+.srv-w + .srv-w .srv { margin-top: 8px; }
+.srv-w[style] .srv-name { min-width: calc(var(--nm) * (1ch + .06em) + 20px); text-align: center; }
+@media (max-width: 560px) { .srv-w[style] .srv-name { min-width: min(100%, calc(var(--nm) * (1ch + .06em) + 20px)); } }
+@media (max-width: 400px) { .srv-w[style] .srv-name { padding-inline: 4px; font-size: 12.5px; letter-spacing: .01em; } }
+@media (min-width: 1100px) and (max-height: 700px) { .srv { padding-block: 6px; } .srv-w + .srv-w .srv { margin-top: 5px; } .home-news { padding-block: 16px; } }
+@media (max-width: 340px) { .srv-w[style] .srv-name { font-size: 12px; letter-spacing: 0; } }
 /* coffee (home, server strip): a plain link to the support page; site.js opens its window over the site instead */
 .srv-r { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
 .cafe { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; white-space: nowrap; text-decoration: none;

@@ -473,10 +473,12 @@
      Public reading from gamemonitoring.net: state, players, reading time. Nothing else is kept.
      No answer, a bad answer or an old reading leaves the static strip as it is. */
   function initLive() {
-    $$(".srv2[data-until]").forEach(function (e) { if (Date.now() > Date.parse(e.getAttribute("data-until") + "T23:59:59Z")) e.remove(); }); // temporary second server
-    var box = $(".srv[data-live]"); if (!box || !window.fetch || !window.JSON) return;
-    var URL = "https://api.gamemonitoring.net/servers/" + encodeURIComponent(box.getAttribute("data-live"));
-    var KEY = "ifg-srv", MAXAGE = 110000, last = null, busy = false, prevN = -1;
+    $$(".srv-w[data-until]").forEach(function (e) { if (Date.now() > Date.parse(e.getAttribute("data-until") + "T23:59:59Z")) e.remove(); }); // temporary server
+    if (window.fetch && window.JSON) $$(".srv").forEach(function (box) { if (box.getAttribute("data-live")) liveStrip(box); });
+  }
+  function liveStrip(box) {
+    var ID = box.getAttribute("data-live"), SLOTS = { n: +box.getAttribute("data-slots") }, URL = "https://api.gamemonitoring.net/servers/" + encodeURIComponent(ID);
+    var KEY = "ifg-srv-" + ID, MAXAGE = 110000, last = null, busy = false, prevN = -1;
     var st = doc.createElement("span"); st.className = "srv-st"; st.hidden = true;
     $(".srv-l", box).appendChild(st);
     var live = doc.createElement("span"); live.className = "srv-live"; live.hidden = true;
@@ -497,9 +499,9 @@
       var now = Date.now() / 1000;
       // only a fresh "online" is shown: this service also says "offline" while the server is open, so its "offline" proves nothing
       var known = d && d.on && now - d.t < 1800;
-      if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", meta.textContent); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
+      if (!known) { box.classList.remove("srv-on", "srv-off"); st.hidden = live.hidden = true; if (meta) say(meta, "srv.meta", meta.textContent, SLOTS); if (lbl) say(lbl, "srv.h", lbl.textContent); return; }
       box.classList.toggle("srv-on", d.on); box.classList.toggle("srv-off", !d.on);
-      if (meta) say(meta, d.on ? "srv.meta_live" : "srv.meta", meta.textContent); // the counter already gives the slots
+      if (meta) say(meta, d.on ? "srv.meta_live" : "srv.meta", meta.textContent, SLOTS); // the counter already gives the slots
       if (lbl) say(lbl, "srv.h_live", "Server"); // the badge says the rest
       say(st, d.on ? "srv.on" : "srv.off", d.on ? "ON-LINE" : "OFF-LINE"); st.hidden = false;
       if (!d.on) { live.hidden = true; prevN = -1; return; }
@@ -1022,10 +1024,10 @@
     upd();
   }
 
-  /* Coffee: the button is a plain link to the support page. Here it opens the same window as Buy Me a Coffee's own
-     website widget (their /widget/page/ address), requested at the first click only: no visitor data leaves before. */
+  /* Coffee: each button is a plain link to the support page. Here it opens our own window first; its yellow button opens
+     that page in a new tab. Nothing is asked from it before. */
   function initCoffee() {
-    var a = $("a.cafe"), w, down = null; if (!a || !window.HTMLDialogElement) return;
+    var all = $$("a.cafe"), a = all[0], w, down = null; if (!a || !window.HTMLDialogElement) return;
     function el(tag, cls, box) { var x = doc.createElement(tag); if (cls) x.className = cls; box.appendChild(x); return x; }
     function build() {
       w = el("dialog", "cafe-w", doc.body); w.setAttribute("aria-labelledby", "cafe-h");
@@ -1050,27 +1052,29 @@
       $(".cafe-b", w).textContent = plain(tr("cafe.by", ""));
       $(".cafe-x", w).setAttribute("aria-label", plain(tr("cafe.close", "Close")));
     }
-    a.addEventListener("click", function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // the visitor asked for a new tab or window
-      e.preventDefault();
-      if (!w) build();
-      hush(); say(); w.showModal();
-    });
     /* the thank-you note: with a mouse or the keyboard it follows the button (shown on it, gone off it, every time);
        on a touch screen, where nothing hovers, it opens by itself once a day, for ten seconds, and a tap closes it */
-    var note = null, box = $(".srv-w"), day = new Date().toDateString();
+    var note = null, day = new Date().toDateString();
     function hush() { if (note) { note.remove(); note = null; } }
-    function thank(role) {
-      var m = plain(tr("cafe.p", "")); if (!box || !m || note || (w && w.open)) return;
+    function thank(role, b) {
+      var m = plain(tr("cafe.p", "")), box = b.closest(".srv-w"); if (!box || !m || note || (w && w.open)) return;
       note = el("p", "cafe-m", box); note.setAttribute("role", role); note.textContent = m;
     }
-    a.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") thank("tooltip"); });
-    a.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") hush(); });
-    a.addEventListener("focus", function () { if (a.matches(":focus-visible")) thank("tooltip"); });
-    a.addEventListener("blur", hush);
-    a.addEventListener("keydown", function (e) { if (e.key === "Escape") hush(); });
+    all.forEach(function (b) { // one button on each server strip, one window for all
+      b.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // the visitor asked for a new tab or window
+        e.preventDefault();
+        if (!w) build();
+        hush(); say(); w.showModal();
+      });
+      b.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") thank("tooltip", b); });
+      b.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") hush(); });
+      b.addEventListener("focus", function () { if (b.matches(":focus-visible")) thank("tooltip", b); });
+      b.addEventListener("blur", hush);
+      b.addEventListener("keydown", function (e) { if (e.key === "Escape") hush(); });
+    });
     if (window.matchMedia("(hover: none)").matches && store("ifg-cafe") !== day) setTimeout(function () {
-      thank("status"); if (!note) return;
+      thank("status", a); if (!note) return;
       store("ifg-cafe", day);
       var shown = note; note.addEventListener("click", hush); setTimeout(function () { if (note === shown) hush(); }, 10000);
     }, 2500); // after the boot sequence

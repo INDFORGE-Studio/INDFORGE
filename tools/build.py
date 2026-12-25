@@ -1232,33 +1232,27 @@ HOME_FX = """<div class="hfx" aria-hidden="true">
 """
 
 
-# Public test server: its name as the in-game server browser shows it. Never an address or a port.
-# LIVE_ID is its public listing on gamemonitoring.net (free, keyless, CORS open): site.js reads
-# only online/offline, players and the reading time from it.
-TEST_SERVER = "[EU] ARMA UKRAINE | PvE 1pp                   Gramps303's Everon Conflict"
-LIVE_ID = 17976932
-# Second server, open for about a month (added on 2026-12-25). site.js hides its line after SECOND_UNTIL; then set
-# SECOND_SERVER to "" and build. No live state here: nothing reliable gives it.
-SECOND_SERVER = "[EU] ARMA UKRAINE | PvE 1pp [TEST]"
-SECOND_UNTIL = "2027-01-25"
+# Public test servers, one identical strip each: name as the in-game server browser shows it (never an address or a port), slots,
+# public listing on gamemonitoring.net (free, keyless, CORS open: site.js reads only online/offline, players and the reading time;
+# 0 = no listing), last day shown ("" = no end; site.js hides the strip after it).
+# The second one is open for about a month (2026-12-25): then remove its line and build.
+SERVERS = [
+    ("[EU] ARMA UKRAINE | PvE 1pp                   Gramps303's Everon Conflict", 10, 17976932, ""),
+    ("[EU] ARMA UKRAINE | PvE 1pp [TEST]", 32, 0, "2027-01-25"),
+]
 
 
-def srv_strip():
-    """Home strip in place of the old action buttons: the open public test server.
+def srv_strip(full, slots, live_id, until):
+    """Home strip in place of the old action buttons: an open public test server.
     Its name is plain text (readable without JS); the button copies the full in-game name, exact spacing kept."""
-    short = " ".join(re.split(r"\s{2,}", TEST_SERVER)[0].split())
-    second = """
-  <div class="srv2" data-until="%s">
-    <span class="srv-k">%s</span>
-    <span class="srv2-mid"><span class="srv-name">%s</span>%s</span>
-    <button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>
-  </div>""" % (SECOND_UNTIL, t("srv2.h"), H(SECOND_SERVER), t("srv2.meta", "span", "srv2-meta"), H(SECOND_SERVER), t("ui.copy", "span", "copy-lbl")) if SECOND_SERVER else ""
-    return """<div class="srv-w"><div class="srv" data-live="%s">
+    short = lambda f: " ".join(re.split(r"\s{2,}", f)[0].split())
+    longest = max(len(short(x[0])) for x in SERVERS)  # several strips: their names take the same room, so the strips line up
+    return """<div class="srv-w"%s><div class="srv" data-live="%s" data-slots="%d">
     <span class="srv-l"><span class="srv-ping" aria-hidden="true"><i></i><i></i></span>%s</span>
     <span class="srv-mid"><span class="srv-name">%s</span>%s</span>
     <span class="srv-r"><button type="button" class="srv-copy js-only" data-copy-text="%s" data-copy-msg="srv.copied"><span class="copy-ico" aria-hidden="true"></span>%s</button>%s</span>
-  </div></div>%s""" % (LIVE_ID, t("srv.h", "span", "srv-k"), H(short), t("srv.meta", "span", "srv-meta"), H(TEST_SERVER), t("ui.copy", "span", "copy-lbl"),
-                 ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"), second)
+  </div></div>""" % ((' data-until="%s"' % until if until else "") + (' style="--nm:%d"' % longest if len(SERVERS) > 1 else ""), live_id or "", slots, t("srv.h", "span", "srv-k"), H(short(full)), t("srv.meta", "span", "srv-meta", {"n": slots}),
+                     H(full), t("ui.copy", "span", "copy-lbl"), ext(COFFEE, icon("mug") + t("cafe.btn"), "cafe"))
 
 
 def home():
@@ -1316,7 +1310,7 @@ def home():
 <section class="stats home-stats" aria-label="Stats">%s</section>
 </div>""" % (
         "".join("<i>%s</i>" % H(c) if c != " " else "<i></i>" for c in "ARMA REFORGER"),
-        srv_strip(),
+        "\n  ".join(srv_strip(*x) for x in SERVERS),
         t("tele.h"), t("tele.d", "p", "dim", {"d": STATS_DATE or ""}), kpi, tele_rows, BASE, t("tele.more"), icon("arrow"),
         t("ui.declassified", "span", "stamp", None, 'aria-hidden="true"'), t("home.news"), H(MODS["parachute"]["updated"] or ""),
         t("home.featured_t", "h2"), t("home.featured_p", "p"),
